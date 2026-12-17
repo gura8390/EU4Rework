@@ -156,6 +156,66 @@ def main() -> int:
         else:
             errors.append(f"decision check failed: {did}")
 
+    # ---- 3b. decision tooltip hygiene: all complex effects must be hidden ----
+    decision_tooltip_ok = 0
+    decision_total = 0
+    decision_tooltip_errors: list[str] = []
+    for dpath in sorted((SRC / "decisions").glob("eu4r_*.txt")):
+        dtext = read(dpath)
+        dlines = dtext.split("\n")
+        i = 0
+        while i < len(dlines):
+            m = re.match(r"^\t(eu4r_[A-Za-z0-9_]+)\s*=\s*\{", dlines[i])
+            if not m:
+                i += 1
+                continue
+            did = m.group(1)
+            d = 0
+            end = i
+            for j in range(i, len(dlines)):
+                d += dlines[j].count("{") - dlines[j].count("}")
+                if d == 0:
+                    end = j
+                    break
+            block = "\n".join(dlines[i:end + 1])
+            decision_total += 1
+            em = re.search(r"(?m)^\t\teffect\s*=\s*\{", block)
+            if not em:
+                decision_tooltip_errors.append(f"{did}: missing effect block")
+                i = end + 1
+                continue
+            # extract effect block by brace counting from the `effect = {` line
+            e_start_line = i + block[:em.start()].count("\n")
+            depth = 0
+            eff_lines = []
+            for k in range(e_start_line, end + 1):
+                line = dlines[k]
+                eff_lines.append(line)
+                depth += line.count("{") - line.count("}")
+                if depth == 0:
+                    break
+            top_tokens = []
+            depth = 0
+            for k, line in enumerate(eff_lines):
+                if k > 0 and depth == 1:
+                    tm = re.match(r"^\t\t\t([A-Za-z_][A-Za-z0-9_]*)", line)
+                    if tm and tm.group(1) not in {"#" }:
+                        top_tokens.append(tm.group(1))
+                depth += line.count("{") - line.count("}")
+            visible = [t for t in top_tokens if t not in ("custom_tooltip", "hidden_effect")]
+            if visible:
+                decision_tooltip_errors.append(f"{did}: visible non-tooltip effects {visible[:5]}")
+            if "custom_tooltip" not in top_tokens or "hidden_effect" not in top_tokens:
+                decision_tooltip_errors.append(f"{did}: must use custom_tooltip + hidden_effect")
+            for tt in re.findall(r'custom_tooltip\s*=\s*([A-Za-z0-9_.\-]+)', "\n".join(eff_lines)):
+                if tt not in loc:
+                    decision_tooltip_errors.append(f"{did}: custom_tooltip loc missing {tt}")
+            if not any(err.startswith(did + ":") for err in decision_tooltip_errors):
+                decision_tooltip_ok += 1
+            i = end + 1
+    for e in decision_tooltip_errors:
+        errors.append("decision tooltip hygiene: " + e)
+
     # ---- 4. modernization events ----
     ev_path = SRC / "events" / "eu4r_modernization_events.txt"
     ev_lines, ev_spans = event_spans_for(ev_path)
@@ -225,7 +285,7 @@ def main() -> int:
     # ---- 6. papacy tooltip additions ----
     pap_text = read(SRC / "events" / "eu4r_papacy_events.txt")
     tip_ok = 0
-    for suffix in ("a", "b", "d"):
+    for suffix in ("a", "b", "c", "d"):
         key = f"eu4r_papacy.20.{suffix}.tooltip"
         if key in pap_text and key in loc:
             tip_ok += 1
@@ -257,7 +317,8 @@ def main() -> int:
     print(f"modernization decisions:      {dec_ok}/5")
     print(f"modernization events:         {ev_ok}/10")
     print(f"modernization modifiers:      {mod_ok}/15")
-    print(f"papacy custom tooltips:       {tip_ok}/3")
+    print(f"decision tooltip hygiene:     {decision_tooltip_ok}/{decision_total}")
+    print(f"papacy custom tooltips:       {tip_ok}/4")
     print(f"stage-4 reports passed:       {sum(1 for v in reports.values() if v)}/{len(reports)}")
     if errors:
         print(f"\nFAILED: {len(errors)} error(s)")

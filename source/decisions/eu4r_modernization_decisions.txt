@@ -17,14 +17,16 @@ country_decisions = {
 		}
 		effect = {
 			custom_tooltip = eu4r_md_census_tt
-			add_adm_power = -50
-			add_treasury = -50
-			set_country_flag = eu4r_md_census_active
-			add_country_modifier = {
-				name = eu4r_md_census_interim
-				duration = 730
+			hidden_effect = {
+				add_adm_power = -50
+				add_treasury = -50
+				set_country_flag = eu4r_md_census_active
+				add_country_modifier = {
+					name = eu4r_md_census_interim
+					duration = 730
+				}
+				country_event = { id = eu4r_modernization.1 }
 			}
-			country_event = { id = eu4r_modernization.1 }
 		}
 		ai_will_do = {
 			factor = 20
@@ -45,14 +47,16 @@ country_decisions = {
 		}
 		effect = {
 			custom_tooltip = eu4r_md_academy_tt
-			add_adm_power = -50
-			add_treasury = -50
-			set_country_flag = eu4r_md_academy_active
-			add_country_modifier = {
-				name = eu4r_md_academy_interim
-				duration = 730
+			hidden_effect = {
+				add_adm_power = -50
+				add_treasury = -50
+				set_country_flag = eu4r_md_academy_active
+				add_country_modifier = {
+					name = eu4r_md_academy_interim
+					duration = 730
+				}
+				country_event = { id = eu4r_modernization.2 }
 			}
-			country_event = { id = eu4r_modernization.2 }
 		}
 		ai_will_do = {
 			factor = 20
@@ -72,14 +76,16 @@ country_decisions = {
 		}
 		effect = {
 			custom_tooltip = eu4r_md_currency_tt
-			add_treasury = -75
-			add_inflation = -1
-			set_country_flag = eu4r_md_currency_active
-			add_country_modifier = {
-				name = eu4r_md_currency_interim
-				duration = 730
+			hidden_effect = {
+				add_treasury = -75
+				add_inflation = -1
+				set_country_flag = eu4r_md_currency_active
+				add_country_modifier = {
+					name = eu4r_md_currency_interim
+					duration = 730
+				}
+				country_event = { id = eu4r_modernization.3 }
 			}
-			country_event = { id = eu4r_modernization.3 }
 		}
 		ai_will_do = {
 			factor = 20
@@ -100,14 +106,16 @@ country_decisions = {
 		}
 		effect = {
 			custom_tooltip = eu4r_md_arsenal_tt
-			add_mil_power = -50
-			add_treasury = -50
-			set_country_flag = eu4r_md_arsenal_active
-			add_country_modifier = {
-				name = eu4r_md_arsenal_interim
-				duration = 730
+			hidden_effect = {
+				add_mil_power = -50
+				add_treasury = -50
+				set_country_flag = eu4r_md_arsenal_active
+				add_country_modifier = {
+					name = eu4r_md_arsenal_interim
+					duration = 730
+				}
+				country_event = { id = eu4r_modernization.4 }
 			}
-			country_event = { id = eu4r_modernization.4 }
 		}
 		ai_will_do = {
 			factor = 20
@@ -127,14 +135,16 @@ country_decisions = {
 		}
 		effect = {
 			custom_tooltip = eu4r_md_admin_tt
-			add_adm_power = -50
-			add_corruption = -0.25
-			set_country_flag = eu4r_md_admin_active
-			add_country_modifier = {
-				name = eu4r_md_admin_interim
-				duration = 730
+			hidden_effect = {
+				add_adm_power = -50
+				add_corruption = -0.25
+				set_country_flag = eu4r_md_admin_active
+				add_country_modifier = {
+					name = eu4r_md_admin_interim
+					duration = 730
+				}
+				country_event = { id = eu4r_modernization.5 }
 			}
-			country_event = { id = eu4r_modernization.5 }
 		}
 		ai_will_do = {
 			factor = 20

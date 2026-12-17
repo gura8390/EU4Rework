@@ -17,15 +17,21 @@ country_event = {
 		name = eu4r_modernization.1.a
 		ai_chance = { factor = 45 }
 		add_stability = -1
-		set_country_flag = eu4r_md_census_radical
-		country_event = { id = eu4r_modernization.6 days = 545 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_census_radical
+			country_event = { id = eu4r_modernization.6 days = 545 }
+		}
 	}
 	option = {
 		name = eu4r_modernization.1.b
 		ai_chance = { factor = 55 }
 		add_adm_power = -25
-		set_country_flag = eu4r_md_census_gradual
-		country_event = { id = eu4r_modernization.6 days = 730 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_census_gradual
+			country_event = { id = eu4r_modernization.6 days = 730 }
+		}
 	}
 }
 
@@ -47,28 +53,32 @@ country_event = {
 		else = {
 			add_corruption = 0.25
 		}
-		clr_country_flag = eu4r_md_census_active
-		clr_country_flag = eu4r_md_census_radical
-		clr_country_flag = eu4r_md_census_gradual
-		set_country_flag = eu4r_md_census_done
-		remove_country_modifier = eu4r_md_census_interim
 		add_country_modifier = {
 			name = eu4r_md_census_legacy
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_census_active
+			clr_country_flag = eu4r_md_census_radical
+			clr_country_flag = eu4r_md_census_gradual
+			set_country_flag = eu4r_md_census_done
+			remove_country_modifier = eu4r_md_census_interim
 		}
 	}
 	option = {
 		name = eu4r_modernization.6.b
 		ai_chance = { factor = 50 }
 		add_stability = 1
-		clr_country_flag = eu4r_md_census_active
-		clr_country_flag = eu4r_md_census_radical
-		clr_country_flag = eu4r_md_census_gradual
-		set_country_flag = eu4r_md_census_done
-		remove_country_modifier = eu4r_md_census_interim
 		add_country_modifier = {
 			name = eu4r_md_census_compromise
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_census_active
+			clr_country_flag = eu4r_md_census_radical
+			clr_country_flag = eu4r_md_census_gradual
+			set_country_flag = eu4r_md_census_done
+			remove_country_modifier = eu4r_md_census_interim
 		}
 	}
 }
@@ -88,15 +98,21 @@ country_event = {
 		name = eu4r_modernization.2.a
 		ai_chance = { factor = 45 }
 		add_treasury = -25
-		set_country_flag = eu4r_md_academy_radical
-		country_event = { id = eu4r_modernization.7 days = 545 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_academy_radical
+			country_event = { id = eu4r_modernization.7 days = 545 }
+		}
 	}
 	option = {
 		name = eu4r_modernization.2.b
 		ai_chance = { factor = 55 }
 		add_adm_power = -25
-		set_country_flag = eu4r_md_academy_gradual
-		country_event = { id = eu4r_modernization.7 days = 730 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_academy_gradual
+			country_event = { id = eu4r_modernization.7 days = 730 }
+		}
 	}
 }
 
@@ -118,28 +134,32 @@ country_event = {
 		else = {
 			add_corruption = 0.25
 		}
-		clr_country_flag = eu4r_md_academy_active
-		clr_country_flag = eu4r_md_academy_radical
-		clr_country_flag = eu4r_md_academy_gradual
-		set_country_flag = eu4r_md_academy_done
-		remove_country_modifier = eu4r_md_academy_interim
 		add_country_modifier = {
 			name = eu4r_md_academy_legacy
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_academy_active
+			clr_country_flag = eu4r_md_academy_radical
+			clr_country_flag = eu4r_md_academy_gradual
+			set_country_flag = eu4r_md_academy_done
+			remove_country_modifier = eu4r_md_academy_interim
 		}
 	}
 	option = {
 		name = eu4r_modernization.7.b
 		ai_chance = { factor = 50 }
 		add_stability = 1
-		clr_country_flag = eu4r_md_academy_active
-		clr_country_flag = eu4r_md_academy_radical
-		clr_country_flag = eu4r_md_academy_gradual
-		set_country_flag = eu4r_md_academy_done
-		remove_country_modifier = eu4r_md_academy_interim
 		add_country_modifier = {
 			name = eu4r_md_academy_compromise
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_academy_active
+			clr_country_flag = eu4r_md_academy_radical
+			clr_country_flag = eu4r_md_academy_gradual
+			set_country_flag = eu4r_md_academy_done
+			remove_country_modifier = eu4r_md_academy_interim
 		}
 	}
 }
@@ -159,15 +179,21 @@ country_event = {
 		name = eu4r_modernization.3.a
 		ai_chance = { factor = 45 }
 		add_stability = -1
-		set_country_flag = eu4r_md_currency_radical
-		country_event = { id = eu4r_modernization.8 days = 545 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_currency_radical
+			country_event = { id = eu4r_modernization.8 days = 545 }
+		}
 	}
 	option = {
 		name = eu4r_modernization.3.b
 		ai_chance = { factor = 55 }
 		add_corruption = 0.25
-		set_country_flag = eu4r_md_currency_gradual
-		country_event = { id = eu4r_modernization.8 days = 730 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_currency_gradual
+			country_event = { id = eu4r_modernization.8 days = 730 }
+		}
 	}
 }
 
@@ -189,28 +215,32 @@ country_event = {
 		else = {
 			add_corruption = 0.25
 		}
-		clr_country_flag = eu4r_md_currency_active
-		clr_country_flag = eu4r_md_currency_radical
-		clr_country_flag = eu4r_md_currency_gradual
-		set_country_flag = eu4r_md_currency_done
-		remove_country_modifier = eu4r_md_currency_interim
 		add_country_modifier = {
 			name = eu4r_md_currency_legacy
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_currency_active
+			clr_country_flag = eu4r_md_currency_radical
+			clr_country_flag = eu4r_md_currency_gradual
+			set_country_flag = eu4r_md_currency_done
+			remove_country_modifier = eu4r_md_currency_interim
 		}
 	}
 	option = {
 		name = eu4r_modernization.8.b
 		ai_chance = { factor = 50 }
 		add_stability = 1
-		clr_country_flag = eu4r_md_currency_active
-		clr_country_flag = eu4r_md_currency_radical
-		clr_country_flag = eu4r_md_currency_gradual
-		set_country_flag = eu4r_md_currency_done
-		remove_country_modifier = eu4r_md_currency_interim
 		add_country_modifier = {
 			name = eu4r_md_currency_compromise
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_currency_active
+			clr_country_flag = eu4r_md_currency_radical
+			clr_country_flag = eu4r_md_currency_gradual
+			set_country_flag = eu4r_md_currency_done
+			remove_country_modifier = eu4r_md_currency_interim
 		}
 	}
 }
@@ -230,15 +260,21 @@ country_event = {
 		name = eu4r_modernization.4.a
 		ai_chance = { factor = 45 }
 		add_mil_power = -25
-		set_country_flag = eu4r_md_arsenal_radical
-		country_event = { id = eu4r_modernization.9 days = 545 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_arsenal_radical
+			country_event = { id = eu4r_modernization.9 days = 545 }
+		}
 	}
 	option = {
 		name = eu4r_modernization.4.b
 		ai_chance = { factor = 55 }
 		add_treasury = -25
-		set_country_flag = eu4r_md_arsenal_gradual
-		country_event = { id = eu4r_modernization.9 days = 730 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_arsenal_gradual
+			country_event = { id = eu4r_modernization.9 days = 730 }
+		}
 	}
 }
 
@@ -260,28 +296,32 @@ country_event = {
 		else = {
 			add_corruption = 0.25
 		}
-		clr_country_flag = eu4r_md_arsenal_active
-		clr_country_flag = eu4r_md_arsenal_radical
-		clr_country_flag = eu4r_md_arsenal_gradual
-		set_country_flag = eu4r_md_arsenal_done
-		remove_country_modifier = eu4r_md_arsenal_interim
 		add_country_modifier = {
 			name = eu4r_md_arsenal_legacy
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_arsenal_active
+			clr_country_flag = eu4r_md_arsenal_radical
+			clr_country_flag = eu4r_md_arsenal_gradual
+			set_country_flag = eu4r_md_arsenal_done
+			remove_country_modifier = eu4r_md_arsenal_interim
 		}
 	}
 	option = {
 		name = eu4r_modernization.9.b
 		ai_chance = { factor = 50 }
 		add_stability = 1
-		clr_country_flag = eu4r_md_arsenal_active
-		clr_country_flag = eu4r_md_arsenal_radical
-		clr_country_flag = eu4r_md_arsenal_gradual
-		set_country_flag = eu4r_md_arsenal_done
-		remove_country_modifier = eu4r_md_arsenal_interim
 		add_country_modifier = {
 			name = eu4r_md_arsenal_compromise
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_arsenal_active
+			clr_country_flag = eu4r_md_arsenal_radical
+			clr_country_flag = eu4r_md_arsenal_gradual
+			set_country_flag = eu4r_md_arsenal_done
+			remove_country_modifier = eu4r_md_arsenal_interim
 		}
 	}
 }
@@ -301,15 +341,21 @@ country_event = {
 		name = eu4r_modernization.5.a
 		ai_chance = { factor = 45 }
 		add_stability = -1
-		set_country_flag = eu4r_md_admin_radical
-		country_event = { id = eu4r_modernization.10 days = 545 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_admin_radical
+			country_event = { id = eu4r_modernization.10 days = 545 }
+		}
 	}
 	option = {
 		name = eu4r_modernization.5.b
 		ai_chance = { factor = 55 }
 		add_adm_power = -25
-		set_country_flag = eu4r_md_admin_gradual
-		country_event = { id = eu4r_modernization.10 days = 730 }
+		custom_tooltip = eu4r_md_chain_tt
+		hidden_effect = {
+			set_country_flag = eu4r_md_admin_gradual
+			country_event = { id = eu4r_modernization.10 days = 730 }
+		}
 	}
 }
 
@@ -331,28 +377,32 @@ country_event = {
 		else = {
 			add_corruption = 0.25
 		}
-		clr_country_flag = eu4r_md_admin_active
-		clr_country_flag = eu4r_md_admin_radical
-		clr_country_flag = eu4r_md_admin_gradual
-		set_country_flag = eu4r_md_admin_done
-		remove_country_modifier = eu4r_md_admin_interim
 		add_country_modifier = {
 			name = eu4r_md_admin_legacy
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_admin_active
+			clr_country_flag = eu4r_md_admin_radical
+			clr_country_flag = eu4r_md_admin_gradual
+			set_country_flag = eu4r_md_admin_done
+			remove_country_modifier = eu4r_md_admin_interim
 		}
 	}
 	option = {
 		name = eu4r_modernization.10.b
 		ai_chance = { factor = 50 }
 		add_stability = 1
-		clr_country_flag = eu4r_md_admin_active
-		clr_country_flag = eu4r_md_admin_radical
-		clr_country_flag = eu4r_md_admin_gradual
-		set_country_flag = eu4r_md_admin_done
-		remove_country_modifier = eu4r_md_admin_interim
 		add_country_modifier = {
 			name = eu4r_md_admin_compromise
 			duration = -1
+		}
+		hidden_effect = {
+			clr_country_flag = eu4r_md_admin_active
+			clr_country_flag = eu4r_md_admin_radical
+			clr_country_flag = eu4r_md_admin_gradual
+			set_country_flag = eu4r_md_admin_done
+			remove_country_modifier = eu4r_md_admin_interim
 		}
 	}
 }

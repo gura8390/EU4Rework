@@ -117,13 +117,13 @@ country_event = {
 			curia_treasury_size = 500
 		}
 		custom_tooltip = eu4r_papacy.20.a.tooltip
-		add_curia_treasury = -500
-		add_papal_influence = 25
-		add_country_modifier = {
-			name = eu4r_papal_crusade_patron
-			duration = 1095
-		}
 		hidden_effect = {
+			add_curia_treasury = -500
+			add_papal_influence = 25
+			add_country_modifier = {
+				name = eu4r_papal_crusade_patron
+				duration = 1095
+			}
 			# 默认回退目标：本国
 			save_global_event_target_as = eu4r_crusade_target
 			set_variable = { which = eu4r_crusade_compare value = -9999 }
@@ -160,12 +160,12 @@ country_event = {
 					modifier = eu4r_papal_gratitude_opinion
 				}
 			}
-		}
-		event_target:eu4r_crusade_target = {
-			add_treasury = 500
-			add_country_modifier = {
-				name = eu4r_crusade_fervor
-				duration = 730
+			event_target:eu4r_crusade_target = {
+				add_treasury = 500
+				add_country_modifier = {
+					name = eu4r_crusade_fervor
+					duration = 730
+				}
 			}
 		}
 		ai_chance = {
@@ -180,37 +180,37 @@ country_event = {
 			curia_treasury_size = 400
 		}
 		custom_tooltip = eu4r_papacy.20.b.tooltip
-		add_curia_treasury = -400
 		hidden_effect = {
+			add_curia_treasury = -400
 			eu4r_pick_cathedral_province_effect = yes
-		}
-		event_target:eu4r_cathedral_province = {
-			if = {
-				limit = {
-					NOT = { has_building = temple }
+			event_target:eu4r_cathedral_province = {
+				if = {
+					limit = {
+						NOT = { has_building = temple }
+					}
+					add_building = temple
 				}
-				add_building = temple
-			}
-			else_if = {
-				limit = {
-					NOT = { has_building = cathedral }
+				else_if = {
+					limit = {
+						NOT = { has_building = cathedral }
+					}
+					add_building = cathedral
 				}
-				add_building = cathedral
-			}
-			else = {
+				else = {
+					add_base_tax = 1
+					add_base_production = 1
+				}
+				# 永久 +1 基础税收
 				add_base_tax = 1
-				add_base_production = 1
+				add_province_modifier = {
+					name = eu4r_papal_cathedral_province
+					duration = -1
+				}
 			}
-			# 永久 +1 基础税收
-			add_base_tax = 1
-			add_province_modifier = {
-				name = eu4r_papal_cathedral_province
+			add_country_modifier = {
+				name = eu4r_papal_cathedral_patron
 				duration = -1
 			}
-		}
-		add_country_modifier = {
-			name = eu4r_papal_cathedral_patron
-			duration = -1
 		}
 		ai_chance = {
 			factor = 25
@@ -223,19 +223,22 @@ country_event = {
 		trigger = {
 			curia_treasury_size = 300
 		}
-		add_curia_treasury = -300
-		every_country = {
-			limit = {
-				religion = catholic
-				capital_scope = {
-					continent = europe
+		custom_tooltip = eu4r_papacy.20.c.tooltip
+		hidden_effect = {
+			add_curia_treasury = -300
+			every_country = {
+				limit = {
+					religion = catholic
+					capital_scope = {
+						continent = europe
+					}
+					NOT = { tag = ROOT }
 				}
-				NOT = { tag = ROOT }
-			}
-			add_aggressive_expansion = {
-				who = ROOT
-				value = -10
-				apply_calc = no
+				add_aggressive_expansion = {
+					who = ROOT
+					value = -10
+					apply_calc = no
+				}
 			}
 		}
 		ai_chance = {
@@ -250,31 +253,33 @@ country_event = {
 			curia_treasury_size = 500
 		}
 		custom_tooltip = eu4r_papacy.20.d.tooltip
-		add_curia_treasury = -500
-		add_treasury = 500
-		add_corruption = 1.5
-		add_reform_desire = 0.025
-		random = {
-			chance = 35
-			every_country = {
-				limit = {
-					religion = catholic
-					NOT = { tag = ROOT }
-					is_rival = ROOT
+		hidden_effect = {
+			add_curia_treasury = -500
+			add_treasury = 500
+			add_corruption = 1.5
+			add_reform_desire = 0.025
+			random = {
+				chance = 35
+				every_country = {
+					limit = {
+						religion = catholic
+						NOT = { tag = ROOT }
+						is_rival = ROOT
+					}
+					add_casus_belli = {
+						target = ROOT
+						type = cb_insult
+						months = 120
+					}
+					add_opinion = {
+						who = ROOT
+						modifier = eu4r_curia_scandal_opinion
+						years = 10
+					}
 				}
-				add_casus_belli = {
-					target = ROOT
-					type = cb_insult
-					months = 120
+				country_event = {
+					id = eu4r_papacy.21
 				}
-				add_opinion = {
-					who = ROOT
-					modifier = eu4r_curia_scandal_opinion
-					years = 10
-				}
-			}
-			country_event = {
-				id = eu4r_papacy.21
 			}
 		}
 		ai_chance = {

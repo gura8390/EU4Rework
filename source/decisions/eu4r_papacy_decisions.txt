@@ -12,10 +12,13 @@ country_decisions = {
 			always = yes
 		}
 		effect = {
-			eu4r_refresh_curia_scores_effect = yes
-			eu4r_calc_papal_score = yes
-			country_event = {
-				id = eu4r_papacy.10
+			custom_tooltip = eu4r_check_curia_score_tt
+			hidden_effect = {
+				eu4r_refresh_curia_scores_effect = yes
+				eu4r_calc_papal_score = yes
+				country_event = {
+					id = eu4r_papacy.10
+				}
 			}
 		}
 		ai_will_do = {
@@ -37,6 +40,8 @@ country_decisions = {
 			}
 		}
 		effect = {
+			custom_tooltip = eu4r_seize_papal_regency_tt
+			hidden_effect = {
 			save_global_event_target_as = eu4r_papal_usurper
 
 			# 剥夺旧实际教监
@@ -90,6 +95,7 @@ country_decisions = {
 					id = eu4r_papacy.11
 				}
 			}
+			}
 		}
 		ai_will_do = {
 			factor = 0
@@ -112,10 +118,13 @@ country_decisions = {
 			always = yes
 		}
 		effect = {
-			clr_country_flag = eu4r_curia_treasury_cd
-			set_country_flag = eu4r_curia_treasury_cd
-			country_event = {
-				id = eu4r_papacy.20
+			custom_tooltip = eu4r_manage_curia_treasury_tt
+			hidden_effect = {
+				clr_country_flag = eu4r_curia_treasury_cd
+				set_country_flag = eu4r_curia_treasury_cd
+				country_event = {
+					id = eu4r_papacy.20
+				}
 			}
 		}
 		ai_will_do = {
