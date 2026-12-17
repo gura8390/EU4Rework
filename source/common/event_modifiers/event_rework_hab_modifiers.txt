@@ -1,0 +1,265 @@
+# EventRework - 奥地利（HAB）事件修正
+# 所有修正以 er_hab_ 开头，避免与原版冲突
+
+# 勃艮第之婚：西境得援，商路相通
+er_hab_burgundian_match = {
+	diplomatic_reputation = 1
+	prestige = 0.25
+}
+
+# 西班牙之婚：地中海之利，王家之荣
+er_hab_spanish_match = {
+	prestige = 0.5
+}
+
+# 双婚之约：两家共奉一君之望
+er_hab_double_marriage = {
+	diplomatic_reputation = 2
+	prestige = 0.5
+}
+
+# 富格尔信贷：以矿为质，贷金济急
+er_hab_fugger_credit = {
+	interest = -0.5
+	global_tax_modifier = 0.03
+}
+
+# 蒂罗尔银矿：官营矿冶，岁出有常
+er_hab_tirol_mine = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 矿税加征：取之于矿，怨之于民
+er_hab_mining_tax = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 帝国宫廷法院：以法统诸侯，以讼代兵
+er_hab_reichskammergericht = {
+	global_unrest = -1
+	adm_tech_cost_modifier = -0.03
+}
+
+# 军事边境：移民屯戍，世守其土
+er_hab_military_frontier = {
+	land_forcelimit_modifier = 0.05
+	land_maintenance_modifier = -0.05
+}
+
+# 克罗地亚边镇：以边地委之贵族
+er_hab_croatian_march = {
+	land_forcelimit_modifier = 0.03
+	global_tax_modifier = -0.02
+}
+
+# 边军：世居其地，习于战斗
+er_hab_grenzer_regiments = {
+	infantry_power = 0.05
+	manpower_recovery_speed = 0.1
+}
+
+# 朝廷统兵：收军区之权，遣将镇之
+er_hab_central_command = {
+	discipline = 0.02
+	land_maintenance_modifier = 0.03
+}
+
+# 布拉格宫廷：居中以镇波西米亚
+er_hab_prague_court = {
+	prestige = 0.5
+	global_unrest = 1
+}
+
+# 双都之制：维也纳与布拉格并峙
+er_hab_dual_capital = {
+	adm_tech_cost_modifier = -0.03
+	global_tax_modifier = 0.02
+}
+
+# 波西米亚集权：废其特权，行中央之制
+er_hab_centralize_bohemia = {
+	global_tax_modifier = 0.05
+	global_unrest = 2
+}
+
+# 多瑙河关税：一河之税，尽归王库
+er_hab_danube_tariff = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.05
+}
+
+# 多瑙河运河：凿滩通舟，货畅其流
+er_hab_danube_canal = {
+	trade_efficiency = 0.05
+	build_cost = -0.05
+}
+
+# 宫廷乐团：歌剧之声，示诸邦以荣
+er_hab_court_opera = {
+	prestige = 0.5
+	global_unrest = -1
+}
+
+# 巴洛克宫室：壮丽以示威，糜费以伤财
+er_hab_baroque_palace = {
+	prestige = 1
+	build_cost = 0.05
+}
+
+# 特蕾莎重商：王家工场，禁外货之入
+er_hab_theresian_reform = {
+	production_efficiency = 0.05
+	state_maintenance_modifier = -0.05
+}
+
+# 均赋：废贵族教士之免税
+er_hab_tax_reform = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 国债：以债养兵，岁息日重
+er_hab_state_debt = {
+	interest = 0.5
+	stability_cost_modifier = 0.05
+}
+
+# 约瑟夫敕令：废修道院，收其田产
+er_hab_josephine_reforms = {
+	adm_tech_cost_modifier = -0.05
+	global_unrest = 1
+}
+
+# 宗教宽令：诸教并容，各安其业
+er_hab_religious_patent = {
+	tolerance_heretic = 1
+	global_unrest = -1
+}
+
+# 会议体系：以正统与均势为纲
+er_hab_congress_system = {
+	diplomatic_reputation = 2
+	prestige = 0.5
+}
+
+# 索还旧地：复二十年之失
+er_hab_restoration_land = {
+	core_creation = -0.05
+	global_unrest = 1
+}
+
+# 神圣同盟：共保旧制，互援其君
+er_hab_holy_alliance = {
+	diplomatic_reputation = 1
+	global_unrest = -1
+}
+
+# 耶稣会宫廷：召耶稣会士入宫廷与大学，重整公教教务
+er_hab_jesuit_court = {
+	tolerance_own = 1
+	adm_tech_cost_modifier = -0.03
+}
+
+# 宗教和平令：许新教贵族保留礼拜与堂产，只禁夺公教堂
+er_hab_religious_peace_edict = {
+	tolerance_heretic = 1
+	global_unrest = -1
+}
+
+# 王室巡查：派专员清查新教贵族领地，夺其堂产禁其传道
+er_hab_catholic_visitation = {
+	tolerance_heretic = -1
+	global_tax_modifier = 0.03
+}
+
+# 宗教改革委员会：遣专员入领地，拒改宗者夺堂产与免税权
+er_hab_reformation_commission = {
+	tolerance_heretic = -2
+	global_tax_modifier = 0.04
+}
+
+# 宗教对话会：召集诸侯与领地代表，以礼拜自由换纳税助饷
+er_hab_confessional_dialogue = {
+	stability_cost_modifier = -0.04
+	tolerance_heretic = 1
+}
+
+# 驻军敕令：以军队进驻新教贵族城堡，限牧师出境
+er_hab_garrison_edict = {
+	land_forcelimit_modifier = 0.05
+	global_unrest = 1
+}
+
+# 归还敕令：收回宗教改革以来世俗化的教产，以武力执行
+er_hab_restoration_edict = {
+	global_tax_modifier = 0.04
+	global_unrest = 2
+}
+
+# 帝国妥协：开帝国议会，承认新旧并存以换诸侯拥戴皇权
+er_hab_imperial_compromise = {
+	diplomatic_reputation = 1
+	stability_cost_modifier = -0.05
+}
+
+# 世袭领地集权：统一世袭诸邦税册、常备军与行政官署
+er_hab_habsburg_centralization = {
+	global_tax_modifier = 0.04
+	state_maintenance_modifier = -0.05
+}
+
+# 国事诏书使团：遣使赴英荷与帝国诸邦，以商约联姻换承认
+er_hab_pragmatic_embassies = {
+	diplomatic_reputation = 2
+	prestige = 0.25
+}
+
+# 匈牙利之约：许匈牙利与波希米亚贵族保留旧宪与免税之权
+er_hab_hungarian_compact = {
+	stability_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+# 国事诏书军备：扩常备军与边境要塞，以武力威慑诸邦
+er_hab_pragmatic_army = {
+	land_forcelimit_modifier = 0.1
+	discipline = 0.02
+}
+
+# 诸邦立约：确认匈牙利波希米亚宪制免税旧权，换其纳税拥戴
+er_hab_estates_compact = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.03
+}
+
+# 统一军役税：以王室军队与专员清丈诸邦税册，不允免税特权
+er_hab_unified_war_tax = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 列强杠杆：以尼德兰意大利领土商约换英荷支持，压低邦议要价
+er_hab_alliance_leverage = {
+	diplomatic_reputation = 1
+	trade_efficiency = 0.04
+}
+
+# 统一行政：设国务会议，统一税册与常备军，行开明专制
+er_hab_unified_administration = {
+	global_tax_modifier = 0.05
+	state_maintenance_modifier = -0.05
+}
+
+# 邦国自治：尊重诸邦议会与旧宪，按期纳税共御外侮
+er_hab_provincial_autonomy = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 折中新政：税务军务归中央，宗教语言地方司法仍归邦议会
+er_hab_hybrid_reform = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.03
+}

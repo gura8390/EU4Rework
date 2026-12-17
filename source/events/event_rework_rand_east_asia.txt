@@ -1,0 +1,2731 @@
+namespace = event_rework_rand_ea
+
+# EventRework - 第九阶段随机事件池：东亚/中华文化圈（上，20 事件）
+# 触发：OR = { technology_group = chinese religion = confucianism religion = shinto religion = mahayana }
+# 防连刷：每事件 30 年冷却（er_rea_N_cd，10950 日），immediate 清旧旗并重设
+# 数值铁律：金币收支均为固定数额，修正持续 5-10 年（1825-3650 日）
+
+# ===== 1. 乡试舞弊案 =====
+country_event = {
+	id = event_rework_rand_ea.1
+	title = event_rework_rand_ea.1.title
+	desc = event_rework_rand_ea.1.desc
+	picture = ACCUSATION_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_1_cd }
+			had_country_flag = {
+				flag = er_rea_1_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 480
+	}
+	immediate = {
+		clr_country_flag = er_rea_1_cd
+		set_country_flag = er_rea_1_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.1.a
+		add_adm_power = 50
+		add_stability = -1
+		add_legitimacy = 5
+		add_country_modifier = {
+			name = er_rea_exam_purge
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.1.b
+		add_stability = 1
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_exam_compromise
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.1.c
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_exam_review
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 2. 官盐私贩查缉 =====
+country_event = {
+	id = event_rework_rand_ea.2
+	title = event_rework_rand_ea.2.title
+	desc = event_rework_rand_ea.2.desc
+	picture = ECONOMY_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_2_cd }
+			had_country_flag = {
+				flag = er_rea_2_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 492
+	}
+	immediate = {
+		clr_country_flag = er_rea_2_cd
+		set_country_flag = er_rea_2_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.2.a
+		add_treasury = 75
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_salt_crackdown
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.2.b
+		add_treasury = -50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_salt_price_cut
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.2.c
+		add_treasury = 50
+		add_mercantilism = 3
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_salt_licenses
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 3. 宗族义田兴学 =====
+country_event = {
+	id = event_rework_rand_ea.3
+	title = event_rework_rand_ea.3.title
+	desc = event_rework_rand_ea.3.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_3_cd }
+			had_country_flag = {
+				flag = er_rea_3_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 504
+	}
+	immediate = {
+		clr_country_flag = er_rea_3_cd
+		set_country_flag = er_rea_3_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.3.a
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_charity_estates
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.3.b
+		add_treasury = 25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_open_charity_schools
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.3.c
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_land_register_audit
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 4. 地方书院讲会 =====
+country_event = {
+	id = event_rework_rand_ea.4
+	title = event_rework_rand_ea.4.title
+	desc = event_rework_rand_ea.4.desc
+	picture = UNIVERSITY_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_4_cd }
+			had_country_flag = {
+				flag = er_rea_4_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 516
+	}
+	immediate = {
+		clr_country_flag = er_rea_4_cd
+		set_country_flag = er_rea_4_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.4.a
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_academy_lectures
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.4.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_academy_controls
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.4.c
+		add_dip_power = 25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_academy_council
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 5. 河工堤防岁修 =====
+country_event = {
+	id = event_rework_rand_ea.5
+	title = event_rework_rand_ea.5.title
+	desc = event_rework_rand_ea.5.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_5_cd }
+			had_country_flag = {
+				flag = er_rea_5_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 528
+	}
+	immediate = {
+		clr_country_flag = er_rea_5_cd
+		set_country_flag = er_rea_5_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.5.a
+		add_treasury = -80
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_dike_overhaul
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.5.b
+		add_treasury = 25
+		add_manpower = 2
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_annual_dike_levy
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.5.c
+		add_adm_power = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_dike_inspection
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 6. 海防哨所巡检 =====
+country_event = {
+	id = event_rework_rand_ea.6
+	title = event_rework_rand_ea.6.title
+	desc = event_rework_rand_ea.6.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_6_cd }
+			had_country_flag = {
+				flag = er_rea_6_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 540
+	}
+	immediate = {
+		clr_country_flag = er_rea_6_cd
+		set_country_flag = er_rea_6_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.6.a
+		add_treasury = -60
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_rea_coastal_guard
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.6.b
+		add_treasury = -25
+		add_sailors = 1500
+		add_country_modifier = {
+			name = er_rea_fisher_militia
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.6.c
+		add_treasury = 50
+		add_mercantilism = 3
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_merchant_privateers
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 7. 茶行商帮纠纷 =====
+country_event = {
+	id = event_rework_rand_ea.7
+	title = event_rework_rand_ea.7.title
+	desc = event_rework_rand_ea.7.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_7_cd }
+			had_country_flag = {
+				flag = er_rea_7_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 552
+	}
+	immediate = {
+		clr_country_flag = er_rea_7_cd
+		set_country_flag = er_rea_7_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.7.a
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_free_tea_market
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.7.b
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_tea_guild_rules
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.7.c
+		add_treasury = 75
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_tea_monopoly
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 8. 江南织造丝行涨价 =====
+country_event = {
+	id = event_rework_rand_ea.8
+	title = event_rework_rand_ea.8.title
+	desc = event_rework_rand_ea.8.desc
+	picture = BURGHER_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_8_cd }
+			had_country_flag = {
+				flag = er_rea_8_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 564
+	}
+	immediate = {
+		clr_country_flag = er_rea_8_cd
+		set_country_flag = er_rea_8_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.8.a
+		add_treasury = -80
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_silk_price_control
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.8.b
+		add_treasury = -25
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_rea_silk_market_adjust
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.8.c
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_silk_price_fix
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 9. 常平仓义仓赈灾 =====
+country_event = {
+	id = event_rework_rand_ea.9
+	title = event_rework_rand_ea.9.title
+	desc = event_rework_rand_ea.9.desc
+	picture = FAMINE_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_9_cd }
+			had_country_flag = {
+				flag = er_rea_9_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 576
+	}
+	immediate = {
+		clr_country_flag = er_rea_9_cd
+		set_country_flag = er_rea_9_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.9.a
+		add_treasury = -75
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_granary_relief
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.9.b
+		add_treasury = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_grain_price_edict
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.9.c
+		add_treasury = -25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_charity_granary_rules
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 10. 乡约保甲整顿 =====
+country_event = {
+	id = event_rework_rand_ea.10
+	title = event_rework_rand_ea.10.title
+	desc = event_rework_rand_ea.10.desc
+	picture = SEJM_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_10_cd }
+			had_country_flag = {
+				flag = er_rea_10_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 588
+	}
+	immediate = {
+		clr_country_flag = er_rea_10_cd
+		set_country_flag = er_rea_10_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.10.a
+		add_adm_power = 50
+		add_manpower = 3
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_baojia_network
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.10.b
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_clan_baojia
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.10.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_light_policing
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 11. 铜钱私铸案 =====
+country_event = {
+	id = event_rework_rand_ea.11
+	title = event_rework_rand_ea.11.title
+	desc = event_rework_rand_ea.11.desc
+	picture = BANKRUPTCY_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_11_cd }
+			had_country_flag = {
+				flag = er_rea_11_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+	immediate = {
+		clr_country_flag = er_rea_11_cd
+		set_country_flag = er_rea_11_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.11.a
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_coin_crackdown
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.11.b
+		add_treasury = -75
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_coin_recoinage
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.11.c
+		add_treasury = 50
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_coin_laissez
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 12. 驿站夫役过重 =====
+country_event = {
+	id = event_rework_rand_ea.12
+	title = event_rework_rand_ea.12.title
+	desc = event_rework_rand_ea.12.desc
+	picture = ADVISOR_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_12_cd }
+			had_country_flag = {
+				flag = er_rea_12_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 486
+	}
+	immediate = {
+		clr_country_flag = er_rea_12_cd
+		set_country_flag = er_rea_12_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.12.a
+		add_treasury = -50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_postal_reform
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.12.b
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_postal_audit
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.12.c
+		add_treasury = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_postal_levy
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 13. 名医瘟疫施药 =====
+country_event = {
+	id = event_rework_rand_ea.13
+	title = event_rework_rand_ea.13.title
+	desc = event_rework_rand_ea.13.desc
+	picture = CITY_VIEW_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_13_cd }
+			had_country_flag = {
+				flag = er_rea_13_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 498
+	}
+	immediate = {
+		clr_country_flag = er_rea_13_cd
+		set_country_flag = er_rea_13_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.13.a
+		add_treasury = -75
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_plague_pharmacy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.13.b
+		add_treasury = -25
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_rea_medicine_trade
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.13.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_plague_quarantine
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 14. 书坊雕版禁书风波 =====
+country_event = {
+	id = event_rework_rand_ea.14
+	title = event_rework_rand_ea.14.title
+	desc = event_rework_rand_ea.14.desc
+	picture = BIG_BOOK_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_14_cd }
+			had_country_flag = {
+				flag = er_rea_14_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 510
+	}
+	immediate = {
+		clr_country_flag = er_rea_14_cd
+		set_country_flag = er_rea_14_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.14.a
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_book_censorship
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.14.b
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_selective_censorship
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.14.c
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_rea_free_printing_tax
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 15. 漕船搁浅抢运 =====
+country_event = {
+	id = event_rework_rand_ea.15
+	title = event_rework_rand_ea.15.title
+	desc = event_rework_rand_ea.15.desc
+	picture = HARBOUR_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_15_cd }
+			had_country_flag = {
+				flag = er_rea_15_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 522
+	}
+	immediate = {
+		clr_country_flag = er_rea_15_cd
+		set_country_flag = er_rea_15_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.15.a
+		add_treasury = -60
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_grand_canal_dredge
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.15.b
+		add_treasury = -25
+		add_mil_power = 25
+		add_manpower = 2
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_grain_convoy
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.15.c
+		add_treasury = 75
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_tax_silver_conversion
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 16. 边关茶马互市纠纷 =====
+country_event = {
+	id = event_rework_rand_ea.16
+	title = event_rework_rand_ea.16.title
+	desc = event_rework_rand_ea.16.desc
+	picture = BORDER_TENSION_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_16_cd }
+			had_country_flag = {
+				flag = er_rea_16_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 534
+	}
+	immediate = {
+		clr_country_flag = er_rea_16_cd
+		set_country_flag = er_rea_16_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.16.a
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_tea_horse_control
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.16.b
+		add_treasury = -25
+		add_stability = 1
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_rea_tea_horse_accord
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.16.c
+		add_treasury = 25
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_rea_border_free_trade
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 17. 矿监税使扰民 =====
+country_event = {
+	id = event_rework_rand_ea.17
+	title = event_rework_rand_ea.17.title
+	desc = event_rework_rand_ea.17.desc
+	picture = CORRUPTION_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_17_cd }
+			had_country_flag = {
+				flag = er_rea_17_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 546
+	}
+	immediate = {
+		clr_country_flag = er_rea_17_cd
+		set_country_flag = er_rea_17_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.17.a
+		add_treasury = -50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_abandon_mining_tax
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.17.b
+		add_treasury = 75
+		add_stability = -2
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_mining_tax_survives
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.17.c
+		add_treasury = 50
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_provincial_tax_collection
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+}
+
+# ===== 18. 地方名儒献策 =====
+country_event = {
+	id = event_rework_rand_ea.18
+	title = event_rework_rand_ea.18.title
+	desc = event_rework_rand_ea.18.desc
+	picture = COURT_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_18_cd }
+			had_country_flag = {
+				flag = er_rea_18_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 558
+	}
+	immediate = {
+		clr_country_flag = er_rea_18_cd
+		set_country_flag = er_rea_18_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.18.a
+		add_treasury = -25
+		add_adm_power = 25
+		add_stability = 1
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_rea_scholar_adviser
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.18.b
+		add_prestige = 5
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_scholar_honor
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.18.c
+		add_stability = 1
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_suppress_scholars
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 19. 水旱蝗灾祈雨 =====
+country_event = {
+	id = event_rework_rand_ea.19
+	title = event_rework_rand_ea.19.title
+	desc = event_rework_rand_ea.19.desc
+	picture = FARMING_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_19_cd }
+			had_country_flag = {
+				flag = er_rea_19_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 570
+	}
+	immediate = {
+		clr_country_flag = er_rea_19_cd
+		set_country_flag = er_rea_19_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.19.a
+		add_treasury = -80
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_disaster_tax_relief
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.19.b
+		add_treasury = -25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_locust_compensation
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.19.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_prayer_and_austerity
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 20. 渔户海商争港 =====
+country_event = {
+	id = event_rework_rand_ea.20
+	title = event_rework_rand_ea.20.title
+	desc = event_rework_rand_ea.20.desc
+	picture = TRADE_GOODS_FURS_FISH_AND_SALT_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_20_cd }
+			had_country_flag = {
+				flag = er_rea_20_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 582
+	}
+	immediate = {
+		clr_country_flag = er_rea_20_cd
+		set_country_flag = er_rea_20_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.20.a
+		add_treasury = 50
+		add_stability = 1
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_rea_dual_harbor_charter
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.20.b
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_fisher_port_closure
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.20.c
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_rea_deepwater_port
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 21. 地方乡绅争水利 =====
+country_event = {
+	id = event_rework_rand_ea.21
+	title = event_rework_rand_ea.21.title
+	desc = event_rework_rand_ea.21.desc
+	picture = BORDER_TENSION_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_21_cd }
+			had_country_flag = {
+				flag = er_rea_21_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 490
+	}
+	immediate = {
+		clr_country_flag = er_rea_21_cd
+		set_country_flag = er_rea_21_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.21.a
+		add_treasury = -25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_water_dispute_rule
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.21.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_water_compensation
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.21.c
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_canal_elders
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 22. 盐商捐纳功名 =====
+country_event = {
+	id = event_rework_rand_ea.22
+	title = event_rework_rand_ea.22.title
+	desc = event_rework_rand_ea.22.desc
+	picture = BURGHER_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_22_cd }
+			had_country_flag = {
+				flag = er_rea_22_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 502
+	}
+	immediate = {
+		clr_country_flag = er_rea_22_cd
+		set_country_flag = er_rea_22_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.22.a
+		add_treasury = 100
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_office_purchase
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.22.b
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_merit_only
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.22.c
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_honorary_ranks
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 23. 边镇逃兵回乡 =====
+country_event = {
+	id = event_rework_rand_ea.23
+	title = event_rework_rand_ea.23.title
+	desc = event_rework_rand_ea.23.desc
+	picture = LAND_MILITARY_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_23_cd }
+			had_country_flag = {
+				flag = er_rea_23_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 514
+	}
+	immediate = {
+		clr_country_flag = er_rea_23_cd
+		set_country_flag = er_rea_23_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.23.a
+		add_mil_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_deserter_crackdown
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.23.b
+		add_treasury = -50
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_rea_deserter_amnesty
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.23.c
+		add_adm_power = 50
+		add_treasury = -25
+		add_country_modifier = {
+			name = er_rea_pay_arrears
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 24. 古寺藏经重修 =====
+country_event = {
+	id = event_rework_rand_ea.24
+	title = event_rework_rand_ea.24.title
+	desc = event_rework_rand_ea.24.desc
+	picture = BUDDHA_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_24_cd }
+			had_country_flag = {
+				flag = er_rea_24_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 526
+	}
+	immediate = {
+		clr_country_flag = er_rea_24_cd
+		set_country_flag = er_rea_24_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.24.a
+		add_treasury = -50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_sutra_restoration
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.24.b
+		add_treasury = -25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_sutra_library
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.24.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_temple_endowment
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 25. 市舶番商争讼 =====
+country_event = {
+	id = event_rework_rand_ea.25
+	title = event_rework_rand_ea.25.title
+	desc = event_rework_rand_ea.25.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_25_cd }
+			had_country_flag = {
+				flag = er_rea_25_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 538
+	}
+	immediate = {
+		clr_country_flag = er_rea_25_cd
+		set_country_flag = er_rea_25_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.25.a
+		add_treasury = 50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_rea_foreign_merchant_protection
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.25.b
+		add_treasury = 75
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_official_shopkeepers
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.25.c
+		add_treasury = -25
+		add_country_modifier = {
+			name = er_rea_strict_maritime_ban
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 26. 地方戏班讽刺时政 =====
+country_event = {
+	id = event_rework_rand_ea.26
+	title = event_rework_rand_ea.26.title
+	desc = event_rework_rand_ea.26.desc
+	picture = THEATRE_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_26_cd }
+			had_country_flag = {
+				flag = er_rea_26_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 550
+	}
+	immediate = {
+		clr_country_flag = er_rea_26_cd
+		set_country_flag = er_rea_26_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.26.a
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_theatre_censorship
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.26.b
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_selective_theatre_rules
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.26.c
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_theatre_registration
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 27. 瓷窑薪柴短缺 =====
+country_event = {
+	id = event_rework_rand_ea.27
+	title = event_rework_rand_ea.27.title
+	desc = event_rework_rand_ea.27.desc
+	picture = ECONOMY_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_27_cd }
+			had_country_flag = {
+				flag = er_rea_27_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 562
+	}
+	immediate = {
+		clr_country_flag = er_rea_27_cd
+		set_country_flag = er_rea_27_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.27.a
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_kiln_firewood
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.27.b
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_coal_kilns
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.27.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_forest_protection
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 28. 农书新法推广 =====
+country_event = {
+	id = event_rework_rand_ea.28
+	title = event_rework_rand_ea.28.title
+	desc = event_rework_rand_ea.28.desc
+	picture = FARMING_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_28_cd }
+			had_country_flag = {
+				flag = er_rea_28_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 574
+	}
+	immediate = {
+		clr_country_flag = er_rea_28_cd
+		set_country_flag = er_rea_28_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.28.a
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_agricultural_manual
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.28.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_traditional_farming
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.28.c
+		add_treasury = 25
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_tenant_trial
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 29. 府学贡生请愿 =====
+country_event = {
+	id = event_rework_rand_ea.29
+	title = event_rework_rand_ea.29.title
+	desc = event_rework_rand_ea.29.desc
+	picture = UNIVERSITY_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_29_cd }
+			had_country_flag = {
+				flag = er_rea_29_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 586
+	}
+	immediate = {
+		clr_country_flag = er_rea_29_cd
+		set_country_flag = er_rea_29_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.29.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_academy_endowment_drive
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.29.b
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_academy_calm
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.29.c
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_academy_discipline
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 30. 武举骑射考校 =====
+country_event = {
+	id = event_rework_rand_ea.30
+	title = event_rework_rand_ea.30.title
+	desc = event_rework_rand_ea.30.desc
+	picture = MILITARY_CAMP_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_30_cd }
+			had_country_flag = {
+				flag = er_rea_30_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 598
+	}
+	immediate = {
+		clr_country_flag = er_rea_30_cd
+		set_country_flag = er_rea_30_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.30.a
+		add_mil_power = 25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_martial_exam_reform
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.30.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_martial_exam_old
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.30.c
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_rea_martial_academy
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 31. 漕帮私带货船 =====
+country_event = {
+	id = event_rework_rand_ea.31
+	title = event_rework_rand_ea.31.title
+	desc = event_rework_rand_ea.31.desc
+	picture = HARBOUR_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_31_cd }
+			had_country_flag = {
+				flag = er_rea_31_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 482
+	}
+	immediate = {
+		clr_country_flag = er_rea_31_cd
+		set_country_flag = er_rea_31_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.31.a
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_canal_gang_crackdown
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.31.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_allowed_cargo
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.31.c
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_grain_sailor_pay
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 32. 驿道匪患清剿 =====
+country_event = {
+	id = event_rework_rand_ea.32
+	title = event_rework_rand_ea.32.title
+	desc = event_rework_rand_ea.32.desc
+	picture = BORDER_TENSION_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_32_cd }
+			had_country_flag = {
+				flag = er_rea_32_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 494
+	}
+	immediate = {
+		clr_country_flag = er_rea_32_cd
+		set_country_flag = er_rea_32_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.32.a
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_rea_bandit_clearance
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.32.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_bandit_amnesty
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.32.c
+		add_treasury = -25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_post_road_guards
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 33. 地方钱庄挤兑 =====
+country_event = {
+	id = event_rework_rand_ea.33
+	title = event_rework_rand_ea.33.title
+	desc = event_rework_rand_ea.33.desc
+	picture = BANKRUPTCY_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_33_cd }
+			had_country_flag = {
+				flag = er_rea_33_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 506
+	}
+	immediate = {
+		clr_country_flag = er_rea_33_cd
+		set_country_flag = er_rea_33_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.33.a
+		add_treasury = -60
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_official_bank_relief
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.33.b
+		add_treasury = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_bank_run_crackdown
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.33.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_silver_only_policy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 34. 贡茶采办扰民 =====
+country_event = {
+	id = event_rework_rand_ea.34
+	title = event_rework_rand_ea.34.title
+	desc = event_rework_rand_ea.34.desc
+	picture = TRADE_GOODS_FURS_FISH_AND_SALT_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_34_cd }
+			had_country_flag = {
+				flag = er_rea_34_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 518
+	}
+	immediate = {
+		clr_country_flag = er_rea_34_cd
+		set_country_flag = er_rea_34_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.34.a
+		add_treasury = -30
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_tribute_tea_reform
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.34.b
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_tribute_tea_audit
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.34.c
+		add_treasury = 25
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_rea_tribute_tea_commuted
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 35. 火药库失火案 =====
+country_event = {
+	id = event_rework_rand_ea.35
+	title = event_rework_rand_ea.35.title
+	desc = event_rework_rand_ea.35.desc
+	picture = FORT_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_35_cd }
+			had_country_flag = {
+				flag = er_rea_35_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 530
+	}
+	immediate = {
+		clr_country_flag = er_rea_35_cd
+		set_country_flag = er_rea_35_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.35.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_powder_magazine_reform
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.35.b
+		add_treasury = -50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_powder_safety_rules
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.35.c
+		add_treasury = -25
+		add_stability = 1
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_rea_powder_coverup
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 36. 山林禁伐与炭户生计 =====
+country_event = {
+	id = event_rework_rand_ea.36
+	title = event_rework_rand_ea.36.title
+	desc = event_rework_rand_ea.36.desc
+	picture = FARMING_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_36_cd }
+			had_country_flag = {
+				flag = er_rea_36_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 542
+	}
+	immediate = {
+		clr_country_flag = er_rea_36_cd
+		set_country_flag = er_rea_36_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.36.a
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_forest_guard
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.36.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_charcoal_licenses
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.36.c
+		add_treasury = 50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_timber_concessions
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 37. 勋贵圈地纠纷 =====
+country_event = {
+	id = event_rework_rand_ea.37
+	title = event_rework_rand_ea.37.title
+	desc = event_rework_rand_ea.37.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_37_cd }
+			had_country_flag = {
+				flag = er_rea_37_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 554
+	}
+	immediate = {
+		clr_country_flag = er_rea_37_cd
+		set_country_flag = er_rea_37_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.37.a
+		add_treasury = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_noble_land_restore
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.37.b
+		add_treasury = -40
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_land_swap_settlement
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.37.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_noble_estates_compromise
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 38. 侨商返乡修桥铺路 =====
+country_event = {
+	id = event_rework_rand_ea.38
+	title = event_rework_rand_ea.38.title
+	desc = event_rework_rand_ea.38.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_38_cd }
+			had_country_flag = {
+				flag = er_rea_38_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 566
+	}
+	immediate = {
+		clr_country_flag = er_rea_38_cd
+		set_country_flag = er_rea_38_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.38.a
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_overseas_donations
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.38.b
+		add_treasury = 25
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_rea_toll_bridge
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.38.c
+		add_stability = 1
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_rea_charitable_works_honor
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 39. 历法推算偏差争议 =====
+country_event = {
+	id = event_rework_rand_ea.39
+	title = event_rework_rand_ea.39.title
+	desc = event_rework_rand_ea.39.desc
+	picture = BIG_BOOK_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_39_cd }
+			had_country_flag = {
+				flag = er_rea_39_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 578
+	}
+	immediate = {
+		clr_country_flag = er_rea_39_cd
+		set_country_flag = er_rea_39_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.39.a
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_rea_calendar_reform
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.39.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_old_calendar_repair
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.39.c
+		add_treasury = -25
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_calendar_trials
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 40. 地方府志编修 =====
+country_event = {
+	id = event_rework_rand_ea.40
+	title = event_rework_rand_ea.40.title
+	desc = event_rework_rand_ea.40.desc
+	picture = CULTURE_eventPicture
+
+	trigger = {
+		OR = {
+			technology_group = chinese
+			religion = confucianism
+			religion = shinto
+			religion = mahayana
+		}
+		OR = {
+			NOT = { has_country_flag = er_rea_40_cd }
+			had_country_flag = {
+				flag = er_rea_40_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 590
+	}
+	immediate = {
+		clr_country_flag = er_rea_40_cd
+		set_country_flag = er_rea_40_cd
+	}
+
+	option = {
+		name = event_rework_rand_ea.40.a
+		add_adm_power = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_rea_gazetteer_truth
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.40.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_rea_gazetteer_prudence
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_ea.40.c
+		add_treasury = -40
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_rea_gazetteer_literary
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

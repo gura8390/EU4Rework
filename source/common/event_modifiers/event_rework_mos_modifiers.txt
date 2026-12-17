@@ -1,0 +1,326 @@
+# EventRework - 莫斯科/俄罗斯（MOS）事件修正
+# 所有修正以 er_mos_ 开头，避免与原版冲突
+
+# 第三罗马：承其名，立自主之教会
+er_mos_third_rome = {
+	prestige = 0.5
+	global_missionary_strength = 0.01
+}
+
+# 拜占庭之姻：以礼法自固
+er_mos_byzantine_marriage = {
+	diplomatic_reputation = 1
+	legitimacy = 0.5
+}
+
+# 务实之政：不争虚名，专意田赋
+er_mos_pragmatic_rule = {
+	global_tax_modifier = 0.03
+	state_maintenance_modifier = -0.03
+}
+
+# 兼并诺夫哥罗德：废其议会，编户输赋
+er_mos_novgorod_annex = {
+	local_tax_modifier = 0.1
+	local_unrest = 1
+}
+
+# 诺夫哥罗德岁贡：存其自治，取其货利
+er_mos_novgorod_tribute = {
+	local_tax_modifier = 0.15
+	local_production_efficiency = 0.05
+}
+
+# 与汉萨重订商约：波罗的海之货复通
+er_mos_hanse_treaty = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 迁商于莫斯科：商贾云集，市易日盛
+er_mos_resettled_merchants = {
+	trade_efficiency = 0.05
+	build_cost = -0.03
+}
+
+# 诺夫哥罗德之港：波罗的海之舶辐辏
+er_mos_novgorod_port = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 商团之特权：免其杂役，许其自市
+er_mos_merchant_privilege = {
+	global_tax_modifier = 0.03
+	global_unrest = -1
+}
+
+# 特辖制：分国为二，密探四出
+er_mos_oprichnina = {
+	global_tax_modifier = 0.04
+	global_unrest = 2
+}
+
+# 只罪其首：宽其胁从，人心稍安
+er_mos_limited_terror = {
+	global_unrest = 1
+	stability_cost_modifier = -0.03
+}
+
+# 贵族之会：与旧族共治
+er_mos_noble_council = {
+	cavalry_cost = -0.05
+	global_tax_modifier = -0.03
+}
+
+# 复旧族之位：还其田产，收其忠心
+er_mos_restore_old_families = {
+	cavalry_cost = -0.05
+	legitimacy = 0.5
+}
+
+# 续行清查：株连不已，人人自危
+er_mos_continue_purge = {
+	global_unrest = 1
+	land_morale = 0.03
+}
+
+# 缙绅会议：召集四方，共议国是
+er_mos_zemsky_sobor = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 西伯利亚毛皮：貂皮、狐皮，岁输于库
+er_mos_siberian_fur = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 毛皮专营：尽收其利，而商怨其壅
+er_mos_fur_monopoly = {
+	global_tax_modifier = 0.05
+	yearly_corruption = 0.1
+}
+
+# 西伯利亚通商：以货易皮，以盟固边
+er_mos_siberian_trade = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 缙绅拥立：新朝得众，人心稍定
+er_mos_romanov_sobor = {
+	legitimacy = 1
+	stability_cost_modifier = -0.05
+}
+
+# 服役贵族：以田养兵，以兵卫国
+er_mos_service_nobility = {
+	manpower_recovery_speed = 0.05
+	cavalry_cost = -0.05
+}
+
+# 与波兰议和：息兵于西，专意于东
+er_mos_polish_peace = {
+	diplomatic_reputation = 1
+	global_tax_modifier = 0.02
+}
+
+# 大使团：亲历西欧，学其技艺
+er_mos_grand_embassy = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 遣使代往：取其图籍，习其法度
+er_mos_foreign_study = {
+	dip_tech_cost_modifier = -0.05
+	trade_efficiency = 0.03
+}
+
+# 罢其新政：守旧如故，人心稍安
+er_mos_cancel_reform = {
+	stability_cost_modifier = -0.03
+	adm_tech_cost_modifier = 0.03
+}
+
+# 涅瓦河口之城：凿沼泽为街衢
+er_mos_st_petersburg = {
+	build_cost = -0.1
+	development_cost = -0.05
+}
+
+# 彼得保罗要塞：炮台临水，扼其海口
+er_mos_peter_paul_fort = {
+	global_unrest = -1
+	land_morale = 0.03
+}
+
+# 分岁营建：工役不迫，费亦渐偿
+er_mos_gradual_construction = {
+	build_cost = -0.03
+	global_tax_modifier = -0.02
+}
+
+# 官秩表：以功叙官，不问门第
+er_mos_table_of_ranks = {
+	global_tax_modifier = 0.04
+	manpower_recovery_speed = 0.05
+}
+
+# 海军部船厂：船渠相连，桅樯如林
+er_mos_admiralty_yards = {
+	local_defensiveness = 0.1
+	local_manpower = 0.15
+}
+
+# 仍循旧制：旧族得安，新政稍滞
+er_mos_old_ways = {
+	stability_cost_modifier = -0.05
+	adm_tech_cost_modifier = 0.03
+}
+
+# 法典委员会：集四方之议，编一朝之法
+er_mos_nakaz = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 咨询之政：广开言路，择善而从
+er_mos_consultative_reform = {
+	stability_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+# 乾纲独断：废议而行，事权归一
+er_mos_absolutist_rule = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 许其结社：青年贵族，议于沙龙
+er_mos_liberal_societies = {
+	idea_cost = -0.05
+	global_unrest = 1
+}
+
+# 严其禁：书报不得私传，集会不得私举
+er_mos_strict_censorship = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 有限之改革：去其太甚，存其大体
+er_mos_limited_reform = {
+	development_cost = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 开仓赈济：减免灾年赋税，设粮仓平粜以安流民
+er_mos_famine_relief = {
+	stability_cost_modifier = -0.05
+	global_unrest = -1
+}
+
+# 编流民入军屯：以南疆军屯与哥萨克边军收容流民，以兵代赈
+er_mos_cossack_enlistment = {
+	land_forcelimit_modifier = 0.05
+	manpower_recovery_speed = 0.1
+}
+
+# 波雅尔自募私兵：命大贵族按封地出粮出丁，许其自募护境
+er_mos_boyar_levies = {
+	cavalry_power = 0.1
+	global_unrest = 1
+}
+
+# 全俄缙绅会议择君：贵族教士商人与哥萨克共议立沙皇
+er_mos_zemsky_election = {
+	stability_cost_modifier = -0.05
+	diplomatic_reputation = 1
+}
+
+# 杜马闭门推举：波雅尔大族以封地官职换取拥戴
+er_mos_boyar_duma_coup = {
+	stability_cost_modifier = -0.03
+	yearly_corruption = 0.1
+}
+
+# 哥萨克拥立：募哥萨克与射击军入京，以兵威拥立沙皇
+er_mos_cossack_tsar = {
+	land_forcelimit_modifier = 0.05
+	global_unrest = 1
+}
+
+# 缙绅誓约：新沙皇颁十字誓约，许缙绅与地方代表议政监税
+er_mos_charter_of_estates = {
+	stability_cost_modifier = -0.05
+	idea_cost = -0.03
+}
+
+# 农奴制酬功：强化农奴制与服役贵族田，以酬拥立之功
+er_mos_serfdom_settlement = {
+	global_tax_modifier = 0.03
+	development_cost = 0.03
+}
+
+# 第三罗马专制：以正教复兴为号，集权于沙皇与教会
+er_mos_third_rome_autocracy = {
+	discipline = 0.02
+	tolerance_own = 1
+}
+
+# 剃须令与学校：贵族剃须易服，子弟入算术航海工程学校
+er_mos_beard_tax_and_schools = {
+	adm_tech_cost_modifier = -0.03
+	global_tax_modifier = 0.02
+}
+
+# 官秩表：贵族服役以功绩定品级，田产俸禄依官职给
+er_mos_rank_table_reform = {
+	discipline = 0.02
+	land_forcelimit_modifier = 0.05
+}
+
+# 渐进欧化：只造船铸炮练新军，剃须易服学校听贵族自便
+er_mos_gradual_westernization = {
+	artillery_power = 0.05
+	stability_cost_modifier = -0.03
+}
+
+# 参政院与部院：废波雅尔杜马，起用新贵与外国专家
+er_mos_senate_and_ministries = {
+	global_tax_modifier = 0.04
+	adm_tech_cost_modifier = -0.03
+}
+
+# 贵族妥协：保留杜马之名与部分波雅尔封地，令其子弟入新军新学
+er_mos_noble_compromise = {
+	stability_cost_modifier = -0.04
+	land_forcelimit_modifier = 0.05
+}
+
+# 服役官僚：广募无门第读书人与军官，充任各部院行省长官
+er_mos_service_bureaucracy = {
+	global_tax_modifier = 0.03
+	state_maintenance_modifier = -0.05
+}
+
+# 欧化专制帝国：扩大学校与常备军，完善官秩表与行省官僚制
+er_mos_europeanized_autocracy = {
+	discipline = 0.02
+	adm_tech_cost_modifier = -0.03
+}
+
+# 新旧并行：新法行于京师军队，旧俗存于乡里教会
+er_mos_dual_russia = {
+	stability_cost_modifier = -0.05
+	tolerance_own = 1
+}
+
+# 回护旧罗斯：抑西化之党，尊东正教会，以旧贵族与教权为柱石
+er_mos_old_russia_reaction = {
+	cavalry_power = 0.1
+	adm_tech_cost_modifier = 0.03
+}

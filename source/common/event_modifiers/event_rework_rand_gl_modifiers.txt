@@ -1,0 +1,643 @@
+# EventRework - 全球普适随机事件池（上，20 事件）修正
+# 所有修正以 er_rgl_ 开头，持续 5-10 年（1825-3650 日），避免与原版冲突
+# 数值仅使用已验证的 EU4 修正键
+
+# 1. 战后伤残老兵安置
+er_rgl_veteran_pensions = {
+	stability_cost_modifier = -0.02
+	land_morale = 0.02
+}
+
+er_rgl_veteran_farms = {
+	land_forcelimit_modifier = 0.02
+	development_cost = -0.01
+}
+
+er_rgl_veteran_discharge = {
+	state_maintenance_modifier = -0.02
+	stability_cost_modifier = -0.02
+}
+
+# 2. 大型水利灌渠决口抢修
+er_rgl_canal_breach_repair = {
+	development_cost = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_canal_levy = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_flood_relief_channel = {
+	development_cost = -0.01
+	stability_cost_modifier = -0.02
+}
+
+# 3. 边境走私集团查抄
+er_rgl_smuggling_crackdown = {
+	yearly_corruption = -0.03
+	trade_efficiency = 0.02
+}
+
+er_rgl_smuggling_amnesty = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+er_rgl_lower_border_tariff = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.02
+}
+
+# 4. 火器与军械工坊爆炸事故
+er_rgl_armory_safety_works = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_forced_arms_production = {
+	production_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_restricted_armories = {
+	stability_cost_modifier = -0.02
+	state_maintenance_modifier = -0.02
+}
+
+# 5. 造船优质硬木短缺
+er_rgl_naval_timber_reserve = {
+	build_cost = -0.02
+	global_ship_cost = -0.03
+}
+
+er_rgl_timber_import_loans = {
+	global_ship_cost = -0.02
+	trade_efficiency = 0.02
+}
+
+er_rgl_cheap_ship_timber = {
+	trade_efficiency = 0.02
+	naval_morale = -0.01
+}
+
+# 6. 港口疫病检疫隔离令
+er_rgl_quarantine_regulations = {
+	stability_cost_modifier = -0.03
+	trade_efficiency = -0.01
+}
+
+er_rgl_quarantine_bonds = {
+	trade_efficiency = 0.02
+	global_unrest = 1
+}
+
+er_rgl_outer_harbor_quarantine = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 7. 外国使节礼仪风波
+er_rgl_strict_diplomatic_rites = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_rgl_diplomatic_protocol = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_split_court_rites = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+# 8. 罕见日食与气象观测
+er_rgl_calendar_observatory = {
+	adm_tech_cost_modifier = -0.02
+	idea_cost = -0.01
+}
+
+er_rgl_eclipse_austerity = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_rgl_eclipse_reform_edict = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = -0.01
+}
+
+# 9. 丰收谷贱伤农与平准粮价
+er_rgl_ever_normal_granary = {
+	stability_cost_modifier = -0.03
+	trade_efficiency = 0.02
+}
+
+er_rgl_grain_tax_relief = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.02
+}
+
+er_rgl_crop_diversification = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 10. 山洪冲毁官道桥梁
+er_rgl_stone_bridge_rebuilt = {
+	trade_efficiency = 0.02
+	development_cost = -0.01
+}
+
+er_rgl_ferry_and_trestle = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_relocated_road = {
+	trade_efficiency = 0.03
+	development_cost = -0.02
+}
+
+# 11. 矿脉枯竭与新矿勘探
+er_rgl_prospecting_expeditions = {
+	production_efficiency = 0.03
+	development_cost = -0.01
+}
+
+er_rgl_deep_mine_subsidies = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_shift_from_mining = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.02
+}
+
+# 12. 逃亡农奴/流民迁入垦荒
+er_rgl_wasteland_settlement = {
+	development_cost = -0.02
+	global_tax_modifier = 0.02
+}
+
+er_rgl_household_registration = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_resettlement_compromise = {
+	stability_cost_modifier = -0.02
+	development_cost = -0.01
+}
+
+# 13. 军粮采买舞弊案
+er_rgl_army_provisions_audit = {
+	yearly_corruption = -0.03
+	land_morale = 0.01
+}
+
+er_rgl_provisions_patch = {
+	state_maintenance_modifier = -0.02
+	yearly_corruption = 0.03
+}
+
+er_rgl_regimental_procurement = {
+	land_morale = 0.02
+	state_maintenance_modifier = -0.02
+}
+
+# 14. 海难漂流商船打捞
+er_rgl_salvage_laws = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_wreck_law = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_crown_salvage_rights = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.01
+}
+
+# 15. 边境哨所士兵思乡逃役
+er_rgl_rotation_garrisons = {
+	land_morale = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_military_colonies = {
+	land_forcelimit_modifier = 0.02
+	development_cost = -0.01
+}
+
+er_rgl_desertion_terror = {
+	discipline = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 16. 城市防火渠与水井兴修
+er_rgl_fire_canals_wells = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.01
+}
+
+er_rgl_ward_fire_watch = {
+	stability_cost_modifier = -0.02
+	development_cost = -0.01
+}
+
+er_rgl_fire_austerity_measures = {
+	stability_cost_modifier = -0.02
+	build_cost = -0.01
+}
+
+# 17. 地方铸币成色下降风波
+er_rgl_sound_coinage = {
+	trade_efficiency = 0.03
+	yearly_corruption = -0.02
+}
+
+er_rgl_small_coinage = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_forced_legal_tender = {
+	global_tax_modifier = 0.02
+	trade_efficiency = -0.01
+}
+
+# 18. 商队护卫权争夺
+er_rgl_guild_escort_charter = {
+	trade_efficiency = 0.03
+	yearly_corruption = -0.02
+}
+
+er_rgl_state_road_patrols = {
+	trade_efficiency = 0.03
+	state_maintenance_modifier = -0.02
+}
+
+er_rgl_local_lord_escort_rights = {
+	global_tax_modifier = 0.02
+	trade_efficiency = -0.01
+}
+
+# 19. 工匠学徒出走邻国
+er_rgl_artisan_retention = {
+	production_efficiency = 0.03
+	idea_cost = -0.01
+}
+
+er_rgl_emigration_ban = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_craftsmen_exchange = {
+	trade_efficiency = 0.02
+	production_efficiency = 0.01
+}
+
+# 20. 冬季酷寒冻害救济
+er_rgl_winter_relief = {
+	stability_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+er_rgl_winter_cash_grants = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+er_rgl_cold_reserve_plan = {
+	development_cost = -0.01
+	stability_cost_modifier = -0.02
+}
+
+# 21. 地方要塞城墙风化修缮
+er_rgl_fortress_repair = {
+	stability_cost_modifier = -0.02
+	build_cost = -0.02
+}
+
+er_rgl_fortress_donations = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.01
+}
+
+er_rgl_fortress_self_help = {
+	stability_cost_modifier = -0.02
+	land_morale = 0.02
+}
+
+# 22. 商旅渡口争抢船权
+er_rgl_ferry_regulations = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_extra_ferry_rights = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.01
+}
+
+er_rgl_ferry_farming = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 23. 新垦荒地免税期满
+er_rgl_new_land_light_tax = {
+	global_tax_modifier = 0.02
+	development_cost = -0.02
+}
+
+er_rgl_strict_time_limit_tax = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+er_rgl_graduated_tax_entry = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.01
+}
+
+# 24. 港口仓库失火赔偿
+er_rgl_fire_insurance_fund = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_port_warehouse_fire_relief = {
+	trade_efficiency = 0.02
+	build_cost = -0.01
+}
+
+er_rgl_warehouse_fire_levy = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.01
+}
+
+# 25. 邻国难民越境避祸
+er_rgl_refugee_resettlement = {
+	development_cost = -0.02
+	global_tax_modifier = 0.02
+}
+
+er_rgl_border_refugee_control = {
+	stability_cost_modifier = -0.02
+	state_maintenance_modifier = -0.02
+}
+
+er_rgl_workfare_for_refugees = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.01
+}
+
+# 26. 民间地图测绘师献图
+er_rgl_surveyed_atlas = {
+	adm_tech_cost_modifier = -0.02
+	trade_efficiency = 0.01
+}
+
+er_rgl_official_map_archive = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = -0.01
+}
+
+er_rgl_commercial_cartography = {
+	trade_efficiency = 0.02
+	idea_cost = -0.01
+}
+
+# 27. 军营卫生与饮水整顿
+er_rgl_camp_sanitation = {
+	land_morale = 0.02
+	manpower_recovery_speed = 0.03
+}
+
+er_rgl_field_medicine = {
+	stability_cost_modifier = -0.02
+	manpower_recovery_speed = 0.02
+}
+
+er_rgl_strict_camp_discipline = {
+	discipline = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 28. 国库旧账核查追缴
+er_rgl_old_accounts_audit = {
+	yearly_corruption = -0.03
+	global_tax_modifier = 0.02
+}
+
+er_rgl_general_audit_amnesty = {
+	stability_cost_modifier = -0.02
+	yearly_corruption = 0.01
+}
+
+er_rgl_quarterly_fiscal_audit = {
+	yearly_corruption = -0.02
+	stability_cost_modifier = -0.02
+}
+
+# 29. 矿工井下塌方救援
+er_rgl_mine_rescue_efforts = {
+	stability_cost_modifier = -0.02
+	production_efficiency = 0.01
+}
+
+er_rgl_mine_safety_aftermath = {
+	production_efficiency = 0.02
+	yearly_corruption = -0.02
+}
+
+er_rgl_mine_owner_settlement = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 30. 远洋水手招募困难
+er_rgl_volunteer_oceanic_crew = {
+	naval_morale = 0.02
+	naval_forcelimit = 0.02
+}
+
+er_rgl_impressed_oceanic_sailors = {
+	naval_forcelimit = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_foreign_sailors_hired = {
+	trade_efficiency = 0.02
+	naval_morale = 0.01
+}
+
+# 31. 地方市集伪劣货物整顿
+er_rgl_market_quality_inspection = {
+	trade_efficiency = 0.03
+	yearly_corruption = -0.02
+}
+
+er_rgl_guild_quality_bonds = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_light_market_dues = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.01
+}
+
+# 32. 边界牧民草场冲突
+er_rgl_pasture_boundaries = {
+	stability_cost_modifier = -0.02
+	production_efficiency = 0.01
+}
+
+er_rgl_pasture_exclusion_guards = {
+	stability_cost_modifier = -0.02
+	land_morale = 0.01
+}
+
+er_rgl_pasture_rents = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.01
+}
+
+# 33. 官办驿站马匹疫病
+er_rgl_post_horse_veterinary = {
+	state_maintenance_modifier = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_chartered_post_horses = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_quarantine_post_horses = {
+	stability_cost_modifier = -0.02
+	state_maintenance_modifier = -0.02
+}
+
+# 34. 城市排污与水井污染
+er_rgl_sewers_and_wells = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.01
+}
+
+er_rgl_relocate_polluting_trades = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_emergency_water_carriers = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.01
+}
+
+# 35. 商帮联保信贷违约
+er_rgl_joint_credit_enforcement = {
+	trade_efficiency = 0.03
+	yearly_corruption = -0.02
+}
+
+er_rgl_credit_restructuring = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_state_credit_assistance = {
+	trade_efficiency = 0.02
+	global_trade_power = 0.02
+}
+
+# 36. 火炮试射炸膛事故
+er_rgl_artillery_proofing = {
+	artillery_power = 0.02
+	land_morale = 0.01
+}
+
+er_rgl_standard_charge_drill = {
+	artillery_power = 0.01
+	discipline = 0.01
+}
+
+er_rgl_cautious_ordnance_reform = {
+	stability_cost_modifier = -0.02
+	mil_tech_cost_modifier = -0.01
+}
+
+# 37. 丰年官仓陈粮轮换
+er_rgl_granary_rotation = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+er_rgl_aged_grain_revaluation = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_old_grain_for_wages = {
+	state_maintenance_modifier = -0.02
+	yearly_corruption = 0.02
+}
+
+# 38. 偏远山区匪巢招安
+er_rgl_bandit_pacification = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+er_rgl_mountain_bandit_campaign = {
+	land_morale = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_bandit_amnesty_and_guard = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.01
+}
+
+# 39. 外籍学者/技师游历过境
+er_rgl_foreign_scholars_patronage = {
+	adm_tech_cost_modifier = -0.02
+	idea_cost = -0.01
+}
+
+er_rgl_buy_foreign_techniques = {
+	adm_tech_cost_modifier = -0.01
+	trade_efficiency = 0.01
+}
+
+er_rgl_guard_foreign_visitors = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.01
+}
+
+# 40. 宫廷档案馆失火抢救
+er_rgl_archive_reconstruction = {
+	adm_tech_cost_modifier = -0.01
+	stability_cost_modifier = -0.02
+}
+
+er_rgl_quiet_archive_repair = {
+	stability_cost_modifier = -0.02
+	yearly_corruption = 0.01
+}
+
+er_rgl_central_archive_system = {
+	adm_tech_cost_modifier = -0.02
+	stability_cost_modifier = -0.01
+}

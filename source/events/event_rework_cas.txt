@@ -1,0 +1,680 @@
+namespace = event_rework_cas
+
+# EventRework - 卡斯蒂利亚/西班牙（CAS）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 2 组事件链
+# 已核实省份：217 马德里、224 塞维利亚、219 托莱多
+# 兼容西班牙（SPA），成立西班牙后仍可触发
+
+# ===== 地理大发现时代 1/3：托莱多的译经 =====
+country_event = {
+	id = event_rework_cas.1
+	title = event_rework_cas.1.title
+	desc = event_rework_cas.1.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1460
+		NOT = { is_year = 1520 }
+		owns_core_province = 219
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_cas.1.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_cas_toledo_school
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_cas.1.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_cas_scholastic_curb
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_cas.1.c
+		add_treasury = 100
+		add_prestige = -5
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：西印度的贸易院（事件链一 1/2） =====
+country_event = {
+	id = event_rework_cas.2
+	title = event_rework_cas.2.title
+	desc = event_rework_cas.2.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1503
+		NOT = { is_year = 1560 }
+		owns_core_province = 224
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_cas.2.a
+		add_treasury = 200
+		add_mercantilism = 5
+		add_country_modifier = {
+			name = er_cas_casa_sevilla
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_cas.3
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_cas.2.b
+		add_treasury = 100
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_cas_opened_ports
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_cas.3
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_cas.2.c
+		add_treasury = 150
+		add_country_modifier = {
+			name = er_cas_tax_farming
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：白银舰队（事件链一 2/2） =====
+country_event = {
+	id = event_rework_cas.3
+	title = event_rework_cas.3.title
+	desc = event_rework_cas.3.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_cas.3.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_cas_silver_fleet
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_cas.3.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_cas_scattered_trade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_cas.3.c
+		add_treasury = 50
+		add_mercantilism = -2
+		add_country_modifier = {
+			name = er_cas_foreign_carriers
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：大方阵 =====
+country_event = {
+	id = event_rework_cas.4
+	title = event_rework_cas.4.title
+	desc = event_rework_cas.4.desc
+	picture = LAND_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1536
+		NOT = { is_year = 1610 }
+		owns_core_province = 217
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_cas.4.a
+		add_treasury = -150
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_cas_tercio
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_cas.4.b
+		add_treasury = -50
+		add_army_tradition = 5
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_cas_mercenaries
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_cas.4.c
+		add_treasury = 100
+		add_stability = 1
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：萨拉曼卡学派 =====
+country_event = {
+	id = event_rework_cas.5
+	title = event_rework_cas.5.title
+	desc = event_rework_cas.5.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1550
+		NOT = { is_year = 1610 }
+		owns_core_province = 219
+	}
+	mean_time_to_happen = {
+		months = 84
+	}
+
+	option = {
+		name = event_rework_cas.5.a
+		add_adm_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_cas_salamanca
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_cas.5.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_cas_orthodoxy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_cas.5.c
+		add_treasury = 50
+		add_dip_power = 25
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：价格革命（事件链二 1/2） =====
+country_event = {
+	id = event_rework_cas.6
+	title = event_rework_cas.6.title
+	desc = event_rework_cas.6.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1560
+		NOT = { is_year = 1620 }
+		owns_core_province = 224
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_cas.6.a
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_cas_silver_ban
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_cas.7
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_cas.6.b
+		add_treasury = 150
+		add_stability = -1
+		add_country_modifier = {
+			name = er_cas_excise
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_cas.7
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_cas.6.c
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_cas_free_prices
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：通胀治理（事件链二 2/2） =====
+country_event = {
+	id = event_rework_cas.7
+	title = event_rework_cas.7.title
+	desc = event_rework_cas.7.desc
+	picture = BANKRUPTCY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_cas.7.a
+		add_treasury = 200
+		add_inflation = 4
+		add_country_modifier = {
+			name = er_cas_debased_coin
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_cas.7.b
+		add_treasury = -100
+		add_stability = 1
+		add_country_modifier = {
+			name = er_cas_debt_restructure
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_cas.7.c
+		add_treasury = 150
+		add_army_tradition = -5
+		add_manpower = -2
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：黄金世纪文学 =====
+country_event = {
+	id = event_rework_cas.8
+	title = event_rework_cas.8.title
+	desc = event_rework_cas.8.desc
+	picture = THEATRE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1610
+		NOT = { is_year = 1680 }
+		owns_core_province = 217
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_cas.8.a
+		add_stability = 1
+		add_country_modifier = {
+			name = er_cas_censorship
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_cas.8.b
+		add_treasury = -50
+		add_prestige = 15
+		add_country_modifier = {
+			name = er_cas_golden_age
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_cas.8.c
+		add_treasury = -100
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_cas_court_patronage
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：白银的枯竭 =====
+country_event = {
+	id = event_rework_cas.9
+	title = event_rework_cas.9.title
+	desc = event_rework_cas.9.desc
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1650
+		owns_core_province = 224
+	}
+	mean_time_to_happen = {
+		months = 84
+	}
+
+	option = {
+		name = event_rework_cas.9.a
+		add_treasury = -150
+		add_adm_power = 25
+		224 = {
+			add_province_modifier = {
+				name = er_cas_new_mines
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_cas.9.b
+		add_treasury = -50
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_cas_manufactures
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_cas.9.c
+		add_treasury = 100
+		add_stability = -1
+		add_corruption = 1
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：波旁中央集权 =====
+country_event = {
+	id = event_rework_cas.10
+	title = event_rework_cas.10.title
+	desc = event_rework_cas.10.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1716
+		owns_core_province = 217
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_cas.10.a
+		add_absolutism = 5
+		add_stability = -2
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_cas_nueva_planta
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_cas.10.b
+		add_stability = 1
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_cas_fiscal_pact
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_cas.10.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_cas_foral_autonomy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：启蒙经济学会 =====
+country_event = {
+	id = event_rework_cas.11
+	title = event_rework_cas.11.title
+	desc = event_rework_cas.11.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1780
+		owns_core_province = 217
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_cas.11.a
+		add_treasury = 100
+		add_mercantilism = 5
+		add_country_modifier = {
+			name = er_cas_economic_society
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_cas.11.b
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_cas_practical_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_cas.11.c
+		add_stability = 1
+		add_prestige = -5
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：殖民贸易自由化 =====
+country_event = {
+	id = event_rework_cas.12
+	title = event_rework_cas.12.title
+	desc = event_rework_cas.12.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = CAS
+			tag = SPA
+		}
+		is_year = 1778
+		owns_core_province = 224
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_cas.12.a
+		add_treasury = 200
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_cas_free_trade_decree
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_cas.12.b
+		add_treasury = 100
+		add_stability = 1
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_cas.12.c
+		add_treasury = 150
+		add_stability = -1
+		ai_chance = {
+			factor = 25
+		}
+	}
+}

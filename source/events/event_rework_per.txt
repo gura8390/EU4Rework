@@ -1,0 +1,833 @@
+namespace = event_rework_per
+
+# EventRework - 波斯/白羊/黑羊（PER/AQQ/QAR/ARD）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 3 组事件链
+# 已核实省份：429 伊斯法罕（Isfahan）、416 大不里士（Tabriz）、428 德黑兰（Teheran）
+
+# ===== 地理大发现时代 1/3：阿尔达比勒的红头巾（事件链一 1/2） =====
+country_event = {
+	id = event_rework_per.1
+	title = event_rework_per.1.title
+	desc = event_rework_per.1.desc
+	picture = RELIGION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = PER
+			tag = AQQ
+			tag = QAR
+			tag = ARD
+		}
+		is_year = 1444
+		NOT = { is_year = 1525 }
+	}
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	option = {
+		name = event_rework_per.1.a
+		add_manpower = 3
+		add_army_tradition = 5
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_per_qizilbash_vanguard
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_per.2
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_per.1.b
+		add_treasury = -50
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_per_chastened_order
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_per.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.1.c
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_per_cautious_redoubt
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_per.2
+			days = 360
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：红头军的誓约（事件链一 2/2） =====
+country_event = {
+	id = event_rework_per.2
+	title = event_rework_per.2.title
+	desc = event_rework_per.2.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_per.2.a
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_per_qizilbash_fiefs
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.2.b
+		add_treasury = -75
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_per_salaried_cavalry
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.2.c
+		add_prestige = 5
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_per_hostage_guard
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：大不里士的画院与织机 =====
+country_event = {
+	id = event_rework_per.3
+	title = event_rework_per.3.title
+	desc = event_rework_per.3.desc
+	picture = ARTWORK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = PER
+			tag = AQQ
+			tag = QAR
+			tag = ARD
+		}
+		is_year = 1450
+		NOT = { is_year = 1530 }
+		owns_core_province = 416
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_per.3.a
+		add_treasury = -75
+		add_prestige = 5
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_per_tabriz_kitabkhana
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.3.b
+		add_treasury = 75
+		add_mercantilism = 2
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_per_tabriz_carpet_guild
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.3.c
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_per_royal_workshops
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：半个世界的广场（事件链二 1/2） =====
+country_event = {
+	id = event_rework_per.4
+	title = event_rework_per.4.title
+	desc = event_rework_per.4.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = PER
+			tag = AQQ
+			tag = QAR
+			tag = ARD
+		}
+		is_year = 1575
+		NOT = { is_year = 1612 }
+		owns_core_province = 429
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_per.4.a
+		add_treasury = -125
+		add_prestige = 10
+		429 = {
+			add_province_modifier = {
+				name = er_per_naqsh_e_jahan
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_per.5
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_per.4.b
+		add_treasury = -75
+		add_adm_power = 25
+		429 = {
+			add_province_modifier = {
+				name = er_per_zayandeh_gardens
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_per.5
+			days = 420
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.4.c
+		add_treasury = 100
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_per_frugal_shah
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_per.5
+			days = 480
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：伊斯法罕的商旅（事件链二 2/2） =====
+country_event = {
+	id = event_rework_per.5
+	title = event_rework_per.5.title
+	desc = event_rework_per.5.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_per.5.a
+		add_dip_power = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_per_new_julfa
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.5.b
+		add_treasury = 100
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_per_royal_monopoly_company
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.5.c
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_per_guilded_bazaar
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：波斯丝绸与霍尔木兹海口 =====
+country_event = {
+	id = event_rework_per.6
+	title = event_rework_per.6.title
+	desc = event_rework_per.6.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = PER
+			tag = AQQ
+			tag = QAR
+			tag = ARD
+		}
+		is_year = 1555
+		NOT = { is_year = 1612 }
+		OR = {
+			owns_core_province = 416
+			owns_core_province = 429
+		}
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_per.6.a
+		add_treasury = 100
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_per_silk_monopoly
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.6.b
+		add_treasury = 50
+		add_mercantilism = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_per_open_silk_trade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.6.c
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_per_hormuz_fleet
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：古拉姆新军与火枪 =====
+country_event = {
+	id = event_rework_per.7
+	title = event_rework_per.7.title
+	desc = event_rework_per.7.desc
+	picture = LAND_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = PER
+			tag = AQQ
+			tag = QAR
+			tag = ARD
+		}
+		is_year = 1610
+		NOT = { is_year = 1660 }
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_per.7.a
+		add_treasury = -100
+		add_mil_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_per_ghulam_corps
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_per.7.b
+		add_treasury = -50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_per_provincial_musketeers
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.7.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_per_tribal_gunmen
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：坎儿井与高原绿洲 =====
+country_event = {
+	id = event_rework_per.8
+	title = event_rework_per.8.title
+	desc = event_rework_per.8.desc
+	picture = FARMING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = PER
+			tag = AQQ
+			tag = QAR
+			tag = ARD
+		}
+		is_year = 1620
+		NOT = { is_year = 1700 }
+		owns_core_province = 429
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_per.8.a
+		add_treasury = -75
+		add_adm_power = 25
+		429 = {
+			add_province_modifier = {
+				name = er_per_qanat_network
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.8.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_per_community_qanat
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_per.8.c
+		add_treasury = 75
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_per_state_water_rights
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：乌莱玛与王冠 =====
+country_event = {
+	id = event_rework_per.9
+	title = event_rework_per.9.title
+	desc = event_rework_per.9.desc
+	picture = RELIGION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = PER
+			tag = AQQ
+			tag = QAR
+			tag = ARD
+		}
+		is_year = 1670
+		NOT = { is_year = 1712 }
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_per.9.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_per_ulema_concordat
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.9.b
+		add_treasury = 100
+		add_absolutism = 5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_per_shah_imam
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.9.c
+		add_adm_power = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_per_consistory
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：纳迪尔沙的骆驼炮（事件链三 1/2） =====
+country_event = {
+	id = event_rework_per.10
+	title = event_rework_per.10.title
+	desc = event_rework_per.10.desc
+	picture = SIEGE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = PER
+			tag = AQQ
+			tag = QAR
+			tag = ARD
+		}
+		is_year = 1720
+		NOT = { is_year = 1770 }
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_per.10.a
+		add_treasury = -100
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_per_naderi_artillery
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_per.11
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.10.b
+		add_treasury = -50
+		add_mil_power = 25
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_per_camel_artillery
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_per.11
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_per.10.c
+		add_treasury = 100
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_per_military_retrenchment
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_per.11
+			days = 420
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：新军的粮饷（事件链三 2/2） =====
+country_event = {
+	id = event_rework_per.11
+	title = event_rework_per.11.title
+	desc = event_rework_per.11.desc
+	picture = MILITARY_CAMP_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_per.11.a
+		add_treasury = 75
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_per_army_treasury
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.11.b
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_per_general_taxation
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_per.11.c
+		add_manpower = 5
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_per_tribal_levy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：德黑兰的印刷所 =====
+country_event = {
+	id = event_rework_per.12
+	title = event_rework_per.12.title
+	desc = event_rework_per.12.desc
+	picture = UNIVERSITY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = PER
+			tag = AQQ
+			tag = QAR
+			tag = ARD
+		}
+		is_year = 1785
+		NOT = { is_year = 1821 }
+		owns_core_province = 428
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_per.12.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_prestige = 5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_per_qajar_printing
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_per.12.b
+		add_treasury = -100
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_per_nizam_new_army
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_per.12.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_per_old_order_guard
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}

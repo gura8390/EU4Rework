@@ -1,0 +1,133 @@
+l_english:
+
+ # ===== 事件链一：《立陶宛法典》编纂 =====
+ event_rework_lit.1.title:0 "法典的野望"
+ event_rework_lit.1.desc:0 "立陶宛大公国旧无法典，惟循习惯与历代大公之令。今有法学家请编纂《立陶宛法典》：一以齐境内之律，二以别于波兰之制，三以定贵族、市民、农奴之份。然大公之诏须经贵族会议，鲁塞尼亚诸君侯又恐新法夺其旧权。"
+ event_rework_lit.1.a:0 "敕命编纂，设法典委员会"
+ event_rework_lit.1.b:0 "先集习惯法，缓议新典"
+ event_rework_lit.1.c:0 "罢议，仍循旧例"
+
+ event_rework_lit.2.title:0 "四种信仰的城市"
+ event_rework_lit.2.desc:0 "维尔纽斯城中，天主教主教座堂、东正教圣灵教堂、犹太会堂与鞑靼清真寺相望。法典既成，须定信仰之条：或独尊公教，或诸教并容。主教请禁异端之公开礼拜；鲁塞尼亚贵族则言，若加禁制，则基辅、沃里尼亚之人必离心。"
+ event_rework_lit.2.a:0 "独尊公教，限异教之礼"
+ event_rework_lit.2.b:0 "诸教并容，各从其俗"
+ event_rework_lit.2.c:0 "以东方礼归罗马，设联合教会"
+
+ # ===== 维尔纽斯多语印刷所与鲁塞尼亚文书 =====
+ event_rework_lit.3.title:0 "维尔纽斯的活字"
+ event_rework_lit.3.desc:0 "有商人自克拉科夫携活字而来，请于维尔纽斯设印刷所，以鲁塞尼亚文、波兰文、拉丁文印书。主教愿印圣经与祈祷书，市政愿印法令与账簿，而东正教兄弟会欲印其礼文。纸张自波兰输入，匠人须自德意志聘。一书既成，可散之数百里。"
+ event_rework_lit.3.a:0 "特许印刷所，官给纸价"
+ event_rework_lit.3.b:0 "命印法典公文，以鲁塞尼亚文为正"
+ event_rework_lit.3.c:0 "禁私印，惟教会得刊"
+
+ # ===== 第聂伯河边疆哥萨克招抚 =====
+ event_rework_lit.4.title:0 "第聂伯河下游的篝火"
+ event_rework_lit.4.desc:0 "第聂伯河下，霍尔蒂察岛上，哥萨克结营而居，渔猎为生，亦劫掠克里米亚与奥斯曼之商队。大公欲招之为边军，授以饷、予其自治；然哥萨克桀骜，不受编伍，又数与鞑靼交兵，恐引边衅。基辅总督请以哥萨克制鞑靼，以鞑靼制哥萨克。"
+ event_rework_lit.4.a:0 "招抚哥萨克，编为注册军"
+ event_rework_lit.4.b:0 "严加剿捕，绝其巢穴"
+ event_rework_lit.4.c:0 "置而不问，惟固基辅之防"
+
+ # ===== 波罗的海琥珀与林木特许出口 =====
+ event_rework_lit.5.title:0 "琥珀之路"
+ event_rework_lit.5.desc:0 "波罗的海岸，渔人于风暴后拾琥珀，商贾以盐、呢绒、铁器易之，转贩至但泽、吕贝克。内地则橡、松蔽天，木材顺涅曼河而下，为造船、制桶之材。大公欲立专营，抽其什一；沿岸贵族则谓海滨渔猎，本其世业。"
+ event_rework_lit.5.a:0 "立王室专营，抽琥珀之税"
+ event_rework_lit.5.b:0 "许沿岸贵族共利，岁纳其贡"
+ event_rework_lit.5.c:0 "招商立公司，通吕贝克与但泽"
+
+ # ===== 特拉凯城堡与大公国财政整顿 =====
+ event_rework_lit.6.title:0 "特拉凯的账册"
+ event_rework_lit.6.desc:0 "特拉凯城堡踞湖心，旧为大公居城；今国库空虚，铸币成色日下，度量衡各地不一，商旅苦之。财政官请：一、定银币之成色；二、立统一之衡尺；三、清点大公领地之租入。然铸币之利，向为租借者所专，一旦更张，必起争端。"
+ event_rework_lit.6.a:0 "整顿币制，统一衡尺"
+ event_rework_lit.6.b:0 "清点大公领地，增其租入"
+ event_rework_lit.6.c:0 "罢议，仍循旧账"
+
+ # ===== 事件修正 =====
+ er_lit_old_custom:0 "仍循旧例"
+ desc_er_lit_old_custom:0 "无法典可依，狱讼多凭习惯与权势，政令之行因此而滞。"
+ er_lit_catholic_primacy:0 "独尊公教"
+ desc_er_lit_catholic_primacy:0 "公教为国教，异教之礼受限，然东正教之民自此离心。"
+ er_lit_religious_tolerance:0 "诸教并容"
+ desc_er_lit_religious_tolerance:0 "四教各从其俗，市井相安，鲁塞尼亚之地亦少叛离。"
+ er_lit_uniate_church:0 "联合教会"
+ desc_er_lit_uniate_church:0 "东方礼归罗马，教产与礼仪皆得保存，然两方皆有不满者。"
+ er_lit_vilnius_press:0 "维尔纽斯印刷所"
+ desc_er_lit_vilnius_press:0 "活字既备，书册流布于四方，文教之兴冠于波罗的海东岸。"
+ er_lit_ruthenian_chancery:0 "鲁塞尼亚文书"
+ desc_er_lit_ruthenian_chancery:0 "公文以本邦文字书之，吏民易晓，政令之下达较前为速。"
+ er_lit_cossack_host:0 "哥萨克注册军"
+ desc_er_lit_cossack_host:0 "哥萨克入册受饷，边地得骑而用，然桀骜之众亦难尽制。"
+ er_lit_border_fort:0 "基辅边堡"
+ desc_er_lit_border_fort:0 "第聂伯河岸筑堡置戍，鞑靼之骑不得径入，边民稍安。"
+ er_lit_amber_timber:0 "琥珀与林木专营"
+ desc_er_lit_amber_timber:0 "琥珀林木皆归官榷，海口之利尽入王库，沿岸贵族心有不平。"
+ er_lit_trakai_treasury:0 "特拉凯财政整顿"
+ desc_er_lit_trakai_treasury:0 "银币之成色既定，衡尺归一，商旅称便而岁入亦增。"
+
+ # ===== 事件链五：大公猎场与军役 =====
+ event_rework_lit.7.title:0 "猎场与军役"
+ event_rework_lit.7.desc:0 "大公猎场在萨莫吉希亚之野，林深兽众，岁猎以习骑射。近者贵族多托故不至，军役之籍日虚；边警一起，徵召不应。大公欲以猎场之费养常备之骑，或重定军役名册，按户出丁；然贵族言军役本出田产，非王所可增。"
+ event_rework_lit.7.a:0 "以猎场之费养常备之骑"
+ event_rework_lit.7.b:0 "重定军役名册，按户出丁"
+ event_rework_lit.7.c:0 "宽其军役，以安贵族"
+
+ event_rework_lit.8.title:0 "名册与代役"
+ event_rework_lit.8.desc:0 "名册既具，贵族按户出骑，马甲自备。有言当以钱代役，则国库得钱，而边镇得募骁骑；有言钱可代役，则武备愈弛。大公案上有三策：立名册、许代役、或尽罢之。帐外马嘶，猎犬吠月，诸贵族皆候其令。"
+ event_rework_lit.8.a:0 "立名册，按户出骑"
+ event_rework_lit.8.b:0 "许以钱代役，充之国库"
+ event_rework_lit.8.c:0 "尽罢名册，听其自便"
+
+ # ===== 维尔纽斯学院与西学 =====
+ event_rework_lit.9.title:0 "维尔纽斯的星台"
+ event_rework_lit.9.desc:0 "维尔纽斯学院自耶稣会经营，授经学、拉丁文与辩论之术。近有理学之士自西欧来，言天文、物理、农学，请设观测之台、藏西书之库。主教谓其杂糅异说，恐坏人心；大公则问：立国于强邻之间，岂可无实学？"
+ event_rework_lit.9.a:0 "设星台，藏西书，讲格物"
+ event_rework_lit.9.b:0 "仍委耶稣会，以经学为本"
+ event_rework_lit.9.c:0 "罢其事，以省糜费"
+
+ # ===== 第聂伯河下游的哥萨克 =====
+ event_rework_lit.10.title:0 "第聂伯河下游"
+ event_rework_lit.10.desc:0 "第聂伯河下游，哥萨克之众聚居，渔猎为生，亦时为边患。有司请招其壮者为注册军，给饷守边；或将帅请筑堡置戍，以兵威弹压；亦有言委之地方贵族，岁给薄赏，羁縻而已。三种之策，费各不同。"
+ event_rework_lit.10.a:0 "招其壮者为注册军，给饷守边"
+ event_rework_lit.10.b:0 "筑堡置戍，以兵威弹压"
+ event_rework_lit.10.c:0 "委之地方贵族，岁给薄赏"
+
+ # ===== 波立联邦的财政统一 =====
+ event_rework_lit.11.title:0 "币制与税册"
+ event_rework_lit.11.desc:0 "立陶宛旧有自铸之币，然境内各城秤尺不一，商旅苦之。近者有人主张与波兰共立金库、统一税册，岁入按份分拨；贵族则恐联邦之制侵蚀本邦独立，谓财政之事，当仍由本邦议会自决，不宜假手于外。"
+ event_rework_lit.11.a:0 "统一币制与税册，自掌其政"
+ event_rework_lit.11.b:0 "与波兰共立金库，岁入分拨"
+ event_rework_lit.11.c:0 "仍循旧例，各省自征"
+
+ # ===== 大革命时代的自由呼声 =====
+ event_rework_lit.12.title:0 "自由之呼声"
+ event_rework_lit.12.desc:0 "波兰颁行宪法，立陶宛之贵族议论纷然：或请与本邦共立新约，以联邦之合力御强邻；或守旧制，谓贵族自由乃立国之本；亦有少年豪杰，聚众于市，言自由平等之学，愿起兵以应之。"
+ event_rework_lit.12.a:0 "与波兰共立誓约，合力御敌"
+ event_rework_lit.12.b:0 "守旧日自由，不预其事"
+ event_rework_lit.12.c:0 "起兵响应，召募义勇"
+
+ # ===== 新增事件修正 =====
+ er_lit_noble_liberty:0 "贵族自由"
+ desc_er_lit_noble_liberty:0 "军役可缓，田产自专，贵族安于乡里而王令难行。"
+ er_lit_hunting_host:0 "大公猎场"
+ desc_er_lit_hunting_host:0 "岁猎习骑，马壮士闲，缓急之际可徵为骑。"
+ er_lit_service_register:0 "军役名册"
+ desc_er_lit_service_register:0 "按户出丁，不得规避，军额有定而徵召易集。"
+ er_lit_scutage:0 "以钱代役"
+ desc_er_lit_scutage:0 "钱入国库而丁不出，边镇得募骁骑，然乡兵之技渐疏。"
+ er_lit_vilnius_academy:0 "维尔纽斯学院"
+ desc_er_lit_vilnius_academy:0 "星台既立，西书入库，天文格物之学渐行于邦中。"
+ er_lit_jesuit_school:0 "耶稣会学堂"
+ desc_er_lit_jesuit_school:0 "经学为本，教化有序，人心归向而新说难入。"
+ er_lit_registered_cossacks:0 "注册哥萨克"
+ desc_er_lit_registered_cossacks:0 "给饷守边，为我爪牙，河防得固而骄兵难制。"
+ er_lit_dnieper_forts:0 "第聂伯河堡垒"
+ desc_er_lit_dnieper_forts:0 "列戍置堡，烽燧相望，鞑靼之骑不得径渡。"
+ er_lit_magnate_march:0 "大贵族守边"
+ desc_er_lit_magnate_march:0 "以边地委之豪门，岁给薄赏，边患稍息而边利尽归私门。"
+ er_lit_unified_finance:0 "财政统一"
+ desc_er_lit_unified_finance:0 "币制税册举国归一，商旅称便而岁入亦增。"
+ er_lit_federal_treasury:0 "联邦金库"
+ desc_er_lit_federal_treasury:0 "两国共库，岁入分拨，合力既成而本邦之权稍分。"
+ er_lit_mutual_pledge:0 "共同誓约"
+ desc_er_lit_mutual_pledge:0 "两邦互保，合力御敌，国中人心为之一振。"
+ er_lit_old_liberty:0 "旧日自由"
+ desc_er_lit_old_liberty:0 "守贵族之权，拒新说之扰，乡里安静而改革无从。"

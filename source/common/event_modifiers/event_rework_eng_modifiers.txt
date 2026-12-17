@@ -1,0 +1,272 @@
+# EventRework - 英格兰（ENG）事件修正
+# 所有修正以 er_eng_ 开头，避免与原版冲突
+
+# 圈地牧羊：羊群遍野，佃农散去
+er_eng_enclosure_sheep = {
+	production_efficiency = 0.05
+	global_unrest = 1
+}
+
+# 立法限圈：复耕还佃，牧利稍减
+er_eng_enclosure_restraint = {
+	global_unrest = -1
+	production_efficiency = -0.03
+}
+
+# 严刑禁游惰：鞭笞烙印，驱之归耕
+er_eng_vagrancy_act = {
+	manpower_recovery_speed = 0.1
+	global_unrest = 1
+}
+
+# 感化院与呢绒工场：以工代赈
+er_eng_house_of_correction = {
+	production_efficiency = 0.05
+	global_unrest = -1
+}
+
+# 济贫税：教区赡养贫民
+er_eng_poor_law = {
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}
+
+# 皇家交易所
+er_eng_royal_exchange = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.1
+}
+
+# 皇家造船厂：德特福德与伍利奇
+er_eng_royal_dockyard = {
+	global_ship_cost = -0.1
+	naval_forcelimit = 0.1
+}
+
+# 海军炮术革新
+er_eng_ordnance = {
+	naval_morale = 0.05
+	global_ship_cost = -0.05
+}
+
+# 橡木林保护
+er_eng_oak_forests = {
+	global_ship_cost = -0.05
+	development_cost = -0.02
+}
+
+# 星室法庭：速断豪强之狱
+er_eng_star_chamber = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+}
+
+# 治安法官：以乡绅治乡
+er_eng_justice_of_peace = {
+	global_unrest = -1
+	state_maintenance_modifier = -0.05
+}
+
+# 人文主义讲席
+er_eng_humanist_chairs = {
+	adm_tech_cost_modifier = -0.05
+	idea_cost = -0.05
+}
+
+# 经院旧学：守章句而拒新说
+er_eng_scholasticism = {
+	adm_tech_cost_modifier = 0.05
+}
+
+# 东印度公司特许状
+er_eng_eic_charter = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.1
+}
+
+# 散商同贩：垄断稍弛
+er_eng_open_trade = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 海军护商
+er_eng_naval_escort = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 权利法案：王权有限
+er_eng_bill_of_rights = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+}
+
+# 英格兰银行
+er_eng_bank_of_england = {
+	global_tax_modifier = 0.03
+	trade_efficiency = 0.05
+}
+
+# 土地银行
+er_eng_land_bank = {
+	global_tax_modifier = 0.02
+	build_cost = -0.03
+}
+
+# 战时加税
+er_eng_war_tax = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 经度奖：航海之器
+er_eng_longitude_prize = {
+	naval_morale = 0.05
+	global_ship_cost = -0.05
+}
+
+# 皇家天文台
+er_eng_royal_observatory = {
+	global_institution_spread = 0.05
+	adm_tech_cost_modifier = -0.03
+}
+
+# 蒸汽机：以火代畜
+er_eng_steam_engine = {
+	production_efficiency = 0.05
+	build_cost = -0.05
+}
+
+# 禁机护工：手织之业得存
+er_eng_handloom_act = {
+	production_efficiency = -0.03
+	global_unrest = -1
+}
+
+# 专利设厂
+er_eng_patent_works = {
+	production_efficiency = 0.03
+	trade_efficiency = 0.05
+}
+
+# 收费公路与运河
+er_eng_turnpike_canal = {
+	trade_efficiency = 0.05
+	build_cost = -0.05
+	development_cost = -0.03
+}
+
+# 官营工程
+er_eng_public_works = {
+	development_cost = -0.03
+	state_maintenance_modifier = -0.03
+}
+
+# 私掠状：密许船长袭取西印度与运银船，王室抽什一
+er_eng_privateering_commissions = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.05
+}
+
+# 皇家私掠船队：募私掠船长入海军，授官秩与战船
+er_eng_royal_privateers = {
+	naval_forcelimit = 0.1
+	naval_morale = 0.05
+}
+
+# 对西合法贸易：严申私掠之禁，与西班牙谈判通商
+er_eng_legal_trade_with_spain = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 盖伦舰队：造轻快盖伦船，配长身铁炮，练远洋舰队
+er_eng_galleon_navy = {
+	naval_forcelimit = 0.1
+	global_ship_cost = -0.05
+}
+
+# 英荷同盟：合两国舰队封锁西属尼德兰海岸
+er_eng_dutch_alliance = {
+	diplomatic_reputation = 1
+	trade_efficiency = 0.05
+}
+
+# 海峡防御：修海岸炮台，编民团，严守海峡
+er_eng_channel_defense = {
+	naval_forcelimit = 0.05
+	stability_cost_modifier = -0.03
+}
+
+# 大西洋海权：夺西葡商站岛屿，宣布海权归我
+er_eng_atlantic_hegemony = {
+	naval_forcelimit = 0.1
+	trade_efficiency = 0.05
+}
+
+# 西印贸易条约：与西班牙订航海贸易条约，以合法商路代私掠
+er_eng_asiento_trade = {
+	trade_efficiency = 0.06
+	diplomatic_reputation = 1
+}
+
+# 商船立国：抑私掠、兴商船与保险，以伦敦商馆立国
+er_eng_mercantile_navy = {
+	trade_efficiency = 0.07
+	global_trade_power = 0.05
+}
+
+# 南海方案：批准公司承购国债，授南海贸易独占
+er_eng_south_sea_scheme = {
+	trade_efficiency = 0.04
+	interest = -0.5
+}
+
+# 南海监管：只准有限承购，设监管官，限股票溢价
+er_eng_bubble_oversight = {
+	interest = -0.25
+	stability_cost_modifier = -0.03
+}
+
+# 议会理债：立委员会清理国债，以土地税关税渐进偿本
+er_eng_parliamentary_debt = {
+	interest = -0.25
+	global_tax_modifier = 0.02
+}
+
+# 议会问责：查账惩贪，没收贿臣股票产业，以儆效尤
+er_eng_parliamentary_accountability = {
+	stability_cost_modifier = -0.03
+	yearly_corruption = -0.05
+}
+
+# 偿债基金：以关税盈余年偿国债本息
+er_eng_sinking_fund = {
+	interest = -0.5
+	global_tax_modifier = 0.02
+}
+
+# 王室担保：王权出面收拾残局，担保兑付部分股票
+er_eng_royal_bailout = {
+	stability_cost_modifier = -0.03
+	trade_efficiency = 0.03
+}
+
+# 自由贸易帝国：废谷物法与航海限制，以工商资本立国
+er_eng_free_trade_empire = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 重商保护帝国：以关税与航海条例护持船主、工场与殖民地
+er_eng_mercantile_empire = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.04
+}
+
+# 工业金融帝国：以国债、银行与股份公司为本，伦敦为世界账房
+er_eng_financial_empire = {
+	interest = -0.5
+	trade_efficiency = 0.06
+}

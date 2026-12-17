@@ -1,0 +1,59 @@
+l_english:
+
+ # ===== 教廷系统决议 =====
+ eu4r_check_curia_score_title:0 "查看枢机团支持度评估"
+ eu4r_check_curia_score_desc:0 "命教廷书吏逐一核对各国在枢机团中的支持度，并向本国呈报当前领跑者与本国得分差距。"
+ eu4r_seize_papal_regency_title:0 "武力摄政圣座"
+ eu4r_seize_papal_regency_desc:0 "我军已在战争中直接占领罗马。既然圣城已在我军掌控之下，便可剥夺旧教监、自立为实际教监，以剑与火重塑教廷秩序。"
+ eu4r_manage_curia_treasury_title:0 "调度教廷金库"
+ eu4r_manage_curia_treasury_desc:0 "作为实际教监，可每三年调度一次教廷金库：资助圣战、兴建宗座大教堂、派遣宗座特使团，或……秘密截留公款。"
+
+ # ===== 教廷事件 =====
+ eu4r_papacy.1.t:0 "教宗逝世与继任结算"
+ eu4r_papacy.1.desc:0 "圣父蒙召归天。枢机团即刻进入秘密会议，依据各国在教廷中的基本盘、地缘、财富与虔诚重新核算支持度，选出新的实际教监。"
+ eu4r_papacy.1.a:0 "愿圣灵指引枢机团。"
+
+ eu4r_papacy.2.t:0 "当选实际教监"
+ eu4r_papacy.2.desc:0 "枢机团秘密会议的结果已经揭晓：凭借红衣主教们的支持、意大利的地缘根基、与罗马的紧密联系以及在基督教世界中的声望，[Root.GetName] 的候选人在此次教廷选举中胜出，成为新的实际教监。\n本次评估得分为：[Root.eu4r_papal_score_total.GetValue] 分。\n其中：红衣主教基本盘 [Root.eu4r_score_cardinals.GetValue]；意大利首都 [Root.eu4r_score_italy_cap.GetValue]；意大利省份 [Root.eu4r_score_italy_prov.GetValue]；陆地接壤 [Root.eu4r_score_neighbor.GetValue]；罗马政治控制 [Root.eu4r_score_subject.GetValue]；神罗与同盟 [Root.eu4r_score_hre_ally.GetValue]；外交与虔诚 [Root.eu4r_score_diplo_piety.GetValue]。"
+ eu4r_papacy.2.a:0 "圣座之钥已交付于我。"
+
+ eu4r_papacy.10.t:0 "枢机团支持度评估"
+ eu4r_papacy.10.desc:0 "教廷书吏呈上最新的枢机团支持度评估：\n本国得分：总分 [Root.eu4r_papal_score_total.GetValue]\n· 红衣主教基本盘：[Root.eu4r_score_cardinals.GetValue]\n· 意大利核心地缘（首都）：[Root.eu4r_score_italy_cap.GetValue]\n· 意大利领土渗透（最多 10 省）：[Root.eu4r_score_italy_prov.GetValue]\n· 与教皇国陆地接壤：[Root.eu4r_score_neighbor.GetValue]\n· 罗马政治控制（教皇国为附庸）：[Root.eu4r_score_subject.GetValue]\n· 神罗与同盟：[Root.eu4r_score_hre_ally.GetValue]\n· 外交与虔诚：[Root.eu4r_score_diplo_piety.GetValue]\n\n当前领跑者：[eu4r_curia_leader.GetName]，其得分 [Root.eu4r_papal_leader_score.GetValue]；本国与领跑者的差距为 [Root.eu4r_display_gap.GetValue] 分。\n现任实际教监：[eu4r_actual_controller.GetName]。"
+ eu4r_papacy.10.a:0 "把这些数字记入密档。"
+
+ eu4r_papacy.11.t:0 "罗马传来惊雷"
+ eu4r_papacy.11.desc:0 "震撼全欧的消息从台伯河畔传来：[eu4r_papal_usurper.GetName] 的军队在战争中占领了罗马，并悍然宣布废黜旧教监、自立为实际教监！圣城易手，教廷金库与圣座权威一夜之间落入征服者之手，各地主教与宫廷使节无不为之哗然。"
+ eu4r_papacy.11.a:0 "啊，这玷污圣座的暴行！"
+
+ eu4r_papacy.20.t:0 "调度教廷金库"
+ eu4r_papacy.20.desc:0 "作为实际教监，你得以查看并调度圣座的金库。教廷金库中积存着来自什一税、赎罪券与各国奉献的财富，如今正是决定这些金币去向的时刻：是资助与异教徒交战的天主教国家、兴建一座宗座大教堂、向欧洲各国派遣宗座特使团，还是……将一部分悄悄截留在自己手中？"
+ eu4r_papacy.20.a:0 "拨款 500 金币资助圣战"
+ eu4r_papacy.20.b:0 "拨款 400 金币兴建宗座大教堂"
+ eu4r_papacy.20.c:0 "拨款 300 金币派遣宗座特使团"
+ eu4r_papacy.20.d:0 "秘密截留 500 金币（35% 走漏风声）"
+ eu4r_papacy.20.e:0 "暂不调度，将金库封存"
+ eu4r_papacy.20.a.tooltip:0 "向正在与非基督教徒交战、对我方好感最高的天主教国家拨款 500 金币，并使其获得 2 年「圣战热忱」（陆军士气 +10%）；我国获得 25 点教廷影响与 3 年「圣战赞助人」，所有其他天主教国家对我国好感 +20。"
+ eu4r_papacy.20.b.tooltip:0 "在我国或盟友的高发展天主教省份中择一：优先修建寺庙，其次大教堂，若二者皆有则增加 1 点基础税收与 1 点基础生产；该省另获永久「宗座大教堂」修正，我国获得永久「宗座大教堂赞助人」修正。"
+ eu4r_papacy.20.d.tooltip:0 "将 500 金币转入国库，增加 1.5 腐败与 0.025 改革愿望；有 35% 概率走漏风声，使所有天主教宿敌获得对我国的侮辱宣战理由（120 个月）与 10 年 -30 好感修正，并触发丑闻事件。"
+
+ eu4r_papacy.21.t:0 "教廷金库丑闻败露"
+ eu4r_papacy.21.desc:0 "你秘密截留教廷金库公款的消息还是走漏了风声。抄本的账簿与口耳相传的流言在全欧宫廷中发酵，天主教诸国的宿敌更是借机大做文章，公开指责你亵渎圣座，并宣称「罗马的圣座已成为贪婪者的钱袋」。"
+ eu4r_papacy.21.a:0 "堵住那些多嘴的舌头。"
+
+ # ===== 教廷系统修正 =====
+ eu4r_actual_papal_controller_mod:0 "实际教监"
+ eu4r_actual_papal_controller_mod_desc:0 "被枢机团承认为实际教监：侵略扩张影响 -15%，+1 外交官，+1 免费行政政策，每年威望 +0.5。"
+ eu4r_crusade_fervor:0 "圣战热忱"
+ eu4r_crusade_fervor_desc:0 "得到教廷金库资助的圣战热忱：陆军士气 +10%。"
+ eu4r_papal_crusade_patron:0 "圣战赞助人"
+ eu4r_papal_crusade_patron_desc:0 "慷慨资助圣战而获教廷称许：外交声望 +1。"
+ eu4r_papal_cathedral_patron:0 "宗座大教堂赞助人"
+ eu4r_papal_cathedral_patron_desc:0 "赞助兴建宗座大教堂：来自枢机主教的影响 +0.25，每年威望 +0.5，稳定度成本 -5%。"
+ eu4r_papal_cathedral_province:0 "宗座大教堂"
+ eu4r_papal_cathedral_province_desc:0 "圣座在此地的宏伟教堂：本地税收 +25%，生产效率 +10%，本地叛乱 -2，本地人力 +10%。"
+ eu4r_usurped_papacy_opinion:0 "武力篡夺圣座"
+ eu4r_usurped_papacy_opinion_desc:0 "以武力强夺罗马并废黜教监，令天主教世界深恶痛绝（-50 好感）。"
+ eu4r_papal_gratitude_opinion:0 "资助圣战"
+ eu4r_papal_gratitude_opinion_desc:0 "教廷金库慷慨资助圣战，天主教各国心怀感激（+20 好感）。"
+ eu4r_curia_scandal_opinion:0 "金库丑闻"
+ eu4r_curia_scandal_opinion_desc:0 "实际教监秘密截留教廷金库公款，引发天主教宿敌的鄙夷（-30 好感）。"

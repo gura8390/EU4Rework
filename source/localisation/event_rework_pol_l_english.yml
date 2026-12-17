@@ -1,0 +1,127 @@
+l_english:
+
+ # ===== 事件链一：维斯瓦河谷物贸易 =====
+ event_rework_pol.1.title:0 "维斯瓦河上的粮船"
+ event_rework_pol.1.desc:0 "每年春汛，维斯瓦河上粮船千艘，自马佐夫舍、大波兰顺流而下，至格但斯克装上海船，输往阿姆斯特丹与但泽粮市。贵族庄园之黑麦，一石在克拉科夫值三，至海口则十倍。然格但斯克市议会把持秤量与栈租，王室欲分其利，须与之议。"
+ event_rework_pol.1.a:0 "立王室粮栈，直营出口"
+ event_rework_pol.1.b:0 "授格但斯克以专营，岁纳其课"
+ event_rework_pol.1.c:0 "免谷物出口之税，以广其流"
+
+ event_rework_pol.2.title:0 "但泽的秤与刀"
+ event_rework_pol.2.desc:0 "格但斯克商人以王室专营为夺其利，闭市罢运，粮船壅于河口；市议会又援旧约，谓海口贸易当归市政。贵族则怨王室越权，恐开干预城市之端。若以兵临之，则市邑或叛；若尽让之，则王库失望。秤与刀之间，唯有一策。"
+ event_rework_pol.2.a:0 "遣军入城，废其旧约"
+ event_rework_pol.2.b:0 "许其自治，岁输定额"
+ event_rework_pol.2.c:0 "另开普茨克港以分其势"
+
+ # ===== 克拉科夫雅盖隆大学与天文星表 =====
+ event_rework_pol.3.title:0 "克拉科夫的星表"
+ event_rework_pol.3.desc:0 "克拉科夫学院，自卡齐米日大王时立，今有天文、几何、医、法四科。有教士观测星行，疑托勒密之旧说，欲以新法推算；又有言者请校勘天体运行之论，然恐触神学之忌。国王问：学之利，何以见于国？"
+ event_rework_pol.3.a:0 "厚给学院，广印星表与算书"
+ event_rework_pol.3.b:0 "请教会审定，缓行新说"
+ event_rework_pol.3.c:0 "召学者入宫，授以官职"
+
+ # ===== 施拉赫塔自由权与瑟姆议会 =====
+ event_rework_pol.4.title:0 "瑟姆的否决"
+ event_rework_pol.4.desc:0 "瑟姆议会聚于华沙，众议员各持一票，谓凡立法须全议佥同，一票不合则事废。国王欲征新税以养边军，议员则请先复不得加赋之约；施拉赫塔又争选王、争地方官之任，谓自由重于国是。使节自莫斯科、维也纳来，皆观其议之成否。"
+ event_rework_pol.4.a:0 "允贵族之请，以换征税"
+ event_rework_pol.4.b:0 "强推税案，不顾否决"
+ event_rework_pol.4.c:0 "召施拉赫塔赴王庭，以荣宠相结"
+
+ # ===== 翼骑兵与马政改革 =====
+ event_rework_pol.5.title:0 "翼与长枪"
+ event_rework_pol.5.desc:0 "轻骑之制，源自塞尔维亚与匈牙利；今波兰骑兵背插木翼，执长枪，马皆良种，冲阵如墙崩。然一骑之费，当步卒十人；马政又须草场与牧户，非数年不成。将领请扩其额，财政官则言：国库岁入，不足以养三千翼骑。"
+ event_rework_pol.5.a:0 "扩翼骑之额，厚给马价"
+ event_rework_pol.5.b:0 "改练步兵与火器，省费而持久"
+ event_rework_pol.5.c:0 "立马政，设王室牧场"
+
+ # ===== 维利奇卡盐矿王室专营 =====
+ event_rework_pol.6.title:0 "维利奇卡的盐"
+ event_rework_pol.6.desc:0 "克拉科夫东南，维利奇卡盐矿深逾百丈，矿工凿岩取盐，岁出数万石，为王室大利。矿吏请增课、扩井；矿工则诉役重、塌方频仍。又有私盐自匈牙利、鲁塞尼亚流入，价贱而售广。盐之利，系于王库者半，系于民生者亦半。"
+ event_rework_pol.6.a:0 "加课扩井，王室专营"
+ event_rework_pol.6.b:0 "减课恤工，修井防灾"
+ event_rework_pol.6.c:0 "招商承办，岁纳包课"
+
+ # ===== 事件修正 =====
+ er_pol_royal_granary:0 "王室粮栈"
+ desc_er_pol_royal_granary:0 "王室于海口立栈，谷物直营出口，栈租秤量之利尽归王库。"
+ er_pol_gdansk_privilege:0 "格但斯克特权"
+ desc_er_pol_gdansk_privilege:0 "海口贸易仍归市政，岁纳定额于王库，城市因之愈富。"
+ er_pol_vistula_grain_trade:0 "维斯瓦谷物贸易"
+ desc_er_pol_vistula_grain_trade:0 "出口之税既免，粮船辐辏，庄园之谷得售于远市。"
+ er_pol_gdansk_submission:0 "格但斯克屈服"
+ desc_er_pol_gdansk_submission:0 "市邑旧约既废，王命得行于海口，然商民怨望，市井不宁。"
+ er_pol_secondary_port:0 "普茨克副港"
+ desc_er_pol_secondary_port:0 "普茨克开港以分但泽之势，海口之利稍归王室。"
+ er_pol_jagiellonian_university:0 "雅盖隆大学"
+ desc_er_pol_jagiellonian_university:0 "学院广印星表算书，天文历法之学冠于中欧，士子负笈而来。"
+ er_pol_golden_liberty:0 "黄金自由"
+ desc_er_pol_golden_liberty:0 "贵族之权愈固，乡里少骚动，然加赋之事愈难，王库日绌。"
+ er_pol_sarmatism:0 "萨尔马提亚风尚"
+ desc_er_pol_sarmatism:0 "贵族慕东方之服饰仪节，自谓萨尔马提亚之裔，乡土之荣愈盛。"
+ er_pol_hussar_reform:0 "翼骑兵改革"
+ desc_er_pol_hussar_reform:0 "木翼长枪之骑既成，冲阵之势莫当，然养骑之费亦巨。"
+ er_pol_infantry_reform:0 "步兵与火器改革"
+ desc_er_pol_infantry_reform:0 "步卒习火器，列阵而战，所费较骑为省，守御尤便。"
+ er_pol_horse_breeding:0 "王室马政"
+ desc_er_pol_horse_breeding:0 "王室牧场既立，良马之出渐多，骑兵之费稍减。"
+ er_pol_wieliczka_salt:0 "维利奇卡盐矿"
+ desc_er_pol_wieliczka_salt:0 "盐井既扩，岁出益多，盐课为王室岁入之大宗。"
+
+ # ===== 大洪水之后 =====
+ event_rework_pol.7.title:0 "大洪水之后"
+ event_rework_pol.7.desc:0 "瑞典之师自波美拉尼亚深入，华沙、克拉科夫相继残破，教堂焚毁，田庐荒芜，国中人口十去其三。今和议既成，王与瑟姆议重建之策：或减赋以招流亡，或练常备以固边圉。贵族各拥私兵，不肯言捐；市镇则请复商路，以免再困。"
+ event_rework_pol.7.a:0 "减赋招抚，修复田庐"
+ event_rework_pol.7.b:0 "练常备军，固守边圉"
+ event_rework_pol.7.c:0 "听贵族自募私兵"
+
+ # ===== 自由否决 =====
+ event_rework_pol.8.title:0 "我不同意"
+ event_rework_pol.8.desc:0 "瑟姆开议，一议员起立言「我不同意」，遂散会，前议尽废。自一六五二年以来，此法屡用，国事因之停滞。有言当废自由否决，以多数决事；有言此乃黄金自由之柱石，不可轻动。王坐于上，默然观之，知国运系于此一票。"
+ event_rework_pol.8.a:0 "废自由否决，改从多数"
+ event_rework_pol.8.b:0 "守黄金自由，不改旧制"
+ event_rework_pol.8.c:0 "折中：唯财税之议可否决"
+
+ # ===== 维也纳之围与翼骑兵 =====
+ event_rework_pol.9.title:0 "卡伦山下的翼羽"
+ event_rework_pol.9.desc:0 "土耳其之军围维也纳，城中粮尽。王率翼骑赴援，自卡伦山俯冲而下，翼羽振风，呼声动地，土军大溃。此役之后，翼骑之名震于欧洲。然马匹、甲械、饷糈之费甚巨，国库不足以继；或当以此为号，重整军备？"
+ event_rework_pol.9.a:0 "厚给翼骑，以为国柱"
+ event_rework_pol.9.b:0 "罢兵息民，谨守合约"
+ event_rework_pol.9.c:0 "借胜威以索邻邦之地"
+
+ # ===== 萨尔马提亚文化风尚 =====
+ event_rework_pol.10.title:0 "萨尔马提亚的后裔"
+ event_rework_pol.10.desc:0 "施拉赫塔自谓萨尔马提亚之后，服长袍、佩弯刀、蓄东方式须髯，以拉丁文为雅言，以乡居为高节。庄园之中，画像悬壁，宾客饮蜜酒而论古。有识者讥其虚耗、不习实学；然贵族以为，此乃波兰之所以为波兰。"
+ event_rework_pol.10.a:0 "崇尚萨尔马提亚之风"
+ event_rework_pol.10.b:0 "兴实学，抑虚饰"
+ event_rework_pol.10.c:0 "两端并容，不加抑扬"
+
+ # ===== 事件链五：国民教育委员会 =====
+ event_rework_pol.11.title:0 "国民教育委员会"
+ event_rework_pol.11.desc:0 "耶稣会既散，国王设国民教育委员会，收其学校、田产，改由国库支给。委员会编新书、定课表，授波兰文与实学，兼及农工之术。主教诉其侵夺教化之权，贵族则恐子弟沾染新说。然国中识字者寥寥，非此无以立国。"
+ event_rework_pol.11.a:0 "以国库立学，普设学校"
+ event_rework_pol.11.b:0 "仍委教会，官给其费"
+ event_rework_pol.11.c:0 "罢委员会，省其费"
+
+ event_rework_pol.12.title:0 "五月三日"
+ event_rework_pol.12.desc:0 "瑟姆于五月三日闭门开会，仓促通过新宪：废自由否决，立世袭王位，增市民与农民之权。贵族之党闻之，走告俄廷，求其出兵以复旧制。王曰：宪法既成，国或可存；若废之，则波兰之名，恐不复见于地图。"
+ event_rework_pol.12.a:0 "颁行宪法，虽犯强邻不悔"
+ event_rework_pol.12.b:0 "废宪法，以安贵族"
+ event_rework_pol.12.c:0 "暂缓施行，待时而动"
+
+ # ===== 新增事件修正 =====
+ er_pol_flood_rebuild:0 "大洪水后重建"
+ desc_er_pol_flood_rebuild:0 "田庐渐复，城郭重筑，流亡者归而市镇复兴。"
+ er_pol_reform_sejm:0 "瑟姆改革"
+ desc_er_pol_reform_sejm:0 "多数决事，会期有定，王权稍伸而国事得行。"
+ er_pol_noble_republic:0 "贵族共和国"
+ desc_er_pol_noble_republic:0 "自由为名，王权为虚，贵族各安其私而国中少争。"
+ er_pol_hussar_glory:0 "翼骑之荣"
+ desc_er_pol_hussar_glory:0 "卡伦山下一冲，翼羽蔽日，邻邦闻之皆震。"
+ er_pol_sarmatian_manor:0 "萨尔马提亚庄园"
+ desc_er_pol_sarmatian_manor:0 "乡居为高，古风自守，贵族安于田里而少生异心。"
+ er_pol_practical_learning:0 "实学"
+ desc_er_pol_practical_learning:0 "算学、农工、地理并授，士人渐知格物之有用。"
+ er_pol_education_commission:0 "国民教育委员会"
+ desc_er_pol_education_commission:0 "国库立学，课表归一，寒门子弟亦得入塾读书。"
+ er_pol_may_constitution:0 "五月三日宪法"
+ desc_er_pol_may_constitution:0 "废否决、立世袭、增民权，旧制为之一变而强邻侧目。"

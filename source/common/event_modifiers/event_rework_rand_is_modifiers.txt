@@ -1,0 +1,641 @@
+# EventRework - 伊斯兰/近东商路随机事件池（上，20 事件）修正
+# 所有修正以 er_ris_ 开头，持续 5-10 年（1825-3650 日），避免与原版冲突
+# 数值仅使用已验证的 EU4 修正键
+
+# 1. 大巴扎市集度量仲裁
+er_ris_official_scales = {
+	trade_efficiency = 0.04
+	yearly_corruption = -0.02
+}
+
+er_ris_guild_measures = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_bazaar_arbitration = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 2. 沙漠商队旅馆遇袭
+er_ris_caravanserai_guard = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_ris_tribal_protection = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.02
+}
+
+er_ris_merchant_escorts = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 3. 瓦克夫宗教慈善基金审计
+er_ris_waqf_audit = {
+	yearly_corruption = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_waqf_autonomy = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_ris_waqf_appropriated = {
+	global_tax_modifier = 0.03
+	yearly_corruption = 0.03
+}
+
+# 4. 经学院天文与星盘注疏
+er_ris_astronomy_madrasa = {
+	adm_tech_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+er_ris_old_astronomy = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.02
+}
+
+er_ris_observatory_waqf = {
+	adm_tech_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+# 5. 绿洲坎儿井水利争端
+er_ris_qanat_water_shares = {
+	development_cost = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_qanat_well_rights = {
+	production_efficiency = 0.02
+	global_unrest = 1
+}
+
+er_ris_state_water_dues = {
+	global_tax_modifier = 0.02
+	development_cost = -0.01
+}
+
+# 6. 朝觐商队护卫征调
+er_ris_hajj_escort = {
+	stability_cost_modifier = -0.02
+	land_morale = 0.02
+}
+
+er_ris_hajj_levy = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.02
+}
+
+er_ris_hajj_self_guard = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 7. 苏菲教团集会风波
+er_ris_sufi_lodge = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_ris_orthodox_ulema = {
+	stability_cost_modifier = -0.02
+}
+
+er_ris_ulema_sufi_arbitration = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = -0.01
+}
+
+# 8. 香料港关税走私案
+er_ris_port_customs = {
+	trade_efficiency = 0.03
+	yearly_corruption = -0.02
+}
+
+er_ris_lower_spice_tariff = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.03
+}
+
+er_ris_tax_farming = {
+	global_tax_modifier = 0.02
+	yearly_corruption = 0.04
+}
+
+# 9. 大马士革织锦与钢坊纠纷
+er_ris_damascus_guilds = {
+	production_efficiency = 0.03
+	trade_efficiency = 0.02
+}
+
+er_ris_open_workshops = {
+	production_efficiency = 0.03
+	trade_efficiency = 0.03
+}
+
+er_ris_royal_manufactories = {
+	global_tax_modifier = 0.03
+	production_efficiency = 0.01
+}
+
+# 10. 卡迪法官判例分歧
+er_ris_chief_mufti_doctrine = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = -0.01
+}
+
+er_ris_kadi_precedents = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+er_ris_legal_compendium = {
+	adm_tech_cost_modifier = -0.02
+	stability_cost_modifier = -0.02
+}
+
+# 11. 咖啡馆夜谈议政
+er_ris_coffeehouse_ban = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.02
+}
+
+er_ris_coffeehouse_talk = {
+	stability_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+er_ris_official_coffeehouse = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+# 12. 阿拉伯纯种战马马政
+er_ris_royal_stud = {
+	cavalry_power = 0.03
+	land_morale = 0.02
+}
+
+er_ris_free_horse_trade = {
+	cavalry_power = 0.02
+	trade_efficiency = 0.02
+}
+
+er_ris_tribal_horse_levy = {
+	cavalry_power = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 13. 宫廷细密画师赞助
+er_ris_miniature_atelier = {
+	prestige = 0.2
+	adm_tech_cost_modifier = -0.01
+}
+
+er_ris_art_sparing = {
+	state_maintenance_modifier = -0.02
+	prestige = -0.1
+}
+
+er_ris_illumination_studies = {
+	prestige = 0.1
+	stability_cost_modifier = -0.02
+}
+
+# 14. 海岸私掠船分赃争议
+er_ris_corsair_shares = {
+	trade_efficiency = 0.03
+	naval_morale = 0.02
+}
+
+er_ris_corsair_self_rule = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_state_corsair_fleet = {
+	naval_forcelimit = 0.03
+	naval_morale = 0.03
+}
+
+# 15. 外邦商馆领事裁判权
+er_ris_consular_accord = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_ris_consular_abolition = {
+	global_tax_modifier = 0.03
+	trade_efficiency = -0.02
+}
+
+er_ris_joint_consular_court = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 16. 沙漠游牧部族过境草场费
+er_ris_pasture_tolls = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_pasture_exclusion = {
+	stability_cost_modifier = -0.02
+	development_cost = -0.01
+}
+
+er_ris_bedouin_alliance = {
+	cavalry_power = 0.03
+	land_forcelimit_modifier = 0.02
+}
+
+# 17. 医院与药典抄录
+er_ris_bimaristan_pharmacy = {
+	adm_tech_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+er_ris_restricted_hospital = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_ris_hospital_endowment = {
+	stability_cost_modifier = -0.02
+	development_cost = -0.01
+}
+
+# 18. 清真寺穹顶修缮
+er_ris_mosque_restoration = {
+	prestige = 0.1
+	stability_cost_modifier = -0.03
+}
+
+er_ris_mosque_levy = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_mosque_patchwork = {
+	stability_cost_modifier = -0.02
+}
+
+# 19. 边疆堡垒补给骆驼队
+er_ris_official_camel_corps = {
+	land_forcelimit_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_contract_camel_caravans = {
+	trade_efficiency = 0.02
+	state_maintenance_modifier = -0.02
+}
+
+er_ris_tribal_camel_corps = {
+	land_morale = 0.02
+	land_forcelimit_modifier = 0.02
+}
+
+# 20. 异教社区人头税（吉兹亚）争执
+er_ris_jizya_accord = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_ris_jizya_strict = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+er_ris_jizya_buyout = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.02
+}
+
+# 21. 地毯织坊出口争议
+er_ris_carpet_exports = {
+	production_efficiency = 0.03
+	trade_efficiency = 0.03
+}
+
+er_ris_carpet_guild_marks = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_carpet_compact = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 22. 星象历法与斋月开斋观测
+er_ris_calendar_fasting_rule = {
+	adm_tech_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+er_ris_ruyat_confirmation = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_ris_fasting_compromise = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = -0.01
+}
+
+# 23. 沙漠盐井所有权纠纷
+er_ris_salt_well_charter = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.02
+}
+
+er_ris_salt_well_tribal_rights = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_state_salt_monopoly = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 24. 总督包税制（伊尔提扎姆）弊案
+er_ris_iltizam_audit = {
+	yearly_corruption = -0.03
+	global_tax_modifier = 0.02
+}
+
+er_ris_iltizam_auction = {
+	global_tax_modifier = 0.03
+	yearly_corruption = 0.04
+}
+
+er_ris_partial_tax_farm = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 25. 宫廷诗人颂词与赏赐
+er_ris_royal_poet_laureate = {
+	prestige = 0.2
+	stability_cost_modifier = -0.02
+}
+
+er_ris_open_poetry_majlis = {
+	prestige = 0.2
+	idea_cost = -0.02
+}
+
+er_ris_poetry_patronage_cut = {
+	state_maintenance_modifier = -0.02
+	prestige = -0.1
+}
+
+# 26. 铜器与琉璃工坊学徒风波
+er_ris_open_apprenticeship = {
+	production_efficiency = 0.03
+	trade_efficiency = 0.02
+}
+
+er_ris_guild_secrets = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_royal_craft_workshops = {
+	production_efficiency = 0.03
+	build_cost = -0.01
+}
+
+# 27. 商队汇率与银币成色案
+er_ris_mint_assay = {
+	trade_efficiency = 0.03
+	yearly_corruption = -0.02
+}
+
+er_ris_money_changers_guild = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_royal_exchange_office = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.02
+}
+
+# 28. 绿洲椰枣歉收赈济
+er_ris_date_palm_relief = {
+	stability_cost_modifier = -0.03
+	trade_efficiency = 0.02
+}
+
+er_ris_date_palm_deferral = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_date_market_closure = {
+	trade_efficiency = 0.01
+	stability_cost_modifier = -0.02
+}
+
+# 29. 清真寺图书馆手稿失窃
+er_ris_library_guardians = {
+	stability_cost_modifier = -0.02
+	yearly_corruption = -0.02
+}
+
+er_ris_manuscript_registry = {
+	adm_tech_cost_modifier = -0.01
+	idea_cost = -0.02
+}
+
+er_ris_library_compensation = {
+	stability_cost_modifier = -0.02
+	yearly_corruption = 0.02
+}
+
+# 30. 骑兵采邑子弟争产
+er_ris_timar_inheritance = {
+	cavalry_power = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_reassigned_fiefs = {
+	cavalry_power = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_ris_fief_entry_fines = {
+	global_tax_modifier = 0.02
+	cavalry_power = 0.02
+}
+
+# 31. 海港灯塔修筑募捐
+er_ris_harbor_lighthouse = {
+	trade_efficiency = 0.03
+	naval_morale = 0.02
+}
+
+er_ris_lighthouse_company = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.02
+}
+
+er_ris_harbor_guides = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 32. 外籍火炮技师求职
+er_ris_foreign_master_gunner = {
+	artillery_power = 0.03
+	mil_tech_cost_modifier = -0.01
+}
+
+er_ris_artillery_instructors = {
+	artillery_power = 0.02
+	land_morale = 0.02
+}
+
+er_ris_local_artillery_works = {
+	artillery_power = 0.01
+	stability_cost_modifier = -0.02
+}
+
+# 33. 传统公共浴场（哈曼）税赋
+er_ris_hammam_tax_fixed = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_hammam_farm = {
+	global_tax_modifier = 0.02
+	yearly_corruption = 0.03
+}
+
+er_ris_state_hammams = {
+	global_tax_modifier = 0.02
+	state_maintenance_modifier = -0.02
+}
+
+# 34. 香料船队季风延误
+er_ris_monsoon_convoy = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.02
+}
+
+er_ris_overland_spice_route = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_spice_specie_trade = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.02
+}
+
+# 35. 教法学者禁酒令风波
+er_ris_wine_prohibition = {
+	stability_cost_modifier = -0.02
+	global_tax_modifier = -0.01
+}
+
+er_ris_wine_taxed_toleration = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.02
+}
+
+er_ris_wine_restricted_hours = {
+	stability_cost_modifier = -0.02
+	yearly_corruption = 0.02
+}
+
+# 36. 边城驿马征发过重
+er_ris_post_horse_quota = {
+	state_maintenance_modifier = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_frontier_post_horses = {
+	land_morale = 0.02
+	state_maintenance_modifier = -0.02
+}
+
+er_ris_post_horse_levy = {
+	global_tax_modifier = 0.02
+	global_unrest = 1
+}
+
+# 37. 商队保镖佣兵索薪
+er_ris_caravan_guard_rolls = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_ris_paid_caravan_guards = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.02
+}
+
+er_ris_private_caravan_guard = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 38. 贵族园林引水争端
+er_ris_garden_water_division = {
+	stability_cost_modifier = -0.02
+	development_cost = -0.02
+}
+
+er_ris_garden_compensation = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_ris_garden_privilege = {
+	stability_cost_modifier = -0.01
+	development_cost = 0.01
+}
+
+# 39. 市集假冒藏红花案
+er_ris_saffron_inspection = {
+	trade_efficiency = 0.03
+	yearly_corruption = -0.02
+}
+
+er_ris_saffron_grading = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.02
+}
+
+er_ris_guild_saffron_control = {
+	global_tax_modifier = 0.02
+	yearly_corruption = 0.02
+}
+
+# 40. 苏丹/埃米尔微服私访见闻
+er_ris_royal_incognito_inquiry = {
+	yearly_corruption = -0.03
+	stability_cost_modifier = -0.02
+}
+
+er_ris_popular_measures = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.01
+}
+
+er_ris_secret_inspectorate = {
+	yearly_corruption = -0.01
+	adm_tech_cost_modifier = -0.01
+}

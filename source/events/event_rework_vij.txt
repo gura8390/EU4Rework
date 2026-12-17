@@ -1,0 +1,775 @@
+namespace = event_rework_vij
+
+# EventRework - 毗奢耶那伽罗/婆罗多（VIJ/BHA）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 3 组事件链
+# 已核实省份：541 毗奢耶那伽罗/亨比（Vijayanagar）、539 顿代纳杜（Tondainadu）、540 科罗曼德尔（Coromandel）
+
+# ===== 地理大发现时代 1/3：亨比的水库与石庙（事件链一 1/2） =====
+country_event = {
+	id = event_rework_vij.1
+	title = event_rework_vij.1.title
+	desc = event_rework_vij.1.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = VIJ
+			tag = BHA
+		}
+		is_year = 1444
+		NOT = { is_year = 1505 }
+		owns_core_province = 541
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_vij.1.a
+		add_treasury = -75
+		add_adm_power = 25
+		541 = {
+			add_province_modifier = {
+				name = er_vij_hampi_tanks
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_vij.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.1.b
+		add_treasury = -75
+		add_prestige = 10
+		add_estate_loyalty = {
+			estate = estate_brahmins
+			loyalty = 10
+		}
+		541 = {
+			add_province_modifier = {
+				name = er_vij_hampi_temples
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_vij.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.1.c
+		add_treasury = 25
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_vij_royal_elephants
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_vij.2
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：胜利之城的扩建（事件链一 2/2） =====
+country_event = {
+	id = event_rework_vij.2
+	title = event_rework_vij.2.title
+	desc = event_rework_vij.2.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_vij.2.a
+		add_treasury = -75
+		add_stability = 1
+		541 = {
+			add_province_modifier = {
+				name = er_vij_hampi_metropolis
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.2.b
+		add_treasury = -50
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_vij_tank_irrigation
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.2.c
+		add_treasury = 100
+		add_mercantilism = 2
+		add_estate_loyalty = {
+			estate = estate_vaisyas
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_vij_royal_mint
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：克里希纳德瓦拉亚的黄金时代 =====
+country_event = {
+	id = event_rework_vij.3
+	title = event_rework_vij.3.title
+	desc = event_rework_vij.3.desc
+	picture = ARTWORK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = VIJ
+			tag = BHA
+		}
+		is_year = 1509
+		NOT = { is_year = 1530 }
+		owns_core_province = 541
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_vij.3.a
+		add_treasury = -50
+		add_prestige = 10
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_vij_telugu_golden_age
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_vij.3.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_brahmins
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_vij_temple_patronage
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_vij.3.c
+		add_treasury = 100
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_vij_war_chest
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：德干联军的阴影（事件链二 1/2） =====
+country_event = {
+	id = event_rework_vij.4
+	title = event_rework_vij.4.title
+	desc = event_rework_vij.4.desc
+	picture = BORDER_TENSION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = VIJ
+			tag = BHA
+		}
+		is_year = 1530
+		NOT = { is_year = 1570 }
+		owns_core_province = 541
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_vij.4.a
+		add_treasury = -100
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_vij_goa_gunners
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_vij.5
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.4.b
+		add_treasury = -75
+		add_country_modifier = {
+			name = er_vij_stone_bastions
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_vij.5
+			days = 330
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.4.c
+		add_treasury = -50
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_vij_deccan_intrigue
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_vij.5
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：塔利科塔的战云（事件链二 2/2） =====
+country_event = {
+	id = event_rework_vij.5
+	title = event_rework_vij.5.title
+	desc = event_rework_vij.5.desc
+	picture = BATTLE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_vij.5.a
+		add_treasury = -125
+		add_manpower = 5
+		add_army_tradition = 10
+		add_country_modifier = {
+			name = er_vij_total_mobilization
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_vij.5.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_vij_fortress_retreat
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_vij.5.c
+		add_treasury = 50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_vij_southern_redoubt
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：阿拉伯马与科罗曼德尔港 =====
+country_event = {
+	id = event_rework_vij.6
+	title = event_rework_vij.6.title
+	desc = event_rework_vij.6.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = VIJ
+			tag = BHA
+		}
+		is_year = 1530
+		NOT = { is_year = 1612 }
+		OR = {
+			owns_core_province = 539
+			owns_core_province = 540
+		}
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_vij.6.a
+		add_treasury = -100
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_vij_arabian_horse_market
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.6.b
+		add_treasury = 100
+		add_mercantilism = 2
+		add_estate_loyalty = {
+			estate = estate_vaisyas
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_vij_coromandel_horse_tolls
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_vij.6.c
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_vij_native_studs
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：纳亚卡与阿亚加尔 =====
+country_event = {
+	id = event_rework_vij.7
+	title = event_rework_vij.7.title
+	desc = event_rework_vij.7.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = VIJ
+			tag = BHA
+		}
+		is_year = 1610
+		NOT = { is_year = 1695 }
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_vij.7.a
+		add_treasury = 75
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_vij_nayaka_audit
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.7.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_vij_hereditary_nayakas
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.7.c
+		add_treasury = -100
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_vij_ayagar_standing_army
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：欧商东来与海岸商站 =====
+country_event = {
+	id = event_rework_vij.8
+	title = event_rework_vij.8.title
+	desc = event_rework_vij.8.desc
+	picture = DIPLOMACY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = VIJ
+			tag = BHA
+		}
+		is_year = 1620
+		NOT = { is_year = 1705 }
+		OR = {
+			owns_core_province = 539
+			owns_core_province = 540
+		}
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_vij.8.a
+		add_treasury = 100
+		add_mercantilism = 2
+		add_estate_loyalty = {
+			estate = estate_vaisyas
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_vij_foreign_factories
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.8.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_vij_limited_ports
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.8.c
+		add_treasury = -50
+		add_dip_power = 50
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_vij_factory_bargain
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：寺院、香料与棉布 =====
+country_event = {
+	id = event_rework_vij.9
+	title = event_rework_vij.9.title
+	desc = event_rework_vij.9.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = VIJ
+			tag = BHA
+		}
+		is_year = 1650
+		NOT = { is_year = 1712 }
+		owns_core_province = 541
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_vij.9.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_brahmins
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_vij_temple_endowments
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.9.b
+		add_treasury = 100
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_brahmins
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_vij_temple_audit
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.9.c
+		add_treasury = -50
+		add_dip_power = 25
+		add_estate_loyalty = {
+			estate = estate_vaisyas
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_vij_temple_merchants
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：南印的铸炮局（事件链三 1/2） =====
+country_event = {
+	id = event_rework_vij.10
+	title = event_rework_vij.10.title
+	desc = event_rework_vij.10.desc
+	picture = SIEGE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = VIJ
+			tag = BHA
+		}
+		is_year = 1720
+		NOT = { is_year = 1775 }
+		OR = {
+			owns_core_province = 539
+			owns_core_province = 540
+		}
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_vij.10.a
+		add_treasury = -100
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_vij_coromandel_foundry
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_vij.11
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_vij.10.b
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_vaisyas
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_brahmins
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_vij_private_armories
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_vij.11
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_vij.10.c
+		add_treasury = -75
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_vij_imported_arms
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_vij.11
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：海军的复兴（事件链三 2/2） =====
+country_event = {
+	id = event_rework_vij.11
+	title = event_rework_vij.11.title
+	desc = event_rework_vij.11.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_vij.11.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_vij_coromandel_squadron
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_vij.11.b
+		add_treasury = 50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_vij_merchant_convoys
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.11.c
+		add_treasury = -50
+		add_dip_power = 50
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_vij_european_charts
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：南印联盟与海疆自守 =====
+country_event = {
+	id = event_rework_vij.12
+	title = event_rework_vij.12.title
+	desc = event_rework_vij.12.desc
+	picture = SEJM_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = VIJ
+			tag = BHA
+		}
+		is_year = 1790
+		NOT = { is_year = 1821 }
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_vij.12.a
+		add_dip_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_vij_southern_confederacy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.12.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_vij_deccan_fortress_state
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_vij.12.c
+		add_treasury = -75
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_vij_maritime_revival
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

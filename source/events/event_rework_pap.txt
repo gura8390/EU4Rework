@@ -1,0 +1,794 @@
+namespace = event_rework_pap
+
+# EventRework - 教皇国（PAP）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 2 组事件链
+# 已核实省份：118 罗马、114 罗马涅/博洛尼亚、119 安科纳
+
+# ===== 地理大发现时代 1/3：圣彼得大教堂重修（事件链一 1/2） =====
+country_event = {
+	id = event_rework_pap.1
+	title = event_rework_pap.1.title
+	desc = event_rework_pap.1.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1450
+		NOT = { is_year = 1520 }
+		owns_core_province = 118
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_pap.1.a
+		add_treasury = -150
+		add_prestige = 10
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_pap_st_peters_rebuild
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_pap.2
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.1.b
+		add_treasury = -75
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_pap_old_basilica_repair
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_pap.2
+			days = 420
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.1.c
+		add_treasury = 150
+		add_corruption = 1
+		add_stability = -1
+		add_country_modifier = {
+			name = er_pap_indulgence_coffers
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：文艺复兴巨匠与穹顶（事件链一 2/2） =====
+country_event = {
+	id = event_rework_pap.2
+	title = event_rework_pap.2.title
+	desc = event_rework_pap.2.desc
+	picture = ARTWORK_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_pap.2.a
+		add_treasury = -150
+		add_prestige = 15
+		add_country_modifier = {
+			name = er_pap_michelangelo_works
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.2.b
+		add_treasury = -100
+		add_prestige = 10
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_pap_raphael_rooms
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.2.c
+		add_treasury = 200
+		add_corruption = 2
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_pap_indulgence_finance
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：梵蒂冈图书馆与手稿抄录 =====
+country_event = {
+	id = event_rework_pap.3
+	title = event_rework_pap.3.title
+	desc = event_rework_pap.3.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1450
+		NOT = { is_year = 1528 }
+		owns_core_province = 118
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_pap.3.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_pap_vatican_library
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.3.b
+		add_treasury = -50
+		add_dip_power = 50
+		add_prestige = 10
+		add_country_modifier = {
+			name = er_pap_greek_manuscripts
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.3.c
+		add_treasury = 100
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_pap_sword_over_books
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：瑞士近卫队与教廷外交 =====
+country_event = {
+	id = event_rework_pap.4
+	title = event_rework_pap.4.title
+	desc = event_rework_pap.4.desc
+	picture = MILITARY_CAMP_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1530
+		NOT = { is_year = 1595 }
+		owns_core_province = 118
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_pap.4.a
+		add_treasury = -100
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_pap_swiss_guard
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.4.b
+		add_treasury = -50
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_pap_nuncios
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.4.c
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_pap_frugal_court
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：特兰托会议与反宗教改革（事件链二 1/2） =====
+country_event = {
+	id = event_rework_pap.5
+	title = event_rework_pap.5.title
+	desc = event_rework_pap.5.desc
+	picture = REFORM_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1545
+		NOT = { is_year = 1578 }
+		OR = {
+			owns_core_province = 118
+			owns_core_province = 114
+		}
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_pap.5.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_pap_tridentine_reform
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_pap.6
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.5.b
+		add_treasury = 50
+		add_dip_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_pap_national_churches
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_pap.6
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_pap.5.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_pap_inquisition
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：耶稣会与传教网（事件链二 2/2） =====
+country_event = {
+	id = event_rework_pap.6
+	title = event_rework_pap.6.title
+	desc = event_rework_pap.6.desc
+	picture = RELIGION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_pap.6.a
+		add_treasury = -100
+		add_dip_power = 25
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_pap_jesuit_colleges
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.6.b
+		add_treasury = -75
+		add_dip_power = 50
+		add_prestige = 10
+		add_country_modifier = {
+			name = er_pap_oriental_missions
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_pap.6.c
+		add_adm_power = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_pap_roman_college
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：格里高利历法新表 =====
+country_event = {
+	id = event_rework_pap.7
+	title = event_rework_pap.7.title
+	desc = event_rework_pap.7.desc
+	picture = UNIVERSITY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1610
+		NOT = { is_year = 1685 }
+		owns_core_province = 118
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_pap.7.a
+		add_prestige = 10
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_pap_gregorian_calendar
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.7.b
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_pap_calendar_prudence
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.7.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_pap_julian_conservatism
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：罗马涅清剿与安科纳自由港 =====
+country_event = {
+	id = event_rework_pap.8
+	title = event_rework_pap.8.title
+	desc = event_rework_pap.8.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1610
+		NOT = { is_year = 1695 }
+		OR = {
+			owns_core_province = 114
+			owns_core_province = 119
+		}
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_pap.8.a
+		add_treasury = -100
+		add_mil_power = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_pap_romagna_pacified
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.8.b
+		add_treasury = -100
+		add_mercantilism = 5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_pap_ancona_free_port
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.8.c
+		add_treasury = 150
+		add_corruption = 1
+		add_stability = -1
+		add_country_modifier = {
+			name = er_pap_legate_taxes
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：巴洛克罗马与教廷亲族 =====
+country_event = {
+	id = event_rework_pap.9
+	title = event_rework_pap.9.title
+	desc = event_rework_pap.9.desc
+	picture = CITY_VIEW_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1620
+		NOT = { is_year = 1700 }
+		owns_core_province = 118
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_pap.9.a
+		add_treasury = -150
+		add_prestige = 15
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_pap_baroque_rome
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.9.b
+		add_treasury = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_pap_curia_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.9.c
+		add_treasury = 150
+		add_corruption = 1
+		add_stability = -1
+		add_country_modifier = {
+			name = er_pap_nepotist_finance
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：启蒙思潮与教廷世俗权力保卫战 =====
+country_event = {
+	id = event_rework_pap.10
+	title = event_rework_pap.10.title
+	desc = event_rework_pap.10.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1740
+		NOT = { is_year = 1799 }
+		owns_core_province = 118
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_pap.10.a
+		add_stability = 1
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_pap_enlightened_curia
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.10.b
+		add_stability = 1
+		add_prestige = 5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_pap_anti_enlightenment
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_pap.10.c
+		add_dip_power = 50
+		add_prestige = 5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_pap_diplomatic_defense
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：耶稣会存废之争 =====
+country_event = {
+	id = event_rework_pap.11
+	title = event_rework_pap.11.title
+	desc = event_rework_pap.11.desc
+	picture = CHURCH_ESTATE_1_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1755
+		NOT = { is_year = 1796 }
+		owns_core_province = 118
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_pap.11.a
+		add_dip_power = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_pap_suppress_jesuits
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.11.b
+		add_treasury = -50
+		add_prestige = 10
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_pap_jesuit_defense
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.11.c
+		add_treasury = 150
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_pap_reformed_order
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：拿破仑时代的罗马与教皇国宪政 =====
+country_event = {
+	id = event_rework_pap.12
+	title = event_rework_pap.12.title
+	desc = event_rework_pap.12.desc
+	picture = DIPLOMACY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = PAP
+		is_year = 1796
+		owns_core_province = 118
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_pap.12.a
+		add_dip_power = 50
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_pap_restoration_regime
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pap.12.b
+		add_stability = 1
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 15
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_pap_constitutional_charter
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pap.12.c
+		add_treasury = 150
+		add_dip_power = 25
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_pap_concordat_settlement
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}

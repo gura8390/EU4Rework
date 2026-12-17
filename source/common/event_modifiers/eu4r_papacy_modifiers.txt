@@ -1,0 +1,33 @@
+# EU4 Rework - 教廷系统修正
+# 常驻国家修正：出任实际教监（Parallel Curia Controller）
+eu4r_actual_papal_controller_mod = {
+	ae_impact = -0.15
+	diplomats = 1
+	free_policy = 1
+	prestige = 0.5
+}
+
+# 资助圣战：受援天主教国家获得 2 年高昂士气
+eu4r_crusade_fervor = {
+	land_morale = 0.10
+}
+
+# 资助圣战：教廷金库调度者获得 3 年 +1 外交声望
+eu4r_papal_crusade_patron = {
+	diplomatic_reputation = 1
+}
+
+# 兴建宗座大教堂：教廷金库调度者获得永久枢机权重与威望
+eu4r_papal_cathedral_patron = {
+	papal_influence_from_cardinals = 0.25
+	prestige = 0.5
+	stability_cost_modifier = -0.05
+}
+
+# 兴建宗座大教堂：天主教省份获得永久本地税收、生产与安定加成
+eu4r_papal_cathedral_province = {
+	local_tax_modifier = 0.25
+	local_production_efficiency = 0.10
+	local_unrest = -2
+	local_manpower = 0.10
+}

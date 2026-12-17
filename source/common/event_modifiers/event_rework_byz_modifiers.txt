@@ -1,0 +1,222 @@
+# EventRework - 拜占庭/罗马（BYZ/ROM）事件修正
+# 所有修正以 er_byz_ 开头，避免与原版冲突
+
+# 狄奥多西城墙重修：补砌墙砖、疏浚护城河（君士坦丁堡省级修正）
+er_byz_theodosian_restoration = {
+	local_defensiveness = 0.25
+}
+
+# 火药棱堡：改建低矮棱堡，广配火铳铜炮
+er_byz_gunpowder_bastions = {
+	discipline = 0.02
+	mil_tech_cost_modifier = -0.03
+}
+
+# 市民守城团：开仓赈济、募市民协守
+er_byz_civic_militia = {
+	manpower_recovery_speed = 0.1
+	global_unrest = -1
+}
+
+# 普罗尼亚旧制：授田于骑兵，终身收租而不世袭
+er_byz_pronoia_revived = {
+	land_forcelimit_modifier = 0.05
+	manpower_recovery_speed = 0.1
+}
+
+# 军区农兵：给自由农以免役地，按田出丁
+er_byz_theme_soldiers = {
+	global_manpower_modifier = 0.1
+	manpower_recovery_speed = 0.1
+}
+
+# 世袭包领：许大贵族世袭其地，岁纳兵饷
+er_byz_hereditary_archons = {
+	global_tax_modifier = 0.04
+	land_forcelimit_modifier = -0.05
+}
+
+# 军区重编：重定编制，遣将巡边核额
+er_byz_theme_reorganized = {
+	land_forcelimit_modifier = 0.1
+	manpower_recovery_speed = 0.1
+}
+
+# 边防都统：倚地方豪族自募乡兵
+er_byz_akritai_lords = {
+	global_manpower_modifier = 0.15
+	global_unrest = 1
+}
+
+# 禁军精锐：裁撤冗兵，只留皇帝亲兵
+er_byz_tagmata_elite = {
+	discipline = 0.03
+	land_forcelimit_modifier = -0.05
+}
+
+# 与罗马合一：再订合一之约，借西方之援
+er_byz_union_with_rome = {
+	diplomatic_reputation = 2
+	global_unrest = 1
+}
+
+# 东正堡垒：重申正信，厚待阿索斯修道院
+er_byz_orthodox_bastion = {
+	tolerance_own = 1
+	stability_cost_modifier = -0.05
+	diplomatic_reputation = -1
+}
+
+# 两教各安：不议合一，亦不斥罗马，以通商旅
+er_byz_ecumenical_prudence = {
+	tolerance_heretic = 1
+	trade_efficiency = 0.04
+}
+
+# 瓦兰吉卫队：重金招募北方与罗斯佣兵
+er_byz_varangian_guard = {
+	discipline = 0.02
+	land_forcelimit_modifier = 0.05
+}
+
+# 希腊火：考订秘方，造喷火战船与火罐
+er_byz_greek_fire = {
+	naval_morale = 0.1
+	naval_forcelimit = 0.1
+}
+
+# 俭省度支：罢非常之费，惟整现有禁军
+er_byz_frugal_exchequer = {
+	state_maintenance_modifier = -0.05
+	naval_morale = -0.05
+}
+
+# 塞萨洛尼基商税：重修港口，厚课外邦商馆
+er_byz_thessaloniki_tariff = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.04
+}
+
+# 爱琴海舰队：造桨帆船巡弋商路
+er_byz_aegean_fleet = {
+	naval_forcelimit = 0.1
+	naval_morale = 0.05
+}
+
+# 国营市易：罢外邦商馆，尽收商利归国
+er_byz_state_emporium = {
+	global_tax_modifier = 0.04
+	global_trade_power = -0.04
+}
+
+# 新罗马法典：以查士丁尼旧典为本，整齐历代新律
+er_byz_roman_law_code = {
+	adm_tech_cost_modifier = -0.03
+	stability_cost_modifier = -0.03
+}
+
+# 拉丁法学：广译西欧注释，兼采诸邦商法
+er_byz_latin_jurists = {
+	idea_cost = -0.03
+	trade_efficiency = 0.04
+}
+
+# 巡行法官：仍循旧典，遣法官巡省断案
+er_byz_provincial_judges = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 罗马人的独裁者：尊皇帝为基督代理人，神化君权
+er_byz_autocrat_of_romans = {
+	prestige = 0.75
+	legitimacy = 0.5
+	global_unrest = 1
+}
+
+# 元老院法治：以法典与元老院共治，许其议税监法
+er_byz_senatorial_rule_of_law = {
+	stability_cost_modifier = -0.05
+	adm_tech_cost_modifier = -0.03
+}
+
+# 不务虚文：省仪典之费以充军备
+er_byz_plain_purple = {
+	land_maintenance_modifier = -0.05
+	prestige = -0.25
+}
+
+# 法纳尔文官：倚希腊贵族理财治省，授其包税之权
+er_byz_phanariot_chancery = {
+	global_tax_modifier = 0.04
+	yearly_corruption = 0.1
+}
+
+# 国法归宗：限教会与法纳尔之权，收讼狱归法局
+er_byz_state_jurisdiction = {
+	adm_tech_cost_modifier = -0.03
+	stability_cost_modifier = -0.03
+}
+
+# 普世牧首：尊牧首为全东方之首，厚给教产
+er_byz_ecumenical_patriarch = {
+	tolerance_own = 1
+	global_unrest = -1
+	global_tax_modifier = -0.02
+}
+
+# 希腊启蒙：广设希腊文学校与公共书坊
+er_byz_greek_enlightenment = {
+	idea_cost = -0.03
+	global_institution_spread = 0.05
+}
+
+# 虔敬审查：令教会审查新书，只刊教父著作
+er_byz_pious_censorship = {
+	tolerance_own = 1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 择善而学：许刊行史地农桑航海之书，禁其议政
+er_byz_selective_learning = {
+	global_institution_spread = 0.03
+	trade_efficiency = 0.03
+}
+
+# 官营商船：立官营船行，与希腊船主分利
+er_byz_state_shipping = {
+	global_trade_power = 0.05
+	global_tax_modifier = 0.03
+}
+
+# 群岛特许：许船主自治商会，免杂税而课关税
+er_byz_island_charters = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.04
+	global_tax_modifier = -0.02
+}
+
+# 征船入官：收商船为官用，禁其私通外邦
+er_byz_impressed_fleet = {
+	naval_forcelimit = 0.1
+	trade_efficiency = -0.04
+}
+
+# 新罗马宪章：开新罗马议会，皇权与元老院共治
+er_byz_new_rome_constitution = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+	prestige = -0.25
+}
+
+# 开明专制：收权于宫廷，整军经武以镇四方
+er_byz_enlightened_autocracy = {
+	global_tax_modifier = 0.04
+	global_unrest = 2
+}
+
+# 持重革新：外与列强修好，内先复海军府库
+er_byz_cautious_reform = {
+	naval_forcelimit = 0.1
+	trade_efficiency = 0.04
+}

@@ -1,0 +1,125 @@
+# EU4 Rework - 天主教教廷系统决议
+# 所有决议均以 eu4r_ 前缀区分，避免与原版和其他模组冲突。
+
+country_decisions = {
+
+	# 查看枢机团支持度评估：常驻信息面板（AI 权重 0，避免 AI 反复刷决议）
+	eu4r_check_curia_score = {
+		potential = {
+			religion = catholic
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			eu4r_refresh_curia_scores_effect = yes
+			eu4r_calc_papal_score = yes
+			country_event = {
+				id = eu4r_papacy.10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# 武力摄政：天主教国家在战争中直接占领罗马（118）后强行夺任教监
+	eu4r_seize_papal_regency = {
+		potential = {
+			religion = catholic
+			NOT = { tag = PAP }
+			NOT = { has_country_flag = actual_papal_controller }
+		}
+		allow = {
+			is_at_war = yes
+			118 = {
+				controlled_by = ROOT
+			}
+		}
+		effect = {
+			save_global_event_target_as = eu4r_papal_usurper
+
+			# 剥夺旧实际教监
+			every_country = {
+				limit = {
+					has_country_flag = actual_papal_controller
+				}
+				clr_country_flag = actual_papal_controller
+				remove_country_modifier = eu4r_actual_papal_controller_mod
+			}
+
+			# 授予本国实际教监身份
+			set_country_flag = actual_papal_controller
+			add_country_modifier = {
+				name = eu4r_actual_papal_controller_mod
+				duration = -1
+			}
+			save_global_event_target_as = eu4r_actual_controller
+
+			# 所有其他天主教国家 -50 好感，持续 20 年
+			every_country = {
+				limit = {
+					religion = catholic
+					NOT = { tag = ROOT }
+				}
+				add_opinion = {
+					who = ROOT
+					modifier = eu4r_usurped_papacy_opinion
+					years = 20
+				}
+			}
+
+			# 大幅侵略扩张
+			every_known_country = {
+				limit = {
+					religion = catholic
+				}
+				add_aggressive_expansion = {
+					who = ROOT
+					value = 35
+					apply_calc = no
+				}
+			}
+
+			# 全欧震动风味事件
+			every_known_country = {
+				limit = {
+					religion = catholic
+				}
+				country_event = {
+					id = eu4r_papacy.11
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# 实际教监每 3 年可调度一次教廷金库
+	eu4r_manage_curia_treasury = {
+		potential = {
+			has_country_flag = actual_papal_controller
+			OR = {
+				NOT = { has_country_flag = eu4r_curia_treasury_cd }
+				had_country_flag = {
+					flag = eu4r_curia_treasury_cd
+					days = 1095
+				}
+			}
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			clr_country_flag = eu4r_curia_treasury_cd
+			set_country_flag = eu4r_curia_treasury_cd
+			country_event = {
+				id = eu4r_papacy.20
+			}
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

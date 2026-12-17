@@ -1,0 +1,218 @@
+# EventRework - 帖木儿/莫卧儿（TIM）事件修正
+# 所有修正以 er_tim_ 开头，避免与原版冲突
+
+# 撒马尔罕天文台：三层之台，藏浑天仪与星盘
+er_tim_observatory = {
+	local_tax_modifier = 0.05
+	local_unrest = -1
+}
+
+# 星表：列千余星之经纬，学者校其差
+er_tim_ziij = {
+	global_institution_spread = 0.05
+	idea_cost = -0.03
+}
+
+# 罢其学而专意于兵：弓马之技，国之根本
+er_tim_tarkhan_army = {
+	land_morale = 0.03
+	manpower_recovery_speed = 0.03
+}
+
+# 以星表定历：颁于诸州，农时不失
+er_tim_star_tables = {
+	adm_tech_cost_modifier = -0.04
+	global_tax_modifier = 0.02
+}
+
+# 设占星之官：观天象以佐王政
+er_tim_astrology_court = {
+	prestige = 0.5
+	legitimacy = 0.5
+}
+
+# 罢其学：省其费，而新学遂绝
+er_tim_neglect_science = {
+	global_tax_modifier = 0.03
+	adm_tech_cost_modifier = 0.03
+}
+
+# 赫拉特书库：书手、画师、装裱之人聚焉
+er_tim_herat_scriptorium = {
+	local_production_efficiency = 0.1
+	local_tax_modifier = 0.1
+}
+
+# 画院授徒：衣纹如生，金粉描边
+er_tim_bihzad_school = {
+	adm_tech_cost_modifier = -0.04
+	prestige = 0.25
+}
+
+# 抑其浮华：禁画像之饰，以正教法
+er_tim_orthodox_clerics = {
+	tolerance_own = 1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 修驿舍、置仓廪：商队得宿，货不至失
+er_tim_caravanserai = {
+	build_cost = -0.05
+	trade_efficiency = 0.04
+}
+
+# 护其商路：置骑卒于道，盗贼屏迹
+er_tim_merchant_roads = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 设关征税：过者输其什一
+er_tim_local_tolls = {
+	global_tax_modifier = 0.04
+	trade_efficiency = -0.02
+}
+
+# 火炮与车阵：炮居前，车环之
+er_tim_gunpowder_corps = {
+	artillery_power = 0.1
+	discipline = 0.02
+}
+
+# 募奥斯曼炮手：授以铸炮、测距之法
+er_tim_ottoman_gunners = {
+	artillery_power = 0.1
+	diplomatic_reputation = 1
+}
+
+# 仍恃骑兵：弓马之技，冲阵如风
+er_tim_cavalry_charge = {
+	cavalry_cost = -0.05
+	land_morale = 0.03
+}
+
+# 重兵护粮：山道设驿，粮秣相继
+er_tim_khyber_supply = {
+	manpower_recovery_speed = 0.05
+	land_forcelimit_modifier = 0.03
+}
+
+# 与部落立约：许其自治，假道而行
+er_tim_frontier_pacts = {
+	diplomatic_reputation = 1
+	global_unrest = -1
+}
+
+# 纵兵掠地：以敌之粮给军，而怨结于民
+er_tim_plunder_march = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 普世和平：诸教共处，非穆斯林得免人税
+er_tim_sulh_i_kul = {
+	tolerance_heretic = 1
+	global_unrest = -1
+}
+
+# 守伊斯兰为国教：乌莱玛得安
+er_tim_orthodox_policy = {
+	tolerance_own = 1
+	global_tax_modifier = 0.02
+}
+
+# 两存而调停：不偏一教，事缓而人心平
+er_tim_balanced_policy = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 整其册籍、核其虚额：军阶与实兵相符
+er_tim_mansabdari = {
+	discipline = 0.02
+	manpower_recovery_speed = 0.05
+}
+
+# 增其阶以收人心：官多而费亦增
+er_tim_expand_ranks = {
+	land_forcelimit_modifier = 0.05
+	global_tax_modifier = -0.02
+}
+
+# 许其世袭：旧族得安，而军籍渐虚
+er_tim_hereditary_ranks = {
+	cavalry_cost = -0.05
+	yearly_corruption = 0.1
+}
+
+# 红堡：红砂岩为墙，内设大殿、花园
+er_tim_red_fort = {
+	build_cost = -0.05
+	prestige = 0.5
+}
+
+# 园囿与水道：林泉相望，暑气稍解
+er_tim_gardens = {
+	development_cost = -0.05
+	global_unrest = -1
+}
+
+# 节其费：土木暂息，府库稍实
+er_tim_fiscal_restraint = {
+	global_tax_modifier = 0.03
+	state_maintenance_modifier = -0.03
+}
+
+# 削其兵、收其税：省督不得自专
+er_tim_curb_governors = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 与之立约：各守其境，岁输其贡
+er_tim_provincial_pact = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.02
+}
+
+# 许其募兵：以省督之兵助王师
+er_tim_governor_troops = {
+	manpower_recovery_speed = 0.05
+	yearly_corruption = 0.1
+}
+
+# 清丈田亩：按亩起科，隐田尽出
+er_tim_land_survey = {
+	global_tax_modifier = 0.05
+	state_maintenance_modifier = -0.02
+}
+
+# 包税于商贾：岁收其额，而商得其赢
+er_tim_tax_farming = {
+	global_tax_modifier = 0.04
+	yearly_corruption = 0.1
+}
+
+# 减税安民：取之有度，民力稍苏
+er_tim_tax_relief = {
+	global_tax_modifier = -0.03
+	global_unrest = -1
+}
+
+# 西式操练：列队、齐射、进退有法
+er_tim_european_drill = {
+	discipline = 0.03
+	land_morale = 0.03
+}
+
+# 火绳枪之队：募本土之民，习新式之火器
+er_tim_matchlock_corps = {
+	manpower_recovery_speed = 0.05
+	infantry_power = 0.05
+}
+
+# 仍恃骑兵：马力之速，非火器所能及
+er_tim_cavalry_tradition = {
+	cavalry_cost = -0.05
+	land_morale = 0.03
+}

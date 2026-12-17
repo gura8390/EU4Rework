@@ -1,0 +1,643 @@
+namespace = event_rework_kor
+
+# EventRework - 朝鲜（KOR）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 3 组事件链
+# 已核实省份：735 汉城、736 尚州、737 全州
+
+# ===== 地理大发现时代 1/3：训民正音与集贤殿（事件链一 1/2） =====
+country_event = {
+	id = event_rework_kor.1
+	title = event_rework_kor.1.title
+	desc = event_rework_kor.1.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = KOR
+		is_year = 1444
+		NOT = { is_year = 1460 }
+		owns_core_province = 735
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_kor.1.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_kor_hangul
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_kor.2
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_kor.1.b
+		add_prestige = 10
+		add_country_modifier = {
+			name = er_kor_jiphyeonjeon
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_kor.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_kor.1.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_kor_chinese_classics
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：谚文之议（事件链一 2/2） =====
+country_event = {
+	id = event_rework_kor.2
+	title = event_rework_kor.2.title
+	desc = event_rework_kor.2.desc
+	picture = UNIVERSITY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_kor.2.a
+		add_treasury = -50
+		735 = {
+			add_province_modifier = {
+				name = er_kor_hangul_print
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_kor.2.b
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_kor_hyanggyo
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_kor.2.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_kor_hangul_restrict
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：四郡六镇与女真羁縻 =====
+country_event = {
+	id = event_rework_kor.3
+	title = event_rework_kor.3.title
+	desc = event_rework_kor.3.desc
+	picture = BORDER_TENSION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = KOR
+		is_year = 1450
+		NOT = { is_year = 1500 }
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_kor.3.a
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_kor_yukjin
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_kor.3.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_kor_jurchen_tribute
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_kor.3.c
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_kor_fortress_farm
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：士林书院与勋旧之争 =====
+country_event = {
+	id = event_rework_kor.4
+	title = event_rework_kor.4.title
+	desc = event_rework_kor.4.desc
+	picture = RELIGION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = KOR
+		is_year = 1530
+		NOT = { is_year = 1590 }
+		owns_core_province = 736
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_kor.4.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_kor_seowon
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_kor.4.b
+		add_treasury = -50
+		736 = {
+			add_province_modifier = {
+				name = er_kor_seowon_estate
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_kor.4.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_kor_hungu
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：壬辰倭乱与龟船（事件链二 1/2） =====
+country_event = {
+	id = event_rework_kor.5
+	title = event_rework_kor.5.title
+	desc = event_rework_kor.5.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = KOR
+		is_year = 1592
+		NOT = { is_year = 1598 }
+		owns_core_province = 735
+	}
+	mean_time_to_happen = {
+		months = 12
+	}
+
+	option = {
+		name = event_rework_kor.5.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_kor_turtle_ship
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_kor.6
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_kor.5.b
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_kor_naval_guns
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_kor.6
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_kor.5.c
+		add_manpower = 4
+		add_country_modifier = {
+			name = er_kor_righteous_army
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：水师与火炮革新（事件链二 2/2） =====
+country_event = {
+	id = event_rework_kor.6
+	title = event_rework_kor.6.title
+	desc = event_rework_kor.6.desc
+	picture = LAND_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_kor.6.a
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_kor_training_office
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_kor.6.b
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_kor_coastal_defense
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_kor.6.c
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_kor_patrol_fleet
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：大同法 =====
+country_event = {
+	id = event_rework_kor.7
+	title = event_rework_kor.7.title
+	desc = event_rework_kor.7.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = KOR
+		is_year = 1610
+		NOT = { is_year = 1670 }
+		owns_core_province = 737
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_kor.7.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_kor_daedong
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_kor.7.b
+		add_treasury = -50
+		737 = {
+			add_province_modifier = {
+				name = er_kor_land_survey
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_kor.7.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_kor_military_tax
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：常平通宝 =====
+country_event = {
+	id = event_rework_kor.8
+	title = event_rework_kor.8.title
+	desc = event_rework_kor.8.desc
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = KOR
+		is_year = 1633
+		NOT = { is_year = 1680 }
+		owns_core_province = 735
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_kor.8.a
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_kor_sangpyeong
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_kor.8.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_kor_granary
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_kor.8.c
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_kor_metal_coin
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：训练都监与军制 =====
+country_event = {
+	id = event_rework_kor.9
+	title = event_rework_kor.9.title
+	desc = event_rework_kor.9.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = KOR
+		is_year = 1650
+		NOT = { is_year = 1700 }
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_kor.9.a
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_kor_army_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_kor.9.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_kor_seowon_ban
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_kor.9.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_kor_tax_relief
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：奎章阁（事件链三 1/2） =====
+country_event = {
+	id = event_rework_kor.10
+	title = event_rework_kor.10.title
+	desc = event_rework_kor.10.desc
+	picture = UNIVERSITY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = KOR
+		is_year = 1776
+		NOT = { is_year = 1800 }
+		owns_core_province = 735
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_kor.10.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_kor_gyujanggak
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_kor.11
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_kor.10.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_kor_school_reform
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_kor.11
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_kor.10.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_kor_land_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：北学议与农书水利（事件链三 2/2） =====
+country_event = {
+	id = event_rework_kor.11
+	title = event_rework_kor.11.title
+	desc = event_rework_kor.11.desc
+	picture = THEATRE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_kor.11.a
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_kor_bukhak
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_kor.11.b
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_kor_irrigation
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_kor.11.c
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_kor_artisan_workshop
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：西学之狱与海防 =====
+country_event = {
+	id = event_rework_kor.12
+	title = event_rework_kor.12.title
+	desc = event_rework_kor.12.desc
+	picture = SIEGE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = KOR
+		is_year = 1801
+		NOT = { is_year = 1820 }
+		owns_core_province = 735
+	}
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	option = {
+		name = event_rework_kor.12.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_kor_seohak
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_kor.12.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_kor_persecution
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_kor.12.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_kor_merchant_fleet
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

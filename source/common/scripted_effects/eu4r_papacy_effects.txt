@@ -1,0 +1,480 @@
+# EU4 Rework - ????????
+# ????????? eu4r_ ??????????????????
+
+# ???????PAP ???? 10 ????? 1 ??????????
+eu4r_opinion_positive_step = {
+	if = {
+		limit = {
+			reverse_has_opinion = {
+				who = PAP
+				value = $threshold$
+			}
+		}
+		change_variable = {
+			which = eu4r_score_opinion
+			value = 1
+		}
+	}
+}
+
+eu4r_opinion_negative_step = {
+	if = {
+		limit = {
+			NOT = {
+				reverse_has_opinion = {
+					who = PAP
+					value = $threshold$
+				}
+			}
+		}
+		subtract_variable = {
+			which = eu4r_score_opinion
+			value = 1
+		}
+	}
+}
+
+# ?????????????? ROOT ?????
+eu4r_crusade_opinion_step = {
+	if = {
+		limit = {
+			has_opinion = {
+				who = $who$
+				value = $threshold$
+			}
+		}
+		change_variable = {
+			which = eu4r_crusade_opinion_value
+			value = 1
+		}
+	}
+}
+
+eu4r_crusade_opinion_negative_step = {
+	if = {
+		limit = {
+			NOT = {
+				has_opinion = {
+					who = $who$
+					value = $threshold$
+				}
+			}
+		}
+		subtract_variable = {
+			which = eu4r_crusade_opinion_value
+			value = 1
+		}
+	}
+}
+
+# ---------------------------------------------------------------------------
+# ?????????????????????????
+# ???
+#   eu4r_score_cardinals    ????????num_of_cardinals ? 15?
+#   eu4r_score_italy_cap    ???? italy_region?+25?
+#   eu4r_score_italy_prov   ?????? ? 2??? 10 ? = +20
+#   eu4r_score_neighbor     ? PAP ?????+10?
+#   eu4r_score_subject      PAP ?????/???+80?
+#   eu4r_score_hre_ally     ? PAP ???+20???????????????+15?
+#   eu4r_score_opinion      PAP ????? / 10??????
+#   eu4r_score_diplrep      ???? ? 3
+#   eu4r_score_relunity     ???? ? 90%?+10?
+#   eu4r_score_diplo_piety  ??????
+#   eu4r_papal_score_total  ??????
+# ---------------------------------------------------------------------------
+eu4r_calc_papal_score = {
+	set_variable = { which = eu4r_score_cardinals value = 0 }
+	set_variable = { which = eu4r_score_italy_cap value = 0 }
+	set_variable = { which = eu4r_score_italy_prov value = 0 }
+	set_variable = { which = eu4r_score_neighbor value = 0 }
+	set_variable = { which = eu4r_score_subject value = 0 }
+	set_variable = { which = eu4r_score_hre_ally value = 0 }
+	set_variable = { which = eu4r_score_opinion value = 0 }
+	set_variable = { which = eu4r_score_diplrep value = 0 }
+	set_variable = { which = eu4r_score_relunity value = 0 }
+	set_variable = { which = eu4r_score_diplo_piety value = 0 }
+	set_variable = { which = eu4r_papal_score_total value = 0 }
+
+	# 1. ??????????? 1 ????? +15 ?
+	export_to_variable = {
+		which = eu4r_score_cardinals
+		value = trigger_value:num_of_cardinals
+	}
+	multiply_variable = {
+		which = eu4r_score_cardinals
+		value = 15
+	}
+
+	# 2. ????????????????? +25 ?
+	if = {
+		limit = {
+			capital_scope = {
+				region = italy_region
+			}
+		}
+		set_variable = { which = eu4r_score_italy_cap value = 25 }
+	}
+
+	# 3. ????????italy_region ??? 1 ? +2 ???? 10 ? (+20)
+	every_owned_province = {
+		limit = {
+			region = italy_region
+		}
+		owner = {
+			change_variable = {
+				which = eu4r_score_italy_prov
+				value = 2
+			}
+		}
+	}
+	if = {
+		limit = {
+			check_variable = {
+				which = eu4r_score_italy_prov
+				value = 20
+			}
+		}
+		set_variable = { which = eu4r_score_italy_prov value = 20 }
+	}
+
+	# 4. ?????? PAP ???? +10 ?
+	if = {
+		limit = {
+			exists = PAP
+			is_neighbor_of = PAP
+		}
+		set_variable = { which = eu4r_score_neighbor value = 10 }
+	}
+
+	# 5. ???????PAP ?????/?? +80 ?
+	if = {
+		limit = {
+			exists = PAP
+			PAP = {
+				is_subject_of = PREV
+			}
+		}
+		set_variable = { which = eu4r_score_subject value = 80 }
+	}
+
+	# 6. ?????
+	if = {
+		limit = {
+			exists = PAP
+			alliance_with = PAP
+		}
+		change_variable = { which = eu4r_score_hre_ally value = 20 }
+	}
+	if = {
+		limit = {
+			is_emperor = yes
+			118 = {
+				is_part_of_hre = yes
+			}
+		}
+		change_variable = { which = eu4r_score_hre_ally value = 15 }
+	}
+
+	# 7. ??????PAP ????
+	if = {
+		limit = {
+			exists = PAP
+		}
+	eu4r_opinion_positive_step = { threshold = 10 }
+	eu4r_opinion_positive_step = { threshold = 20 }
+	eu4r_opinion_positive_step = { threshold = 30 }
+	eu4r_opinion_positive_step = { threshold = 40 }
+	eu4r_opinion_positive_step = { threshold = 50 }
+	eu4r_opinion_positive_step = { threshold = 60 }
+	eu4r_opinion_positive_step = { threshold = 70 }
+	eu4r_opinion_positive_step = { threshold = 80 }
+	eu4r_opinion_positive_step = { threshold = 90 }
+	eu4r_opinion_positive_step = { threshold = 100 }
+	eu4r_opinion_positive_step = { threshold = 110 }
+	eu4r_opinion_positive_step = { threshold = 120 }
+	eu4r_opinion_positive_step = { threshold = 130 }
+	eu4r_opinion_positive_step = { threshold = 140 }
+	eu4r_opinion_positive_step = { threshold = 150 }
+	eu4r_opinion_positive_step = { threshold = 160 }
+	eu4r_opinion_positive_step = { threshold = 170 }
+	eu4r_opinion_positive_step = { threshold = 180 }
+	eu4r_opinion_positive_step = { threshold = 190 }
+	eu4r_opinion_positive_step = { threshold = 200 }
+	eu4r_opinion_negative_step = { threshold = 0 }
+	eu4r_opinion_negative_step = { threshold = -10 }
+	eu4r_opinion_negative_step = { threshold = -20 }
+	eu4r_opinion_negative_step = { threshold = -30 }
+	eu4r_opinion_negative_step = { threshold = -40 }
+	eu4r_opinion_negative_step = { threshold = -50 }
+	eu4r_opinion_negative_step = { threshold = -60 }
+	eu4r_opinion_negative_step = { threshold = -70 }
+	eu4r_opinion_negative_step = { threshold = -80 }
+	eu4r_opinion_negative_step = { threshold = -90 }
+	eu4r_opinion_negative_step = { threshold = -100 }
+	eu4r_opinion_negative_step = { threshold = -110 }
+	eu4r_opinion_negative_step = { threshold = -120 }
+	eu4r_opinion_negative_step = { threshold = -130 }
+	eu4r_opinion_negative_step = { threshold = -140 }
+	eu4r_opinion_negative_step = { threshold = -150 }
+	eu4r_opinion_negative_step = { threshold = -160 }
+	eu4r_opinion_negative_step = { threshold = -170 }
+	eu4r_opinion_negative_step = { threshold = -180 }
+	eu4r_opinion_negative_step = { threshold = -190 }
+	}
+
+	# ???? ? 3
+	export_to_variable = {
+		which = eu4r_score_diplrep
+		value = trigger_value:diplomatic_reputation
+	}
+	multiply_variable = {
+		which = eu4r_score_diplrep
+		value = 3
+	}
+
+	# ???? ? 90% +10 ?
+	if = {
+		limit = {
+			religious_unity = 0.9
+		}
+		set_variable = { which = eu4r_score_relunity value = 10 }
+	}
+
+	set_variable = { which = eu4r_score_diplo_piety value = 0 }
+	change_variable = { which = eu4r_score_diplo_piety which = eu4r_score_opinion }
+	change_variable = { which = eu4r_score_diplo_piety which = eu4r_score_diplrep }
+	change_variable = { which = eu4r_score_diplo_piety which = eu4r_score_relunity }
+
+	# ??
+	set_variable = { which = eu4r_papal_score_total value = 0 }
+	change_variable = { which = eu4r_papal_score_total which = eu4r_score_cardinals }
+	change_variable = { which = eu4r_papal_score_total which = eu4r_score_italy_cap }
+	change_variable = { which = eu4r_papal_score_total which = eu4r_score_italy_prov }
+	change_variable = { which = eu4r_papal_score_total which = eu4r_score_neighbor }
+	change_variable = { which = eu4r_papal_score_total which = eu4r_score_subject }
+	change_variable = { which = eu4r_papal_score_total which = eu4r_score_hre_ally }
+	change_variable = { which = eu4r_papal_score_total which = eu4r_score_diplo_piety }
+}
+
+# ?????????????????? flag ????
+eu4r_assign_actual_controller_effect = {
+	every_country = {
+		limit = {
+			has_country_flag = actual_papal_controller
+		}
+		clr_country_flag = actual_papal_controller
+		remove_country_modifier = eu4r_actual_papal_controller_mod
+	}
+	if = {
+		limit = {
+			any_country = {
+				has_country_flag = eu4r_curia_frontrunner
+			}
+		}
+		every_country = {
+			limit = {
+				has_country_flag = eu4r_curia_frontrunner
+			}
+			set_country_flag = actual_papal_controller
+			add_country_modifier = {
+				name = eu4r_actual_papal_controller_mod
+				duration = -1
+			}
+			save_global_event_target_as = eu4r_actual_controller
+		}
+	}
+}
+
+# ?????????????????????????????? PAP
+eu4r_refresh_curia_scores_effect = {
+	if = {
+		limit = {
+			exists = PAP
+		}
+		# ??? PAP ????????
+		PAP = {
+			set_variable = { which = eu4r_leader_compare value = -9999 }
+		}
+		# ??????? flags
+		every_country = {
+			limit = {
+				has_country_flag = eu4r_curia_frontrunner
+			}
+			clr_country_flag = eu4r_curia_frontrunner
+		}
+
+		# ??????????????
+		every_country = {
+			limit = {
+				religion = catholic
+				NOT = { tag = PAP }
+			}
+			eu4r_calc_papal_score = yes
+			set_variable = { which = eu4r_leader_compare which = eu4r_papal_score_total }
+			if = {
+				limit = {
+					check_variable = { which = eu4r_leader_compare which = PAP }
+				}
+				save_global_event_target_as = eu4r_curia_leader
+				PAP = {
+					set_variable = { which = eu4r_leader_compare which = PREV }
+				}
+			}
+		}
+
+		# ???????????????????? PAP
+		if = {
+			limit = {
+				PAP = {
+					check_variable = { which = eu4r_leader_compare value = -9000 }
+				}
+			}
+			event_target:eu4r_curia_leader = {
+				set_country_flag = eu4r_curia_frontrunner
+			}
+		}
+		else = {
+			PAP = {
+				set_variable = { which = eu4r_leader_compare value = 0 }
+				set_country_flag = eu4r_curia_frontrunner
+				save_global_event_target_as = eu4r_curia_leader
+			}
+		}
+		PAP = {
+			set_variable = { which = eu4r_papal_leader_score which = eu4r_leader_compare }
+		}
+
+		# ??????????????????????????
+		if = {
+			limit = {
+				NOT = {
+					any_country = {
+						has_country_flag = actual_papal_controller
+					}
+				}
+			}
+			eu4r_assign_actual_controller_effect = yes
+		}
+
+		# ?????????????
+		every_country = {
+			limit = {
+				has_country_flag = actual_papal_controller
+			}
+			save_global_event_target_as = eu4r_actual_controller
+		}
+	}
+}
+
+# ??????????????? -> ????? -> ?????
+eu4r_hold_papal_conclave_effect = {
+	eu4r_refresh_curia_scores_effect = yes
+	eu4r_assign_actual_controller_effect = yes
+	every_country = {
+		limit = {
+			has_country_flag = actual_papal_controller
+		}
+		save_global_event_target_as = eu4r_actual_controller
+		country_event = {
+			id = eu4r_papacy.2
+		}
+	}
+}
+
+# ?????????????????????????????????????
+eu4r_pick_cathedral_province_effect = {
+	random_owned_province = {
+		limit = {
+			religion = catholic
+			is_city = yes
+			development = 12
+		}
+		save_event_target_as = eu4r_cathedral_province
+	}
+	if = {
+		limit = { NOT = { has_saved_event_target = eu4r_cathedral_province } }
+		every_ally = {
+			random_owned_province = {
+				limit = {
+					religion = catholic
+					is_city = yes
+					development = 12
+				}
+				save_event_target_as = eu4r_cathedral_province
+			}
+		}
+	}
+	if = {
+		limit = { NOT = { has_saved_event_target = eu4r_cathedral_province } }
+		random_owned_province = {
+			limit = {
+				religion = catholic
+				is_city = yes
+			}
+			save_event_target_as = eu4r_cathedral_province
+		}
+	}
+	if = {
+		limit = { NOT = { has_saved_event_target = eu4r_cathedral_province } }
+		every_ally = {
+			random_owned_province = {
+				limit = {
+					religion = catholic
+					is_city = yes
+				}
+				save_event_target_as = eu4r_cathedral_province
+			}
+		}
+	}
+	if = {
+		limit = { NOT = { has_saved_event_target = eu4r_cathedral_province } }
+		capital_scope = {
+			save_event_target_as = eu4r_cathedral_province
+		}
+	}
+}
+
+# ??????????????????ROOT??????
+eu4r_crusade_calc_opinion_effect = {
+	set_variable = { which = eu4r_crusade_opinion_value value = 0 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 10 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 20 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 30 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 40 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 50 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 60 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 70 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 80 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 90 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 100 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 110 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 120 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 130 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 140 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 150 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 160 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 170 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 180 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 190 }
+	eu4r_crusade_opinion_step = { who = ROOT threshold = 200 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = 0 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -10 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -20 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -30 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -40 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -50 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -60 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -70 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -80 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -90 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -100 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -110 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -120 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -130 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -140 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -150 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -160 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -170 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -180 }
+	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -190 }
+}

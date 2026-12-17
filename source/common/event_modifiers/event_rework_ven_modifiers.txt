@@ -1,0 +1,182 @@
+# EventRework - 威尼斯（VEN）事件修正
+# 所有修正以 er_ven_ 开头，避免与原版冲突
+
+# 兵工厂扩建：船渠相连，一日一舟
+er_ven_arsenal_expansion = {
+	naval_forcelimit = 0.1
+	global_ship_cost = -0.05
+}
+
+# 兵工厂严守其法：匠不出岛，法不外传
+er_ven_arsenal_secrecy = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 私厂造船：官给其值，工费稍省
+er_ven_private_shipyards = {
+	global_ship_cost = -0.03
+	trade_efficiency = 0.03
+}
+
+# 厚给匠禄：老有所养，子袭其业
+er_ven_arsenal_wages = {
+	naval_morale = 0.1
+	global_sailors_modifier = 0.1
+}
+
+# 严刑禁逃：匠籍相保，夜有逻者
+er_ven_arsenal_guard = {
+	global_unrest = -1
+	stability_cost_modifier = -0.03
+}
+
+# 以专利易其术：技法外流而金入公库
+er_ven_tech_export = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 阿尔杜斯印刷所：斜体小字，校雠精审
+er_ven_aldine_press = {
+	adm_tech_cost_modifier = -0.05
+	prestige = 0.5
+}
+
+# 先受教会之校：异说不得刊行
+er_ven_censored_press = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 听其自营：书价大减，学易流传
+er_ven_free_printing = {
+	idea_cost = -0.03
+	global_institution_spread = 0.05
+}
+
+# 穆拉诺守其秘：配方不出岛
+er_ven_murano_secret = {
+	trade_efficiency = 0.1
+	prestige = 0.25
+}
+
+# 厚养良匠：玻璃之器甲于欧洲
+er_ven_murano_masters = {
+	production_efficiency = 0.05
+	prestige = 0.5
+}
+
+# 弛其禁：器物流通，市易日广
+er_ven_glass_trade = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.08
+}
+
+# 十人委员会：密告投书，夜捕于宅
+er_ven_ten_council = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+}
+
+# 讼者归常法：密捕之权稍限
+er_ven_rule_of_law = {
+	global_unrest = -1
+	legitimacy = 0.5
+}
+
+# 总督受制：按律废立，共和得安
+er_ven_doge_checked = {
+	stability_cost_modifier = -0.05
+	prestige = 0.25
+}
+
+# 密议徐处：事不外泄，而人心生疑
+er_ven_quiet_justice = {
+	global_unrest = -1
+	yearly_corruption = 0.1
+}
+
+# 干地亚之围：倾国救岛，帆樯不绝
+er_ven_candia_war = {
+	naval_morale = 0.05
+	prestige = 0.5
+}
+
+# 弃岛保商：退守本土，专意黎凡特
+er_ven_levant_retreat = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 与奥斯曼通商：以商易地，舟楫复通
+er_ven_ottoman_trade = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 泰拉费尔马水利：开渠排水，万顷为田
+er_ven_terraferma_water = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 官督水利：公帑出费，工归有司
+er_ven_public_drainage = {
+	development_cost = -0.05
+	state_maintenance_modifier = -0.03
+}
+
+# 歌剧之城：包厢属贵族，一夕千金
+er_ven_operatic_city = {
+	prestige = 1
+	global_unrest = -1
+}
+
+# 禁奢之令：正其风俗，市肆稍寂
+er_ven_ascetic_laws = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+}
+
+# 票税：观剧者纳金，公库得济
+er_ven_carnival_tax = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 自由港：免入口之税，四方之舶辐辏
+er_ven_free_port = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.1
+}
+
+# 减其杂税：仍徵正课，商旅稍安
+er_ven_tariff_reform = {
+	trade_efficiency = 0.05
+	global_tax_modifier = 0.02
+}
+
+# 别墅经济：白柱圆顶，园圃连阡
+er_ven_villa_economy = {
+	prestige = 0.5
+	production_efficiency = 0.03
+}
+
+# 布伦塔灌溉：引水灌田，桑蚕玉蜀黍并植
+er_ven_brenta_irrigation = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 纳民主之说：改其宪法，以息民怨
+er_ven_democratic_reform = {
+	global_unrest = -1
+	adm_tech_cost_modifier = -0.05
+}
+
+# 守中立：不预兵事，专意商路
+er_ven_neutrality = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}

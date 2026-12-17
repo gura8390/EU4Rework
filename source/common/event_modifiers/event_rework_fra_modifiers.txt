@@ -1,0 +1,219 @@
+# EventRework - 法兰西（FRA）事件修正
+# 所有修正以 er_fra_ 开头，避免与原版冲突
+
+# 敕令连队：常备重骑，以饷养兵
+er_fra_ordonnance_companies = {
+	discipline = 0.02
+	cavalry_cost = 0.1
+}
+
+# 自由弓手：步弓与长枪之练
+er_fra_franc_archers = {
+	infantry_power = 0.05
+	infantry_cost = -0.05
+}
+
+# 里昂丝织工场
+er_fra_lyon_silk_works = {
+	local_production_efficiency = 0.25
+}
+
+# 王室丝织专营
+er_fra_royal_silk_monopoly = {
+	global_tax_modifier = 0.05
+	trade_efficiency = 0.05
+	yearly_corruption = 0.2
+}
+
+# 卢瓦尔河谷城堡
+er_fra_loire_chateaux = {
+	prestige = 0.5
+	legitimacy = 0.2
+}
+
+# 维莱科特雷敕令：法语为文书之正
+er_fra_villers_cotterets = {
+	culture_conversion_cost = -0.15
+	adm_tech_cost_modifier = -0.05
+}
+
+# 高等法院抗命：谏诤成风，敕令难行
+er_fra_parlement_resistance = {
+	global_unrest = 1
+	stability_cost_modifier = 0.1
+}
+
+# 地中海舰队
+er_fra_mediterranean_fleet = {
+	naval_forcelimit = 0.1
+	naval_morale = 0.05
+	global_ship_cost = -0.05
+}
+
+# 凡尔赛礼仪：旧贵羁縻于宫廷
+er_fra_versailles_etiquette = {
+	prestige = 0.5
+	global_unrest = -1
+}
+
+# 宫廷移于巴黎：亲近市民
+er_fra_paris_court = {
+	trade_efficiency = 0.03
+	global_unrest = -1
+}
+
+# 柯尔贝尔王家工场
+er_fra_colbert_works = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.05
+}
+
+# 运河与道路：内外之货通
+er_fra_canal_network = {
+	trade_efficiency = 0.1
+	build_cost = -0.05
+}
+
+# 统一关税：废内地税卡
+er_fra_customs_union = {
+	trade_efficiency = 0.1
+	global_tax_modifier = 0.03
+}
+
+# 书报之禁：正人心而窒新学
+er_fra_censorship = {
+	adm_tech_cost_modifier = 0.05
+}
+
+# 启蒙之潮：理性与自由之说
+er_fra_enlightenment = {
+	adm_tech_cost_modifier = -0.05
+	idea_cost = -0.05
+}
+
+# 王室举债：以债养费
+er_fra_royal_debt = {
+	global_tax_modifier = -0.03
+	stability_cost_modifier = 0.05
+}
+
+# 立宪之约：王权有所限
+er_fra_constitutional_monarchy = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+}
+
+# 反革命：调兵以镇巴黎
+er_fra_counter_revolution = {
+	global_unrest = 2
+	land_morale = 0.05
+}
+
+# 有限宽容：许胡格诺于指定市镇礼拜，严禁私铸兵器
+er_fra_limited_toleration = {
+	tolerance_heretic = 1
+	global_unrest = -1
+}
+
+# 公教唯一正信：严查异端集会，命总督清剿
+er_fra_catholic_unity_edict = {
+	tolerance_own = 1
+	tolerance_heretic = -2
+}
+
+# 信仰会议：两派各遣代表赴巴黎，以对话息争
+er_fra_faith_dialogue = {
+	diplomatic_reputation = 1
+	stability_cost_modifier = -0.03
+}
+
+# 公教同盟武装：倚天主教同盟与巴黎市民，陈兵城外
+er_fra_catholic_league_arms = {
+	land_forcelimit_modifier = 0.05
+	tolerance_heretic = -1
+}
+
+# 王国信仰会议：教士、贵族与市镇代表共议教产之制
+er_fra_pacific_council = {
+	stability_cost_modifier = -0.03
+	tolerance_heretic = 1
+}
+
+# 担保之城：许新教贵族保留南部数城，换其兵权归王
+er_fra_guarantee_towns = {
+	stability_cost_modifier = -0.03
+	land_forcelimit_modifier = 0.05
+}
+
+# 南特敕令：许新教在市镇礼拜，并许其任官入学置产
+er_fra_edict_of_nantes = {
+	tolerance_heretic = 1
+	stability_cost_modifier = -0.05
+}
+
+# 统一信仰：重申公教为正信，限新教暂居担保之城
+er_fra_catholic_uniformity = {
+	tolerance_own = 1
+	tolerance_heretic = -2
+	global_unrest = 1
+}
+
+# 高卢教会协定：国王主持全国信仰会议，两派教士听命
+er_fra_gallican_settlement = {
+	stability_cost_modifier = -0.04
+	adm_tech_cost_modifier = -0.03
+}
+
+# 劳氏体系：皇家银行发钞、承购国债、低息放贷
+er_fra_law_system = {
+	interest = -0.5
+	trade_efficiency = 0.06
+}
+
+# 密西西比公司：垄断路易斯安那贸易与拓殖，招股集资
+er_fra_mississippi_company = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 审慎财政：设监理官核查金银准备，不许滥发纸券
+er_fra_prudent_finance = {
+	stability_cost_modifier = -0.03
+	inflation_reduction = 0.03
+}
+
+# 王室清查：清账核债，以关税盐税分期偿本
+er_fra_debt_audit_royal = {
+	interest = -0.25
+	global_tax_modifier = 0.03
+}
+
+# 高等法院监督：许法院审核新税与国债，定期开显贵会议
+er_fra_parlement_oversight = {
+	interest = -0.25
+	stability_cost_modifier = -0.03
+}
+
+# 铁腕强征：流放抗命法官，派兵进驻巴黎与外省
+er_fra_forced_tax_absolutism = {
+	global_tax_modifier = 0.05
+	global_unrest = 3
+}
+
+# 财政大改革：废特权免税，统一地税关税，议会监督预算
+er_fra_fiscal_reform = {
+	global_tax_modifier = 0.05
+	state_maintenance_modifier = -0.05
+}
+
+# 敕令强推改革：解散法院，倚军威压服诸省
+er_fra_absolutist_reform = {
+	discipline = 0.02
+	global_tax_modifier = 0.03
+}
+
+# 三级会议宪章：以第三等级为新政之基，王权受宪约束
+er_fra_estates_general_charter = {
+	stability_cost_modifier = -0.05
+	idea_cost = -0.03
+}

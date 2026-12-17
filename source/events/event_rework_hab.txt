@@ -1,0 +1,1101 @@
+namespace = event_rework_hab
+
+# EventRework - 奥地利（HAB）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 2 组事件链
+# 已核实省份：134 维也纳、73 蒂罗尔、128 克恩顿
+
+# ===== 地理大发现时代 1/3：联姻之国（事件链一 1/2） =====
+country_event = {
+	id = event_rework_hab.1
+	title = event_rework_hab.1.title
+	desc = event_rework_hab.1.desc
+	picture = DIPLOMACY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1450
+		NOT = { is_year = 1520 }
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_hab.1.a
+		add_dip_power = 50
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_hab_burgundian_match
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_hab.2
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_hab.1.b
+		add_prestige = 10
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_hab_spanish_match
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_hab.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.1.c
+		add_treasury = 100
+		add_stability = 1
+		add_legitimacy = 5
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：双婚之约（事件链一 2/2） =====
+country_event = {
+	id = event_rework_hab.2
+	title = event_rework_hab.2.title
+	desc = event_rework_hab.2.desc
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_hab.2.a
+		add_legitimacy = 10
+		add_prestige = 5
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_hab_double_marriage
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_hab.2.b
+		add_dip_power = 50
+		add_treasury = 50
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_hab.2.c
+		add_treasury = 150
+		add_prestige = -10
+		add_stability = 1
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：蒂罗尔的银 =====
+country_event = {
+	id = event_rework_hab.3
+	title = event_rework_hab.3.title
+	desc = event_rework_hab.3.desc
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1480
+		NOT = { is_year = 1560 }
+		owns_core_province = 73
+	}
+	mean_time_to_happen = {
+		months = 84
+	}
+
+	option = {
+		name = event_rework_hab.3.a
+		add_treasury = 300
+		add_inflation = 3
+		add_country_modifier = {
+			name = er_hab_fugger_credit
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_hab.3.b
+		add_treasury = -100
+		add_adm_power = 25
+		73 = {
+			add_province_modifier = {
+				name = er_hab_tirol_mine
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.3.c
+		add_treasury = 100
+		add_stability = -1
+		add_country_modifier = {
+			name = er_hab_mining_tax
+			duration = -1
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：帝国宫廷法院 =====
+country_event = {
+	id = event_rework_hab.4
+	title = event_rework_hab.4.title
+	desc = event_rework_hab.4.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1550
+		NOT = { is_year = 1610 }
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 96
+	}
+
+	option = {
+		name = event_rework_hab.4.a
+		add_adm_power = 50
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_hab_reichskammergericht
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_hab.4.b
+		add_dip_power = 50
+		add_stability = 1
+		add_prestige = 5
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.4.c
+		add_treasury = 100
+		add_prestige = -5
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：军事边境（事件链二 1/2） =====
+country_event = {
+	id = event_rework_hab.5
+	title = event_rework_hab.5.title
+	desc = event_rework_hab.5.desc
+	picture = FORT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1530
+		NOT = { is_year = 1600 }
+		owns_core_province = 128
+	}
+	mean_time_to_happen = {
+		months = 84
+		modifier = {
+			factor = 0.8
+			is_at_war = yes
+		}
+	}
+
+	option = {
+		name = event_rework_hab.5.a
+		add_treasury = -150
+		add_manpower = 4
+		add_country_modifier = {
+			name = er_hab_military_frontier
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_hab.6
+			days = 300
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_hab.5.b
+		add_treasury = -50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_hab_croatian_march
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_hab.6
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_hab.5.c
+		add_treasury = 100
+		add_prestige = -10
+		add_stability = 1
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：边境军区（事件链二 2/2） =====
+country_event = {
+	id = event_rework_hab.6
+	title = event_rework_hab.6.title
+	desc = event_rework_hab.6.desc
+	picture = BORDER_TENSION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_hab.6.a
+		add_manpower = 5
+		add_army_tradition = 5
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_hab_grenzer_regiments
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.6.b
+		add_mil_power = 50
+		add_treasury = -100
+		add_stability = -1
+		add_country_modifier = {
+			name = er_hab_central_command
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.6.c
+		add_treasury = 150
+		add_stability = -1
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：双都 =====
+country_event = {
+	id = event_rework_hab.7
+	title = event_rework_hab.7.title
+	desc = event_rework_hab.7.desc
+	picture = CITY_VIEW_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1610
+		NOT = { is_year = 1660 }
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_hab.7.a
+		add_stability = -1
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_hab_prague_court
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_hab.7.b
+		add_adm_power = 50
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_hab_dual_capital
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_hab.7.c
+		add_absolutism = 5
+		add_stability = -2
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_hab_centralize_bohemia
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：多瑙河上的关税 =====
+country_event = {
+	id = event_rework_hab.8
+	title = event_rework_hab.8.title
+	desc = event_rework_hab.8.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1660
+		NOT = { is_year = 1740 }
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 96
+	}
+
+	option = {
+		name = event_rework_hab.8.a
+		add_mercantilism = 5
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_hab_danube_tariff
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_hab.8.b
+		add_treasury = 150
+		add_stability = 1
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_hab.8.c
+		add_treasury = -150
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_hab_danube_canal
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：维也纳的乐团 =====
+country_event = {
+	id = event_rework_hab.9
+	title = event_rework_hab.9.title
+	desc = event_rework_hab.9.desc
+	picture = THEATRE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1683
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_hab.9.a
+		add_treasury = -100
+		add_prestige = 15
+		add_country_modifier = {
+			name = er_hab_court_opera
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.9.b
+		add_treasury = -200
+		add_prestige = 20
+		add_legitimacy = 5
+		add_country_modifier = {
+			name = er_hab_baroque_palace
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_hab.9.c
+		add_treasury = 100
+		add_prestige = -5
+		add_mil_power = 25
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：特蕾莎的账簿 =====
+country_event = {
+	id = event_rework_hab.10
+	title = event_rework_hab.10.title
+	desc = event_rework_hab.10.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1740
+		NOT = { is_year = 1790 }
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_hab.10.a
+		add_mercantilism = 5
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_hab_theresian_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.10.b
+		add_treasury = 150
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_hab_tax_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.10.c
+		add_treasury = 200
+		add_inflation = 3
+		add_country_modifier = {
+			name = er_hab_state_debt
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：约瑟夫的敕令 =====
+country_event = {
+	id = event_rework_hab.11
+	title = event_rework_hab.11.title
+	desc = event_rework_hab.11.desc
+	picture = CHURCH_ESTATE_1_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1780
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_hab.11.a
+		add_treasury = 200
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_hab_josephine_reforms
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.11.b
+		add_stability = 1
+		add_prestige = 10
+		add_country_modifier = {
+			name = er_hab_religious_patent
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.11.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：维也纳会议 =====
+country_event = {
+	id = event_rework_hab.12
+	title = event_rework_hab.12.title
+	desc = event_rework_hab.12.desc
+	picture = DIPLOMACY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1814
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_hab.12.a
+		add_prestige = 20
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_hab_congress_system
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_hab.12.b
+		add_prestige = 10
+		add_treasury = 100
+		add_stability = -1
+		add_country_modifier = {
+			name = er_hab_restoration_land
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_hab.12.c
+		add_dip_power = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_hab_holy_alliance
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链一 1/3：反宗教改革与帝国诸侯裂痕（1550-1630） =====
+country_event = {
+	id = event_rework_hab.13
+	title = event_rework_hab.13.title
+	desc = event_rework_hab.13.desc
+	picture = RELIGION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1550
+		NOT = { is_year = 1635 }
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_hab.13.a
+		add_treasury = -50
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_hab_jesuit_court
+			duration = -1
+		}
+		set_country_flag = hab_jesuit_mission
+		country_event = {
+			id = event_rework_hab.14
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.13.b
+		add_treasury = 25
+		add_stability = 1
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_hab_religious_peace_edict
+			duration = -1
+		}
+		set_country_flag = hab_confessional_peace
+		country_event = {
+			id = event_rework_hab.14
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.13.c
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_hab_catholic_visitation
+			duration = -1
+		}
+		set_country_flag = hab_catholic_visitation
+		country_event = {
+			id = event_rework_hab.14
+			days = 360
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链一 2/3：领地新教贵族的抗议 =====
+country_event = {
+	id = event_rework_hab.14
+	title = event_rework_hab.14.title
+	desc = event_rework_hab.14.desc
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_hab.14.a
+		add_treasury = 75
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_hab_reformation_commission
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_catholic_visitation }
+			add_treasury = 50
+		}
+		set_country_flag = hab_chain1_hardline
+		country_event = {
+			id = event_rework_hab.15
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.14.b
+		add_dip_power = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_hab_confessional_dialogue
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_confessional_peace }
+			add_treasury = 50
+		}
+		set_country_flag = hab_chain1_compromise
+		country_event = {
+			id = event_rework_hab.15
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.14.c
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_hab_garrison_edict
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_catholic_visitation }
+			add_mil_power = 25
+		}
+		set_country_flag = hab_chain1_coercion
+		country_event = {
+			id = event_rework_hab.15
+			days = 360
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链一 3/3：强硬集权或帝国妥协 =====
+country_event = {
+	id = event_rework_hab.15
+	title = event_rework_hab.15.title
+	desc = event_rework_hab.15.desc
+	picture = SEJM_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_hab.15.a
+		add_treasury = 100
+		add_mil_power = 25
+		add_stability = -2
+		add_country_modifier = {
+			name = er_hab_restoration_edict
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_chain1_hardline }
+			add_mil_power = 25
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_hab.15.b
+		add_dip_power = 50
+		add_stability = 1
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_hab_imperial_compromise
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_chain1_compromise }
+			add_dip_power = 50
+		}
+		if = {
+			limit = { has_country_flag = hab_confessional_peace }
+			add_prestige = 5
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.15.c
+		add_adm_power = 50
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_hab_habsburg_centralization
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_chain1_coercion }
+			add_adm_power = 25
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链二 1/3：国事诏书与维也纳开明集权（1710-1795） =====
+country_event = {
+	id = event_rework_hab.16
+	title = event_rework_hab.16.title
+	desc = event_rework_hab.16.desc
+	picture = DIPLOMACY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = HAB
+		is_year = 1710
+		NOT = { is_year = 1800 }
+		owns_core_province = 134
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_hab.16.a
+		add_treasury = -75
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_hab_pragmatic_embassies
+			duration = -1
+		}
+		set_country_flag = hab_pragmatic_diplomacy
+		country_event = {
+			id = event_rework_hab.17
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.16.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_hab_hungarian_compact
+			duration = -1
+		}
+		set_country_flag = hab_pragmatic_estates_bargain
+		country_event = {
+			id = event_rework_hab.17
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.16.c
+		add_treasury = -100
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_hab_pragmatic_army
+			duration = -1
+		}
+		set_country_flag = hab_pragmatic_army
+		country_event = {
+			id = event_rework_hab.17
+			days = 360
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链二 2/3：诸邦议会讨价还价 =====
+country_event = {
+	id = event_rework_hab.17
+	title = event_rework_hab.17.title
+	desc = event_rework_hab.17.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_hab.17.a
+		add_dip_power = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_hab_estates_compact
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_pragmatic_estates_bargain }
+			add_dip_power = 50
+		}
+		set_country_flag = hab_chain2_estates_pact
+		country_event = {
+			id = event_rework_hab.18
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.17.b
+		add_treasury = 100
+		add_stability = -1
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_hab_unified_war_tax
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_pragmatic_army }
+			add_mil_power = 25
+		}
+		set_country_flag = hab_chain2_central_tax
+		country_event = {
+			id = event_rework_hab.18
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.17.c
+		add_treasury = -75
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_hab_alliance_leverage
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_pragmatic_diplomacy }
+			add_dip_power = 50
+		}
+		set_country_flag = hab_chain2_foreign_leverage
+		country_event = {
+			id = event_rework_hab.18
+			days = 360
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链二 3/3：统一帝国行政或邦国自治 =====
+country_event = {
+	id = event_rework_hab.18
+	title = event_rework_hab.18.title
+	desc = event_rework_hab.18.desc
+	picture = BIG_BOOK_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_hab.18.a
+		add_treasury = 100
+		add_adm_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_hab_unified_administration
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_chain2_central_tax }
+			add_treasury = 50
+		}
+		if = {
+			limit = { has_country_flag = hab_chain2_estates_pact }
+			add_stability = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_hab.18.b
+		add_stability = 1
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_hab_provincial_autonomy
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_chain2_estates_pact }
+			add_stability = 1
+		}
+		if = {
+			limit = { has_country_flag = hab_chain2_foreign_leverage }
+			add_prestige = 5
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_hab.18.c
+		add_adm_power = 25
+		add_stability = 1
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_hab_hybrid_reform
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = hab_chain2_foreign_leverage }
+			add_dip_power = 25
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}

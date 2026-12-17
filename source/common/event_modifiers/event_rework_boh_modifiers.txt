@@ -1,0 +1,188 @@
+# EventRework - 波西米亚（BOH）事件修正
+# 所有修正以 er_boh_ 开头，避免与原版冲突
+
+# 圣杯之约：两派并存，各守其礼
+er_boh_chalice_compact = {
+	tolerance_heretic = 1
+	global_unrest = -1
+}
+
+# 渐归罗马：旧教复振，圣事如故
+er_boh_catholic_restore = {
+	tolerance_own = 1
+	global_missionary_strength = 0.01
+}
+
+# 温和圣杯派：礼仪从简，秩序渐复
+er_boh_utraquist_church = {
+	global_unrest = -1
+	stability_cost_modifier = -0.03
+}
+
+# 塔博尔之众：农民持械，守其自治
+er_boh_tabor_militia = {
+	infantry_power = 0.05
+	manpower_recovery_speed = 0.1
+}
+
+# 库特纳霍拉银矿：新井水车，岁出有常
+er_boh_kutna_mine = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 减色铸币：钱多而物价腾
+er_boh_debased_coin = {
+	global_tax_modifier = 0.05
+	inflation_reduction = -0.05
+}
+
+# 格罗申本位：与邻邦同其重
+er_boh_groschen_standard = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 查理大学：学田复归，讲席重开
+er_boh_carolinum = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 耶稣会学院：经学为本，教化有序
+er_boh_jesuit_college = {
+	global_missionary_strength = 0.01
+	tolerance_own = 1
+}
+
+# 鲁道夫宫廷：星台炼炉，奇器云集
+er_boh_rudolfine_court = {
+	prestige = 1
+	adm_tech_cost_modifier = -0.03
+}
+
+# 格物致用：历法、火器、矿脉
+er_boh_practical_science = {
+	mil_tech_cost_modifier = -0.05
+	artillery_power = 0.05
+}
+
+# 布雷斯劳行会：定价限数，税易徵
+er_boh_breslau_guild = {
+	local_production_efficiency = 0.15
+	local_tax_modifier = 0.1
+}
+
+# 自由织造：机户自营，货多而杂
+er_boh_free_weaving = {
+	production_efficiency = 0.05
+	global_unrest = 1
+}
+
+# 官营织场：募工为之，利归公帑
+er_boh_royal_manufactory = {
+	local_production_efficiency = 0.2
+	local_unrest = 1
+}
+
+# 叛产入官：田宅籍没，怨声载道
+er_boh_confiscation = {
+	global_tax_modifier = 0.05
+	global_unrest = 2
+}
+
+# 宽其胁从：只诛首恶，人心稍安
+er_boh_clemency = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+}
+
+# 宗教宽容：各择其教，不相攻讦
+er_boh_religious_peace = {
+	tolerance_heretic = 1
+	global_unrest = -1
+}
+
+# 王室总督：废议会之权，直达王命
+er_boh_royal_governor = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 王冠领地议会：岁一集议，存其旧名
+er_boh_crown_diet = {
+	global_unrest = -1
+	legitimacy = 0.5
+}
+
+# 议财之会：许其议税，以苏民困
+er_boh_tax_diet = {
+	global_tax_modifier = 0.03
+	global_unrest = -1
+}
+
+# 官窑：水晶之器，利归王室
+er_boh_royal_glassworks = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.05
+}
+
+# 匠人自营：其法广传，其业日盛
+er_boh_glass_guilds = {
+	production_efficiency = 0.03
+	idea_cost = -0.03
+}
+
+# 守其法：不使外邦得之
+er_boh_glass_secret = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 民族复兴：语言、史书与民歌
+er_boh_national_revival = {
+	adm_tech_cost_modifier = -0.05
+	prestige = 0.5
+}
+
+# 两文并用：德语通帝国，捷语安乡里
+er_boh_bilingual = {
+	global_unrest = -1
+	adm_tech_cost_modifier = -0.02
+}
+
+# 布拉格工场：棉纺呢绒，市镇日兴
+er_boh_manufactures = {
+	production_efficiency = 0.05
+	build_cost = -0.05
+}
+
+# 护行会：限其厂数，市镇安静
+er_boh_guild_protection = {
+	global_unrest = -1
+	production_efficiency = -0.03
+}
+
+# 官营工场：收其利，亦任其费
+er_boh_state_works = {
+	production_efficiency = 0.04
+	state_maintenance_modifier = -0.03
+}
+
+# 民族博物馆：古书钱币，聚于一馆
+er_boh_national_museum = {
+	prestige = 0.5
+	adm_tech_cost_modifier = -0.03
+}
+
+# 私人立学：不烦官府，学在民间
+er_boh_private_learned = {
+	idea_cost = -0.03
+	prestige = 0.25
+}
+
+# 收教会之藏：宝物入官，教士侧目
+er_boh_secular_collection = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}

@@ -1,0 +1,79 @@
+# EU4 Rework - 国家现代化改革面板修正（全部 eu4r_md_ 前缀）
+# 每个改革包含：推行中（2 年）、彻底推行后的永制修正、折中方案修正。
+
+# 1. 清丈田亩
+eu4r_md_census_interim = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+eu4r_md_census_legacy = {
+	global_tax_modifier = 0.08
+	production_efficiency = 0.04
+	stability_cost_modifier = -0.05
+	global_unrest = -1
+}
+eu4r_md_census_compromise = {
+	global_tax_modifier = 0.03
+	production_efficiency = 0.02
+}
+
+# 2. 官学译馆
+eu4r_md_academy_interim = {
+	technology_cost = -0.03
+	idea_cost = -0.02
+}
+eu4r_md_academy_legacy = {
+	technology_cost = -0.05
+	idea_cost = -0.05
+	prestige = 0.5
+}
+eu4r_md_academy_compromise = {
+	technology_cost = -0.025
+	prestige = 0.25
+}
+
+# 3. 整顿币制
+eu4r_md_currency_interim = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+eu4r_md_currency_legacy = {
+	trade_efficiency = 0.05
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.03
+}
+eu4r_md_currency_compromise = {
+	trade_efficiency = 0.02
+	production_efficiency = 0.02
+}
+
+# 4. 军工局
+eu4r_md_arsenal_interim = {
+	discipline = 0.01
+	land_morale = 0.02
+}
+eu4r_md_arsenal_legacy = {
+	discipline = 0.025
+	land_morale = 0.05
+	artillery_power = 0.05
+}
+eu4r_md_arsenal_compromise = {
+	discipline = 0.01
+	land_morale = 0.025
+	infantry_power = 0.03
+}
+
+# 5. 考成问责
+eu4r_md_admin_interim = {
+	yearly_corruption = -0.03
+}
+eu4r_md_admin_legacy = {
+	yearly_corruption = -0.05
+	global_unrest = -1
+	administrative_efficiency = 0.02
+	stability_cost_modifier = -0.05
+}
+eu4r_md_admin_compromise = {
+	yearly_corruption = -0.02
+	global_unrest = -0.5
+}

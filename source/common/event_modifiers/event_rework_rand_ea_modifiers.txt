@@ -1,0 +1,642 @@
+# EventRework - 东亚/中华文化圈随机事件池（上，20 事件）修正
+# 所有修正以 er_rea_ 开头，持续 5-10 年（1825-3650 日），避免与原版冲突
+# 数值仅使用已验证的 EU4 修正键
+
+# 1. 乡试舞弊案
+er_rea_exam_purge = {
+	adm_tech_cost_modifier = -0.03
+	yearly_corruption = -0.05
+}
+
+er_rea_exam_compromise = {
+	stability_cost_modifier = -0.03
+	yearly_corruption = 0.05
+}
+
+er_rea_exam_review = {
+	stability_cost_modifier = -0.03
+	idea_cost = -0.03
+}
+
+# 2. 官盐私贩查缉
+er_rea_salt_crackdown = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+er_rea_salt_price_cut = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = 0.02
+}
+
+er_rea_salt_licenses = {
+	trade_efficiency = 0.04
+	yearly_corruption = 0.05
+}
+
+# 3. 宗族义田兴学
+er_rea_charity_estates = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.03
+}
+
+er_rea_open_charity_schools = {
+	adm_tech_cost_modifier = -0.02
+	stability_cost_modifier = -0.03
+}
+
+er_rea_land_register_audit = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 4. 地方书院讲会
+er_rea_academy_lectures = {
+	adm_tech_cost_modifier = -0.03
+	idea_cost = -0.03
+}
+
+er_rea_academy_controls = {
+	stability_cost_modifier = -0.03
+	adm_tech_cost_modifier = 0.02
+}
+
+er_rea_academy_council = {
+	stability_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+# 5. 河工堤防岁修
+er_rea_dike_overhaul = {
+	build_cost = -0.05
+	development_cost = -0.03
+}
+
+er_rea_annual_dike_levy = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+er_rea_dike_inspection = {
+	state_maintenance_modifier = -0.05
+	stability_cost_modifier = -0.03
+}
+
+# 6. 海防哨所巡检
+er_rea_coastal_guard = {
+	naval_forcelimit = 0.05
+	naval_morale = 0.05
+}
+
+er_rea_fisher_militia = {
+	naval_forcelimit = 0.05
+	global_sailors_modifier = 0.1
+}
+
+er_rea_merchant_privateers = {
+	trade_efficiency = 0.04
+	naval_morale = 0.05
+}
+
+# 7. 茶行商帮纠纷
+er_rea_free_tea_market = {
+	trade_efficiency = 0.05
+	production_efficiency = 0.03
+}
+
+er_rea_tea_guild_rules = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rea_tea_monopoly = {
+	global_tax_modifier = 0.04
+	trade_efficiency = -0.02
+}
+
+# 8. 江南织造丝行涨价
+er_rea_silk_price_control = {
+	stability_cost_modifier = -0.02
+	production_efficiency = 0.03
+}
+
+er_rea_silk_market_adjust = {
+	trade_efficiency = 0.04
+	production_efficiency = 0.03
+}
+
+er_rea_silk_price_fix = {
+	global_tax_modifier = 0.03
+	trade_efficiency = -0.03
+}
+
+# 9. 常平仓义仓赈灾
+er_rea_granary_relief = {
+	stability_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+er_rea_grain_price_edict = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+er_rea_charity_granary_rules = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.02
+}
+
+# 10. 乡约保甲整顿
+er_rea_baojia_network = {
+	stability_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+er_rea_clan_baojia = {
+	stability_cost_modifier = -0.04
+	development_cost = -0.02
+}
+
+er_rea_light_policing = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 11. 铜钱私铸案
+er_rea_coin_crackdown = {
+	trade_efficiency = 0.03
+	yearly_corruption = -0.03
+}
+
+er_rea_coin_recoinage = {
+	trade_efficiency = 0.04
+	inflation_reduction = 0.02
+}
+
+er_rea_coin_laissez = {
+	trade_efficiency = 0.02
+	yearly_corruption = 0.05
+}
+
+# 12. 驿站夫役过重
+er_rea_postal_reform = {
+	trade_efficiency = 0.03
+	global_tax_modifier = 0.02
+}
+
+er_rea_postal_audit = {
+	state_maintenance_modifier = -0.03
+	yearly_corruption = -0.03
+}
+
+er_rea_postal_levy = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 13. 名医瘟疫施药
+er_rea_plague_pharmacy = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.02
+}
+
+er_rea_medicine_trade = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rea_plague_quarantine = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = -0.02
+}
+
+# 14. 书坊雕版禁书风波
+er_rea_book_censorship = {
+	stability_cost_modifier = -0.03
+	adm_tech_cost_modifier = 0.03
+}
+
+er_rea_selective_censorship = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+er_rea_free_printing_tax = {
+	idea_cost = -0.03
+	trade_efficiency = 0.02
+}
+
+# 15. 漕船搁浅抢运
+er_rea_grand_canal_dredge = {
+	trade_efficiency = 0.04
+	development_cost = -0.02
+}
+
+er_rea_grain_convoy = {
+	state_maintenance_modifier = -0.03
+	trade_efficiency = 0.03
+}
+
+er_rea_tax_silver_conversion = {
+	global_tax_modifier = 0.03
+	trade_efficiency = 0.02
+}
+
+# 16. 边关茶马互市纠纷
+er_rea_tea_horse_control = {
+	global_tax_modifier = 0.03
+	global_trade_power = 0.02
+}
+
+er_rea_tea_horse_accord = {
+	stability_cost_modifier = -0.03
+	trade_efficiency = 0.03
+}
+
+er_rea_border_free_trade = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.03
+}
+
+# 17. 矿监税使扰民
+er_rea_abandon_mining_tax = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = 0.02
+}
+
+er_rea_mining_tax_survives = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+er_rea_provincial_tax_collection = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 18. 地方名儒献策
+er_rea_scholar_adviser = {
+	adm_tech_cost_modifier = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rea_scholar_honor = {
+	prestige = 0.2
+	stability_cost_modifier = -0.02
+}
+
+er_rea_suppress_scholars = {
+	stability_cost_modifier = -0.03
+	idea_cost = 0.02
+}
+
+# 19. 水旱蝗灾祈雨
+er_rea_disaster_tax_relief = {
+	stability_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+er_rea_locust_compensation = {
+	development_cost = -0.02
+	global_tax_modifier = 0.02
+}
+
+er_rea_prayer_and_austerity = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = 0.02
+}
+
+# 20. 渔户海商争港
+er_rea_dual_harbor_charter = {
+	trade_efficiency = 0.04
+	stability_cost_modifier = -0.02
+}
+
+er_rea_fisher_port_closure = {
+	stability_cost_modifier = -0.03
+	trade_efficiency = -0.03
+}
+
+er_rea_deepwater_port = {
+	trade_efficiency = 0.05
+	development_cost = -0.02
+}
+
+# 21. 地方乡绅争水利
+er_rea_water_dispute_rule = {
+	stability_cost_modifier = -0.02
+	development_cost = -0.03
+}
+
+er_rea_water_compensation = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rea_canal_elders = {
+	development_cost = -0.02
+	stability_cost_modifier = -0.03
+}
+
+# 22. 盐商捐纳功名
+er_rea_office_purchase = {
+	global_tax_modifier = 0.03
+	yearly_corruption = 0.05
+}
+
+er_rea_merit_only = {
+	idea_cost = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rea_honorary_ranks = {
+	stability_cost_modifier = -0.02
+	global_tax_modifier = 0.02
+}
+
+# 23. 边镇逃兵回乡
+er_rea_deserter_crackdown = {
+	discipline = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rea_deserter_amnesty = {
+	manpower_recovery_speed = 0.1
+	stability_cost_modifier = -0.03
+}
+
+er_rea_pay_arrears = {
+	state_maintenance_modifier = -0.03
+	yearly_corruption = -0.03
+}
+
+# 24. 古寺藏经重修
+er_rea_sutra_restoration = {
+	stability_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+er_rea_sutra_library = {
+	adm_tech_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+er_rea_temple_endowment = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 25. 市舶番商争讼
+er_rea_foreign_merchant_protection = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.03
+}
+
+er_rea_official_shopkeepers = {
+	global_tax_modifier = 0.03
+	trade_efficiency = -0.02
+}
+
+er_rea_strict_maritime_ban = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = -0.03
+}
+
+# 26. 地方戏班讽刺时政
+er_rea_theatre_censorship = {
+	stability_cost_modifier = -0.03
+	adm_tech_cost_modifier = 0.02
+}
+
+er_rea_selective_theatre_rules = {
+	stability_cost_modifier = -0.03
+	idea_cost = -0.02
+}
+
+er_rea_theatre_registration = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 27. 瓷窑薪柴短缺
+er_rea_kiln_firewood = {
+	production_efficiency = 0.04
+	global_unrest = 1
+}
+
+er_rea_coal_kilns = {
+	production_efficiency = 0.03
+	build_cost = -0.02
+}
+
+er_rea_forest_protection = {
+	development_cost = -0.02
+	stability_cost_modifier = -0.02
+}
+
+# 28. 农书新法推广
+er_rea_agricultural_manual = {
+	development_cost = -0.03
+	production_efficiency = 0.03
+}
+
+er_rea_traditional_farming = {
+	stability_cost_modifier = -0.02
+	production_efficiency = 0.02
+}
+
+er_rea_tenant_trial = {
+	production_efficiency = 0.03
+	global_tax_modifier = 0.02
+}
+
+# 29. 府学贡生请愿
+er_rea_academy_endowment_drive = {
+	adm_tech_cost_modifier = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_rea_academy_calm = {
+	stability_cost_modifier = -0.03
+}
+
+er_rea_academy_discipline = {
+	stability_cost_modifier = -0.03
+	idea_cost = 0.02
+}
+
+# 30. 武举骑射考校
+er_rea_martial_exam_reform = {
+	land_morale = 0.03
+	land_forcelimit_modifier = 0.03
+}
+
+er_rea_martial_exam_old = {
+	cavalry_power = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rea_martial_academy = {
+	mil_tech_cost_modifier = -0.02
+	artillery_power = 0.03
+}
+
+# 31. 漕帮私带货船
+er_rea_canal_gang_crackdown = {
+	state_maintenance_modifier = -0.03
+	global_unrest = 1
+}
+
+er_rea_allowed_cargo = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rea_grain_sailor_pay = {
+	trade_efficiency = 0.03
+	state_maintenance_modifier = -0.02
+}
+
+# 32. 驿道匪患清剿
+er_rea_bandit_clearance = {
+	stability_cost_modifier = -0.03
+	trade_efficiency = 0.02
+}
+
+er_rea_bandit_amnesty = {
+	stability_cost_modifier = -0.03
+	global_trade_power = 0.02
+}
+
+er_rea_post_road_guards = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 33. 地方钱庄挤兑
+er_rea_official_bank_relief = {
+	trade_efficiency = 0.04
+	stability_cost_modifier = -0.02
+}
+
+er_rea_bank_run_crackdown = {
+	stability_cost_modifier = -0.02
+	yearly_corruption = -0.02
+}
+
+er_rea_silver_only_policy = {
+	trade_efficiency = -0.03
+	stability_cost_modifier = -0.02
+}
+
+# 34. 贡茶采办扰民
+er_rea_tribute_tea_reform = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_rea_tribute_tea_audit = {
+	state_maintenance_modifier = -0.02
+	yearly_corruption = -0.03
+}
+
+er_rea_tribute_tea_commuted = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.02
+}
+
+# 35. 火药库失火案
+er_rea_powder_magazine_reform = {
+	mil_tech_cost_modifier = -0.02
+	land_morale = 0.02
+}
+
+er_rea_powder_safety_rules = {
+	stability_cost_modifier = -0.02
+	land_morale = 0.02
+}
+
+er_rea_powder_coverup = {
+	stability_cost_modifier = -0.02
+	yearly_corruption = 0.03
+}
+
+# 36. 山林禁伐与炭户生计
+er_rea_forest_guard = {
+	stability_cost_modifier = -0.02
+	build_cost = -0.02
+}
+
+er_rea_charcoal_licenses = {
+	production_efficiency = 0.02
+	development_cost = -0.02
+}
+
+er_rea_timber_concessions = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.02
+}
+
+# 37. 勋贵圈地纠纷
+er_rea_noble_land_restore = {
+	stability_cost_modifier = -0.02
+	global_tax_modifier = 0.02
+}
+
+er_rea_land_swap_settlement = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.02
+}
+
+er_rea_noble_estates_compromise = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 38. 侨商返乡修桥铺路
+er_rea_overseas_donations = {
+	stability_cost_modifier = -0.02
+	development_cost = -0.02
+}
+
+er_rea_toll_bridge = {
+	trade_efficiency = 0.03
+	development_cost = -0.02
+}
+
+er_rea_charitable_works_honor = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+# 39. 历法推算偏差争议
+er_rea_calendar_reform = {
+	adm_tech_cost_modifier = -0.03
+	global_institution_spread = 0.02
+}
+
+er_rea_old_calendar_repair = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.02
+}
+
+er_rea_calendar_trials = {
+	adm_tech_cost_modifier = -0.02
+	stability_cost_modifier = -0.02
+}
+
+# 40. 地方府志编修
+er_rea_gazetteer_truth = {
+	idea_cost = -0.02
+	adm_tech_cost_modifier = -0.02
+}
+
+er_rea_gazetteer_prudence = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_rea_gazetteer_literary = {
+	prestige = 0.2
+	stability_cost_modifier = -0.02
+}

@@ -1,0 +1,218 @@
+# EventRework - 阿拉贡（ARA）事件修正
+# 所有修正以 er_ara_ 开头，避免与原版冲突
+
+# 海洋领事馆：商自判其讼，自定其约
+er_ara_consolat_de_mar = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 与热那亚争：地中海之利，不可让人
+er_ara_genoa_rivalry = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 商税：百货抽分，以充国用
+er_ara_merchant_tax = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 海洋习惯法：载货之损、海难之偿，皆有定例
+er_ara_maritime_code = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.03
+}
+
+# 许异邦之商：货通则税增
+er_ara_foreign_merchants = {
+	trade_efficiency = 0.05
+	build_cost = -0.03
+}
+
+# 本地之法庭：讼者不出其乡
+er_ara_local_courts = {
+	stability_cost_modifier = -0.05
+	global_unrest = -1
+}
+
+# 瓦伦西亚之丝绸：织机千张，染坊相连
+er_ara_valencia_silk = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 摩尔之工匠：善染丝、织锦，其技甲于半岛
+er_ara_moorish_craftsmen = {
+	production_efficiency = 0.05
+	development_cost = -0.03
+}
+
+# 丝绸行会：定其价、限其额
+er_ara_silk_guild = {
+	production_efficiency = 0.03
+	global_unrest = -1
+}
+
+# 阿拉贡之特权：王须守其约，不得擅改
+er_ara_fueros = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.02
+}
+
+# 司法官：王之上有法，法之上有民
+er_ara_justicia = {
+	legitimacy = 0.5
+	global_unrest = -1
+}
+
+# 王权独尊：废其旧约，政令归一
+er_ara_crown_authority = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 那不勒斯之宫廷：人文之学者，聚于其下
+er_ara_naples_court = {
+	prestige = 0.5
+	global_tax_modifier = 0.02
+}
+
+# 人文之学者：译希腊之书，究古人之学
+er_ara_humanists = {
+	adm_tech_cost_modifier = -0.05
+	idea_cost = -0.03
+}
+
+# 奖掖艺事：画家、诗人、乐师，皆食于王
+er_ara_arts_patronage = {
+	prestige = 0.5
+	build_cost = -0.03
+}
+
+# 神圣同盟：诸邦之船，会于墨西拿
+er_ara_holy_league = {
+	naval_morale = 0.05
+	prestige = 0.5
+}
+
+# 地中海之舰队：桨船百艘，巡其商路
+er_ara_med_navy = {
+	naval_forcelimit = 0.1
+	global_sailors_modifier = 0.1
+}
+
+# 商路之安：不与奥斯曼争，专意于货
+er_ara_trade_peace = {
+	trade_efficiency = 0.06
+	diplomatic_reputation = 1
+}
+
+# 加泰罗尼亚之危机：农民持镰，贵族持兵
+er_ara_catalan_crisis = {
+	global_unrest = 1
+	manpower_recovery_speed = 0.05
+}
+
+# 遣使陈情：以言语争其权
+er_ara_dialogue = {
+	diplomatic_reputation = 1
+	stability_cost_modifier = -0.03
+}
+
+# 求法王之援：以外邦之力制本国
+er_ara_french_protection = {
+	diplomatic_reputation = 1
+	global_tax_modifier = -0.02
+}
+
+# 与王议和：存其旧法，减其赋役
+er_ara_concessions = {
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}
+
+# 依附法王：奉其为宗主，以抗马德里
+er_ara_french_ally = {
+	diplomatic_reputation = 1
+	land_forcelimit_modifier = 0.03
+}
+
+# 坚壁清野：尽徙其民，焚其仓廪
+er_ara_repression = {
+	global_unrest = -1
+	land_morale = 0.03
+}
+
+# 巴塞罗那自由港：免入口之税，商舶辐辏
+er_ara_free_port_bcn = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 纺织之业：印染、织布、纺纱，工坊相连
+er_ara_textile_industry = {
+	production_efficiency = 0.05
+	build_cost = -0.05
+}
+
+# 护其行会：禁外国之布，保本地之工
+er_ara_guild_protection = {
+	global_unrest = -1
+	production_efficiency = -0.02
+}
+
+# 新基本法：废其旧法，置总督、均税则
+er_ara_nueva_planta = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 自治之约：存其议会，减其赋役
+er_ara_autonomy_pact = {
+	global_unrest = -1
+	global_tax_modifier = -0.02
+}
+
+# 财政之改：清其账籍，减其冗费
+er_ara_fiscal_reform = {
+	global_tax_modifier = 0.03
+	state_maintenance_modifier = -0.03
+}
+
+# 经济学会：聚商工农学之士，论富国之术
+er_ara_economic_society = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.05
+}
+
+# 兴工场：印染、造纸、制革
+er_ara_manufactures = {
+	production_efficiency = 0.05
+	development_cost = -0.03
+}
+
+# 教会办学：经学为本，兼及算学
+er_ara_clergy_education = {
+	stability_cost_modifier = -0.05
+	tolerance_own = 1
+}
+
+# 加的斯之议会：自由派与美洲之代表，草拟宪法
+er_ara_cadiz_cortes = {
+	adm_tech_cost_modifier = -0.03
+	idea_cost = -0.03
+}
+
+# 宪法：废宗教裁判所，定出版之自由
+er_ara_constitution = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+}
+
+# 游击之众：乡兵四出，断其粮道
+er_ara_guerrilla = {
+	land_morale = 0.05
+	manpower_recovery_speed = 0.05
+}

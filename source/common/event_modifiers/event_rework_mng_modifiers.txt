@@ -1,0 +1,249 @@
+# EventRework - 大明（MNG）事件修正
+# 所有修正以 er_mng_ 开头，避免与原版冲突
+
+# 运河岁修：河工既举，舟楫稍通
+er_mng_canal_dredging = {
+	development_cost = -0.05
+	build_cost = -0.05
+}
+
+# 海漕试运：北洋航路初开
+er_mng_sea_transport_trial = {
+	trade_efficiency = 0.05
+	global_sailors_modifier = 0.1
+	naval_maintenance_modifier = -0.05
+}
+
+# 漕粮折银：赋役征银，仓储仰于市
+er_mng_silver_remittance = {
+	global_tax_modifier = 0.05
+	yearly_corruption = 0.2
+}
+
+# 官窑专烧：御器岁解，窑火不熄
+er_mng_imperial_kiln = {
+	local_production_efficiency = 0.2
+}
+
+# 民窑包烧：官搭民烧，转贩四方
+er_mng_private_kiln = {
+	local_production_efficiency = 0.15
+	local_tax_modifier = 0.1
+}
+
+# 申严海禁：片板不许下海
+er_mng_haijin_policy = {
+	trade_efficiency = -0.1
+	global_unrest = -1
+}
+
+# 月港互市：准贩东西二洋
+er_mng_yuegang_market = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.1
+	yearly_corruption = 0.2
+}
+
+# 心学讲会：致良知之说风行
+er_mng_yangming_lectures = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 军屯整顿：屯田复额，边储稍充
+er_mng_juntun_reform = {
+	manpower_recovery_speed = 0.1
+	land_maintenance_modifier = -0.05
+}
+
+# 茶马互市：以茶易马，以马制虏
+er_mng_tea_horse_trade = {
+	global_trade_power = 0.05
+	cavalry_cost = -0.05
+}
+
+# 司礼监专政：内廷批红，外朝侧目
+er_mng_eunuch_dominance = {
+	global_unrest = -1
+	yearly_corruption = 0.2
+}
+
+# 内阁秉政：票拟归阁，政务有序
+er_mng_grand_secretariat = {
+	adm_tech_cost_modifier = -0.05
+	state_maintenance_modifier = -0.05
+}
+
+# 广开言路：士民议政，清议成风
+er_mng_donglin_forum = {
+	adm_tech_cost_modifier = -0.05
+	global_unrest = 1
+}
+
+# 红夷大炮：仿铸巨铳，攻城之器
+er_mng_red_barbarian_cannon = {
+	artillery_power = 0.1
+}
+
+# 西学东渐：火器之书与历算之学
+er_mng_west_learning = {
+	mil_tech_cost_modifier = -0.05
+	adm_tech_cost_modifier = -0.03
+}
+
+# 炮营：辽人习炮，列于行伍
+er_mng_cannon_corps = {
+	artillery_power = 0.05
+	discipline = 0.02
+}
+
+# 苏州织造：官局加派，机户困敝
+er_mng_suzhou_weaving = {
+	local_production_efficiency = 0.2
+	local_unrest = 1
+}
+
+# 官买民织：机户得利，市镇日盛
+er_mng_merchant_weaving = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.05
+}
+
+# 十三行：公行承揽，货价统一
+er_mng_cohong = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.1
+	yearly_corruption = 0.2
+}
+
+# 散商自贩：海舶辐辏，关税薄征
+er_mng_free_ports = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 禁银出洋：官收官兑，商旅受阻
+er_mng_silver_control = {
+	global_tax_modifier = 0.03
+	trade_efficiency = -0.05
+}
+
+# 改土归流：废土官，置府县
+er_mng_gaitu = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 羁縻土司：仍其世袭，厚加抚绥
+er_mng_tusi_policy = {
+	global_unrest = -1
+	global_tax_modifier = -0.02
+}
+
+# 苏州一条鞭试点：赋役合并，计亩征银
+er_mng_single_whip_pilot = {
+	global_tax_modifier = 0.04
+	trade_efficiency = 0.03
+}
+
+# 江南清丈：核实诡寄飞洒，重编鱼鳞图册
+er_mng_land_survey_south = {
+	development_cost = -0.03
+	global_tax_modifier = 0.03
+}
+
+# 旧制折中：只裁冗役浮收，以安乡绅
+er_mng_old_tax_compromise = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = -0.02
+}
+
+# 严旨清丈：限豪强自首隐田，过期许里民告发
+er_mng_strict_land_survey = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 乡绅自首：许隐田自首免罪，限期补赋
+er_mng_self_report_land = {
+	global_tax_modifier = 0.03
+	yearly_corruption = 0.05
+}
+
+# 巡按江南：遣御史核实虚实，召巡抚面质
+er_mng_southern_inspection = {
+	state_maintenance_modifier = -0.03
+	stability_cost_modifier = -0.03
+}
+
+# 一条鞭法通行：赋役合并、计亩征银，官收官解
+er_mng_single_whip_nationwide = {
+	global_tax_modifier = 0.05
+	trade_efficiency = 0.04
+}
+
+# 江南先行条鞭：因地制宜，北地仍循旧制
+er_mng_regional_tax_reform = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = 0.03
+}
+
+# 保留丁银力役：存军户旧制，以安边镇
+er_mng_partial_tax_reform = {
+	global_tax_modifier = 0.02
+	manpower_recovery_speed = 0.1
+}
+
+# 格致院：译西书、修新历、铸红夷炮
+er_mng_gewu_academy = {
+	adm_tech_cost_modifier = -0.03
+	mil_tech_cost_modifier = -0.03
+}
+
+# 南洋舟师：募闽粤海商造远洋战船，护南洋商路
+er_mng_nanyang_fleet = {
+	naval_forcelimit = 0.1
+	trade_efficiency = 0.04
+}
+
+# 取技不取学：只取历法火器之技，不准设院结社
+er_mng_practical_borrowing = {
+	mil_tech_cost_modifier = -0.03
+	adm_tech_cost_modifier = 0.02
+}
+
+# 新军炮营：严核工料，再行试演，留炮营与格致院
+er_mng_reformed_artillery = {
+	artillery_power = 0.1
+	mil_tech_cost_modifier = -0.03
+}
+
+# 只留炮营：暂罢格致院，以塞言官之口
+er_mng_army_only_reform = {
+	discipline = 0.02
+	adm_tech_cost_modifier = 0.03
+}
+
+# 复守旧法：罢新军、毁炮模，仍循祖制
+er_mng_old_ways_restored = {
+	stability_cost_modifier = -0.05
+	mil_tech_cost_modifier = 0.03
+}
+
+# 格物取士：译印西书，广设实学学堂
+er_mng_shixue_education = {
+	adm_tech_cost_modifier = -0.03
+	idea_cost = -0.03
+}
+
+# 海防固权：官营南洋海运，置市舶提举与炮船水师
+er_mng_maritime_guard = {
+	naval_forcelimit = 0.1
+	trade_efficiency = 0.06
+}
+
+# 复申海禁：罢格致院与远洋舟师，专意西北边饷
+er_mng_haijin_restored = {
+	global_tax_modifier = 0.03
+	trade_efficiency = -0.05
+}

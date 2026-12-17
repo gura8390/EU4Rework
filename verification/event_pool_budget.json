@@ -1,0 +1,482 @@
+{
+  "periodic_random_candidate_count": 1225,
+  "periodic_direct_candidate_count": 2,
+  "generic_candidate_count": 737,
+  "top30_candidate_count": 30,
+  "batch2_candidate_count": 16,
+  "processed_candidate_count": 46,
+  "remaining_candidate_count": 1179,
+  "remaining_generic_candidate_count": 713,
+  "generic_processed_count": 24,
+  "processed_expected_per_century_sum": 170.8,
+  "remaining_expected_per_century_sum": 331.71,
+  "remaining_generic_expected_per_century_sum": 131.37,
+  "processed_band_counts": {
+    "≥ 2.0": 39,
+    "1.0 – 2.0": 7
+  },
+  "remaining_band_counts": {
+    "≥ 2.0": 10,
+    "1.0 – 2.0": 27,
+    "0.5 – 1.0": 92,
+    "0.25 – 0.5": 464,
+    "< 0.25": 586
+  },
+  "remaining_generic_band_counts": {
+    "0.5 – 1.0": 30,
+    "0.25 – 0.5": 272,
+    "< 0.25": 411
+  },
+  "remaining_generic_by_action": {
+    "on_thri_yearly_pulse_3": 30,
+    "on_bi_yearly_pulse": 71,
+    "on_five_year_pulse_2": 128,
+    "on_four_year_pulse_4": 97,
+    "on_bi_yearly_pulse_4": 85,
+    "on_four_year_pulse": 10,
+    "on_five_year_pulse": 292
+  },
+  "remaining_generic_by_file": {
+    "SubjectInteractionEvents.txt": 30,
+    "institutions.txt": 5,
+    "estate_brahmins.txt": 10,
+    "estate_burghers.txt": 15,
+    "estate_church.txt": 15,
+    "estate_cossacks.txt": 10,
+    "estate_dhimmi.txt": 8,
+    "estate_jains.txt": 10,
+    "estate_janissaries.txt": 12,
+    "estate_marathas.txt": 8,
+    "estate_nobles.txt": 10,
+    "estate_rajput.txt": 10,
+    "estate_vaisyas.txt": 10,
+    "RandomEvents.txt": 167,
+    "CultureandReligionEvents.txt": 19,
+    "ArmyProfessionalism.txt": 10,
+    "Innovativeness.txt": 15,
+    "MercenaryEvents.txt": 7,
+    "CorruptionEvents.txt": 5,
+    "Reforms.txt": 4,
+    "SailorEvents.txt": 5,
+    "Trade.txt": 16,
+    "estate_tribes.txt": 10,
+    "PirateEvents.txt": 10,
+    "ideagroups.txt": 292
+  },
+  "pools": [
+    {
+      "action": "on_yearly_pulse",
+      "interval_years": 1,
+      "random_events_members": 0,
+      "direct_events_members": 1,
+      "candidate_count": 0,
+      "generic_candidate_count": 0,
+      "processed_count": 0,
+      "remaining_count": 0
+    },
+    {
+      "action": "on_bi_yearly_pulse",
+      "interval_years": 2,
+      "random_events_members": 180,
+      "direct_events_members": 2,
+      "candidate_count": 151,
+      "generic_candidate_count": 71,
+      "processed_count": 0,
+      "remaining_count": 151
+    },
+    {
+      "action": "on_bi_yearly_pulse_2",
+      "interval_years": 2,
+      "random_events_members": 15,
+      "direct_events_members": 0,
+      "candidate_count": 15,
+      "generic_candidate_count": 15,
+      "processed_count": 15,
+      "remaining_count": 0
+    },
+    {
+      "action": "on_bi_yearly_pulse_3",
+      "interval_years": 2,
+      "random_events_members": 6,
+      "direct_events_members": 2,
+      "candidate_count": 5,
+      "generic_candidate_count": 0,
+      "processed_count": 5,
+      "remaining_count": 0
+    },
+    {
+      "action": "on_bi_yearly_pulse_4",
+      "interval_years": 2,
+      "random_events_members": 133,
+      "direct_events_members": 0,
+      "candidate_count": 124,
+      "generic_candidate_count": 87,
+      "processed_count": 2,
+      "remaining_count": 122
+    },
+    {
+      "action": "on_bi_yearly_pulse_5",
+      "interval_years": 2,
+      "random_events_members": 94,
+      "direct_events_members": 0,
+      "candidate_count": 83,
+      "generic_candidate_count": 0,
+      "processed_count": 0,
+      "remaining_count": 83
+    },
+    {
+      "action": "on_thri_yearly_pulse",
+      "interval_years": 3,
+      "random_events_members": 101,
+      "direct_events_members": 0,
+      "candidate_count": 81,
+      "generic_candidate_count": 0,
+      "processed_count": 0,
+      "remaining_count": 81
+    },
+    {
+      "action": "on_thri_yearly_pulse_2",
+      "interval_years": 3,
+      "random_events_members": 22,
+      "direct_events_members": 0,
+      "candidate_count": 20,
+      "generic_candidate_count": 0,
+      "processed_count": 0,
+      "remaining_count": 20
+    },
+    {
+      "action": "on_thri_yearly_pulse_3",
+      "interval_years": 3,
+      "random_events_members": 50,
+      "direct_events_members": 0,
+      "candidate_count": 47,
+      "generic_candidate_count": 30,
+      "processed_count": 0,
+      "remaining_count": 47
+    },
+    {
+      "action": "on_thri_yearly_pulse_4",
+      "interval_years": 3,
+      "random_events_members": 15,
+      "direct_events_members": 0,
+      "candidate_count": 15,
+      "generic_candidate_count": 0,
+      "processed_count": 6,
+      "remaining_count": 9
+    },
+    {
+      "action": "on_four_year_pulse",
+      "interval_years": 4,
+      "random_events_members": 206,
+      "direct_events_members": 0,
+      "candidate_count": 131,
+      "generic_candidate_count": 10,
+      "processed_count": 0,
+      "remaining_count": 131
+    },
+    {
+      "action": "on_four_year_pulse_2",
+      "interval_years": 4,
+      "random_events_members": 9,
+      "direct_events_members": 0,
+      "candidate_count": 9,
+      "generic_candidate_count": 0,
+      "processed_count": 9,
+      "remaining_count": 0
+    },
+    {
+      "action": "on_four_year_pulse_3",
+      "interval_years": 4,
+      "random_events_members": 10,
+      "direct_events_members": 0,
+      "candidate_count": 10,
+      "generic_candidate_count": 0,
+      "processed_count": 0,
+      "remaining_count": 10
+    },
+    {
+      "action": "on_four_year_pulse_4",
+      "interval_years": 4,
+      "random_events_members": 101,
+      "direct_events_members": 0,
+      "candidate_count": 98,
+      "generic_candidate_count": 97,
+      "processed_count": 0,
+      "remaining_count": 98
+    },
+    {
+      "action": "on_five_year_pulse",
+      "interval_years": 5,
+      "random_events_members": 296,
+      "direct_events_members": 1,
+      "candidate_count": 292,
+      "generic_candidate_count": 292,
+      "processed_count": 0,
+      "remaining_count": 292
+    },
+    {
+      "action": "on_five_year_pulse_2",
+      "interval_years": 5,
+      "random_events_members": 136,
+      "direct_events_members": 0,
+      "candidate_count": 128,
+      "generic_candidate_count": 128,
+      "processed_count": 0,
+      "remaining_count": 128
+    },
+    {
+      "action": "on_five_year_pulse_3",
+      "interval_years": 5,
+      "random_events_members": 16,
+      "direct_events_members": 0,
+      "candidate_count": 14,
+      "generic_candidate_count": 7,
+      "processed_count": 7,
+      "remaining_count": 7
+    },
+    {
+      "action": "on_five_year_pulse_4",
+      "interval_years": 5,
+      "random_events_members": 3,
+      "direct_events_members": 0,
+      "candidate_count": 2,
+      "generic_candidate_count": 0,
+      "processed_count": 2,
+      "remaining_count": 0
+    }
+  ],
+  "top30_list": [
+    {
+      "file": "PersianInfluence.txt",
+      "id": "promoting_art_events.3",
+      "days": 1825
+    },
+    {
+      "file": "PersianInfluence.txt",
+      "id": "promoting_art_events.4",
+      "days": 1825
+    },
+    {
+      "file": "PersianInfluence.txt",
+      "id": "promoting_art_events.5",
+      "days": 1825
+    },
+    {
+      "file": "PersianInfluence.txt",
+      "id": "promoting_art_events.6",
+      "days": 1825
+    },
+    {
+      "file": "PersianInfluence.txt",
+      "id": "promoting_art_events.7",
+      "days": 1825
+    },
+    {
+      "file": "flavorDAN.txt",
+      "id": "kalmar_union_events.7",
+      "days": 3650
+    },
+    {
+      "file": "flavorDAN.txt",
+      "id": "kalmar_union_events.8",
+      "days": 3650
+    },
+    {
+      "file": "ChineseFactions.txt",
+      "id": "china_events.57",
+      "days": 3650
+    },
+    {
+      "file": "ChineseFactions.txt",
+      "id": "china_events.47",
+      "days": 2920
+    },
+    {
+      "file": "ChineseFactions.txt",
+      "id": "china_events.51",
+      "days": 2920
+    },
+    {
+      "file": "ChineseFactions.txt",
+      "id": "china_events.54",
+      "days": 2920
+    },
+    {
+      "file": "ChineseFactions.txt",
+      "id": "china_events.58",
+      "days": 2920
+    },
+    {
+      "file": "ChineseFactions.txt",
+      "id": "china_events.60",
+      "days": 2920
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.11",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.12",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.13",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.14",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.15",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.1",
+      "days": 3650
+    },
+    {
+      "file": "EstatePrivilegesAndAgendasEvents.txt",
+      "id": "estate_privileges_and_agendas_events.4",
+      "days": 3650
+    },
+    {
+      "file": "EstatePrivilegesAndAgendasEvents.txt",
+      "id": "estate_privileges_and_agendas_events.5",
+      "days": 3650
+    },
+    {
+      "file": "FlavorGBR.txt",
+      "id": "flavor_gbr.103",
+      "days": 2920
+    },
+    {
+      "file": "FlavorGBR.txt",
+      "id": "flavor_gbr.104",
+      "days": 2920
+    },
+    {
+      "file": "FlavorGBR.txt",
+      "id": "flavor_gbr.105",
+      "days": 2920
+    },
+    {
+      "file": "FlavorGBR.txt",
+      "id": "flavor_gbr.106",
+      "days": 2920
+    },
+    {
+      "file": "FlavorGBR.txt",
+      "id": "flavor_gbr.107",
+      "days": 2920
+    },
+    {
+      "file": "FlavorGBR.txt",
+      "id": "flavor_gbr.108",
+      "days": 2920
+    },
+    {
+      "file": "FlavorGBR.txt",
+      "id": "flavor_gbr.109",
+      "days": 2920
+    },
+    {
+      "file": "FlavorGBR.txt",
+      "id": "flavor_gbr.110",
+      "days": 2920
+    },
+    {
+      "file": "FlavorGBR.txt",
+      "id": "flavor_gbr.111",
+      "days": 2920
+    }
+  ],
+  "batch2_list": [
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.2",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.3",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.4",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.5",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.6",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.7",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.8",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.9",
+      "days": 3650
+    },
+    {
+      "file": "CorruptionEvents.txt",
+      "id": "corruption_event.10",
+      "days": 3650
+    },
+    {
+      "file": "estate_led_regencies.txt",
+      "id": "estate_regency_events.2",
+      "days": 1825
+    },
+    {
+      "file": "estate_led_regencies.txt",
+      "id": "estate_regency_events.3",
+      "days": 1825
+    },
+    {
+      "file": "estate_led_regencies.txt",
+      "id": "estate_regency_events.4",
+      "days": 1825
+    },
+    {
+      "file": "estate_led_regencies.txt",
+      "id": "estate_regency_events.5",
+      "days": 1825
+    },
+    {
+      "file": "estate_led_regencies.txt",
+      "id": "estate_regency_events.6",
+      "days": 1825
+    },
+    {
+      "file": "estate_led_regencies.txt",
+      "id": "estate_regency_events.7",
+      "days": 1825
+    },
+    {
+      "file": "estate_led_regencies.txt",
+      "id": "estate_regency_events.9",
+      "days": 1825
+    }
+  ]
+}

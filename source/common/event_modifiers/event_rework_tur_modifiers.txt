@@ -1,0 +1,326 @@
+# EventRework - 奥斯曼（TUR）事件修正
+# 所有修正以 er_tur_ 开头，避免与原版冲突
+
+# 大巴扎：穹顶相连，市肆千间
+er_tur_grand_bazaar = {
+	local_tax_modifier = 0.15
+	local_production_efficiency = 0.1
+}
+
+# 学舍与施粥之所：寺旁立庠，贫者得食
+er_tur_kulliye_complex = {
+	build_cost = -0.05
+	development_cost = -0.03
+}
+
+# 仍都埃迪尔内：旧都之族得安
+er_tur_edirne_capital = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.03
+}
+
+# 圣索菲亚改寺：穹顶之下，诵经之声
+er_tur_hagia_sophia = {
+	prestige = 0.5
+	tolerance_own = 1
+}
+
+# 城中水道：引山泉入市，民得汲饮
+er_tur_aqueducts = {
+	development_cost = -0.05
+	global_unrest = -1
+}
+
+# 港口栈桥：金角湾之舶，得以卸货
+er_tur_harbor_works = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 蒂马尔之制：田授骑兵，战时自备鞍马
+er_tur_timar_levies = {
+	local_manpower = 0.15
+	local_tax_modifier = 0.1
+}
+
+# 清丈田亩：复蒂马尔之旧额
+er_tur_central_timar = {
+	manpower_recovery_speed = 0.05
+	global_tax_modifier = 0.02
+}
+
+# 厚给西帕希：马壮兵精，冲锋陷阵
+er_tur_sipahi_cavalry = {
+	cavalry_cost = -0.05
+	land_morale = 0.02
+}
+
+# 苏莱曼法典：赋税刑名，皆有定式
+er_tur_kanun = {
+	global_tax_modifier = 0.04
+	state_maintenance_modifier = -0.03
+}
+
+# 与乌莱玛共定：以教法为本，法得众信
+er_tur_ulema_alliance = {
+	tolerance_own = 1
+	stability_cost_modifier = -0.03
+}
+
+# 仍循旧例：不立新法，而弊亦相因
+er_tur_old_customs = {
+	global_unrest = -1
+	global_tax_modifier = -0.02
+}
+
+# 苏莱曼尼耶：穹顶高逾圣索菲亚
+er_tur_suleymaniye = {
+	local_tax_modifier = 0.12
+	local_defensiveness = 0.1
+}
+
+# 御用建筑师：图样既出，工匠从之
+er_tur_imperial_architects = {
+	build_cost = -0.05
+	prestige = 0.5
+}
+
+# 瓦克夫寺产：田租养寺，兼赡贫民
+er_tur_waqf = {
+	global_unrest = -1
+	stability_cost_modifier = -0.03
+}
+
+# 德夫希尔梅：童子入营，教以伊斯兰之礼
+er_tur_devshirme = {
+	manpower_recovery_speed = 0.05
+	discipline = 0.02
+}
+
+# 募志愿之兵：免其赋役，许其自备
+er_tur_volunteer_levy = {
+	global_tax_modifier = 0.03
+	land_forcelimit_modifier = 0.03
+}
+
+# 厚给近卫：饷足则心安，而权日重
+er_tur_janissary_privilege = {
+	global_unrest = -1
+	yearly_corruption = 0.1
+}
+
+# 汰其冗籍：市井之徒，不得冒名
+er_tur_janissary_purge = {
+	discipline = 0.03
+	global_unrest = 1
+}
+
+# 加其饷：以金易安，而库帑日竭
+er_tur_janissary_payoff = {
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}
+
+# 别练新军：另立营伍，操练新法
+er_tur_janissary_reform = {
+	land_morale = 0.03
+	manpower_recovery_speed = 0.03
+}
+
+# 科帕鲁之政：诛贪墨、清账籍
+er_tur_koprulu = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 清理财政：裁冗费，核收支
+er_tur_fiscal_central = {
+	state_maintenance_modifier = -0.05
+	global_tax_modifier = 0.03
+}
+
+# 与督抚立约：各守其境，岁输其赋
+er_tur_provincial_pact = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.02
+}
+
+# 续行其法：吏治稍清，而怨者亦众
+er_tur_continue_reform = {
+	adm_tech_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+}
+
+# 宽其刑：收人心，而法度稍弛
+er_tur_conciliation = {
+	global_unrest = -1
+	prestige = 0.25
+}
+
+# 以内廷制之：权归宫禁，外朝侧目
+er_tur_palace_household = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 郁金香之盛：一球千金，园林相望
+er_tur_tulip_age = {
+	prestige = 0.5
+	build_cost = -0.03
+}
+
+# 印刷所：排字成版，书价顿减
+er_tur_printing_press = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 乌莱玛审查：异说之书，不得刊行
+er_tur_clergy_censure = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 尼扎姆·杰迪德：欧式操练，新式火铳
+er_tur_nizam_jedid = {
+	discipline = 0.03
+	land_morale = 0.03
+}
+
+# 延请欧西教习：授以阵法、炮术
+er_tur_european_officers = {
+	discipline = 0.02
+	dip_tech_cost_modifier = -0.05
+}
+
+# 仍倚近卫：旧军得安，而新制中废
+er_tur_keep_janissaries = {
+	global_unrest = -1
+	global_tax_modifier = 0.02
+}
+
+# 调新军讨之：以新制之兵，击旧军之营
+er_tur_suppress_revolt = {
+	discipline = 0.02
+	global_unrest = 1
+}
+
+# 废近卫之军：尽夺其籍，另募新兵
+er_tur_abolish_janissaries = {
+	manpower_recovery_speed = 0.05
+	global_unrest = 1
+}
+
+# 与近卫议和：暂存其名，岁给其饷
+er_tur_compromise_janissaries = {
+	stability_cost_modifier = -0.03
+	yearly_corruption = 0.1
+}
+
+# 海雷丁统帅：授卡普丹帕夏，收编北非私掠船队为帝国舰队
+er_tur_barbarossa_admiral = {
+	naval_forcelimit = 0.1
+	naval_morale = 0.05
+}
+
+# 私掠特许：以圣战之名招抚私掠船长，自筹船械以掳获代饷
+er_tur_corsair_commissions = {
+	global_trade_power = 0.05
+	naval_morale = 0.05
+}
+
+# 官军整饬：不许私掠，严整帝国水师以缉盗护商
+er_tur_imperial_navy_discipline = {
+	naval_forcelimit = 0.05
+	diplomatic_reputation = 1
+}
+
+# 扩建帝国造船厂：增筑船坞，命沿海诸省岁贡船材
+er_tur_tersane_expansion = {
+	naval_forcelimit = 0.15
+	global_ship_cost = -0.05
+}
+
+# 沿海特别税：增征特税以厚桨手炮手之饷，许其子弟免杂役
+er_tur_coastal_levy = {
+	naval_forcelimit = 0.1
+	global_unrest = 1
+}
+
+# 官督私营造船：许船主行会包造战船，成船按级给价
+er_tur_private_shipyards = {
+	global_ship_cost = -0.1
+	naval_forcelimit = 0.05
+}
+
+# 地中海制海权：倾力扩建大舰队，与基督教联军决战
+er_tur_mediterranean_hegemony = {
+	naval_forcelimit = 0.15
+	naval_morale = 0.1
+}
+
+# 海上休战：与威尼斯西班牙订约，专意东方陆路与印度洋
+er_tur_maritime_truce = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 北非私掠：倚北非私掠船队袭扰敌商，不轻启主力决战
+er_tur_barbary_privateers = {
+	global_trade_power = 0.05
+	naval_forcelimit = 0.05
+}
+
+# 新军骨干：密练尼扎姆新军，募安纳托利亚青年，聘欧洲教习
+er_tur_nizam_cadre = {
+	discipline = 0.02
+	land_forcelimit_modifier = 0.05
+}
+
+# 清查军籍：裁汰近卫军顶替冒名者，减其虚饷而厚给真兵
+er_tur_janissary_muster = {
+	global_tax_modifier = 0.03
+	land_forcelimit_modifier = 0.05
+}
+
+# 整饬边军：先固西帕希骑兵与边疆行省兵，暂不触动近卫军
+er_tur_provincial_army = {
+	cavalry_power = 0.1
+	stability_cost_modifier = -0.03
+}
+
+# 解散近卫军：夺其军籍与饷银，以新军与地方兵拱卫京师
+er_tur_dissolve_janissary_corps = {
+	discipline = 0.03
+	global_unrest = 2
+}
+
+# 近卫妥协：暂缓新军扩编，保留近卫饷银与旧有特权
+er_tur_janissary_compromise = {
+	stability_cost_modifier = -0.04
+	yearly_corruption = 0.1
+}
+
+# 双军并存：近卫军守京师，新军驻边疆，各设饷署互不统属
+er_tur_dual_army_system = {
+	land_forcelimit_modifier = 0.05
+	stability_cost_modifier = -0.03
+}
+
+# 新军立国：废近卫旧制，以新军为帝国唯一常备陆军
+er_tur_new_model_army = {
+	discipline = 0.03
+	land_forcelimit_modifier = 0.1
+}
+
+# 新旧分权：两军并存，各设饷署，互不统属
+er_tur_dual_army_settlement = {
+	stability_cost_modifier = -0.04
+	land_forcelimit_modifier = 0.05
+}
+
+# 复近卫旧军：裁新军，复旧制，只留少量欧式炮兵
+er_tur_old_army_restored = {
+	cavalry_power = 0.1
+	mil_tech_cost_modifier = 0.03
+}

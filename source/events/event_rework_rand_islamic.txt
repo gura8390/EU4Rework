@@ -1,0 +1,2695 @@
+namespace = event_rework_rand_is
+
+# EventRework - 第九阶段随机事件池：伊斯兰/近东商路文化圈（上，20 事件）
+# 触发：OR = { religion_group = muslim technology_group = muslim technology_group = ottoman }
+# 防连刷：每事件 30 年冷却（er_ris_N_cd，10950 日），immediate 清旧旗并重设
+# 数值铁律：金币收支均为固定数额，修正持续 5-10 年（1825-3650 日）
+
+# ===== 1. 大巴扎市集度量仲裁 =====
+country_event = {
+	id = event_rework_rand_is.1
+	title = event_rework_rand_is.1.title
+	desc = event_rework_rand_is.1.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_1_cd }
+			had_country_flag = {
+				flag = er_ris_1_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 480
+	}
+	immediate = {
+		clr_country_flag = er_ris_1_cd
+		set_country_flag = er_ris_1_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.1.a
+		add_treasury = -25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_official_scales
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.1.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_guild_measures
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.1.c
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_bazaar_arbitration
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 2. 沙漠商队旅馆遇袭 =====
+country_event = {
+	id = event_rework_rand_is.2
+	title = event_rework_rand_is.2.title
+	desc = event_rework_rand_is.2.desc
+	picture = BORDER_TENSION_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_2_cd }
+			had_country_flag = {
+				flag = er_ris_2_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 492
+	}
+	immediate = {
+		clr_country_flag = er_ris_2_cd
+		set_country_flag = er_ris_2_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.2.a
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_caravanserai_guard
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.2.b
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_tribal_protection
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.2.c
+		add_treasury = 25
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_ris_merchant_escorts
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 3. 瓦克夫宗教慈善基金审计 =====
+country_event = {
+	id = event_rework_rand_is.3
+	title = event_rework_rand_is.3.title
+	desc = event_rework_rand_is.3.desc
+	picture = CORRUPTION_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_3_cd }
+			had_country_flag = {
+				flag = er_ris_3_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 504
+	}
+	immediate = {
+		clr_country_flag = er_ris_3_cd
+		set_country_flag = er_ris_3_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.3.a
+		add_treasury = 25
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_waqf_audit
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.3.b
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_waqf_autonomy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.3.c
+		add_treasury = 75
+		add_stability = -1
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_ris_waqf_appropriated
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 4. 经学院天文与星盘注疏 =====
+country_event = {
+	id = event_rework_rand_is.4
+	title = event_rework_rand_is.4.title
+	desc = event_rework_rand_is.4.desc
+	picture = BIG_BOOK_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_4_cd }
+			had_country_flag = {
+				flag = er_ris_4_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 516
+	}
+	immediate = {
+		clr_country_flag = er_ris_4_cd
+		set_country_flag = er_ris_4_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.4.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_astronomy_madrasa
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.4.b
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_old_astronomy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_is.4.c
+		add_treasury = -25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_observatory_waqf
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 5. 绿洲坎儿井水利争端 =====
+country_event = {
+	id = event_rework_rand_is.5
+	title = event_rework_rand_is.5.title
+	desc = event_rework_rand_is.5.desc
+	picture = FARMING_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_5_cd }
+			had_country_flag = {
+				flag = er_ris_5_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 528
+	}
+	immediate = {
+		clr_country_flag = er_ris_5_cd
+		set_country_flag = er_ris_5_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.5.a
+		add_treasury = -25
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_qanat_water_shares
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.5.b
+		add_treasury = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_qanat_well_rights
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.5.c
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_state_water_dues
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 6. 朝觐商队护卫征调 =====
+country_event = {
+	id = event_rework_rand_is.6
+	title = event_rework_rand_is.6.title
+	desc = event_rework_rand_is.6.desc
+	picture = LAND_MILITARY_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_6_cd }
+			had_country_flag = {
+				flag = er_ris_6_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 540
+	}
+	immediate = {
+		clr_country_flag = er_ris_6_cd
+		set_country_flag = er_ris_6_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.6.a
+		add_treasury = -50
+		add_mil_power = 25
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_hajj_escort
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.6.b
+		add_treasury = 50
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_hajj_levy
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.6.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_hajj_self_guard
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 7. 苏菲教团集会风波 =====
+country_event = {
+	id = event_rework_rand_is.7
+	title = event_rework_rand_is.7.title
+	desc = event_rework_rand_is.7.desc
+	picture = RELIGION_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_7_cd }
+			had_country_flag = {
+				flag = er_ris_7_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 552
+	}
+	immediate = {
+		clr_country_flag = er_ris_7_cd
+		set_country_flag = er_ris_7_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.7.a
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_sufi_lodge
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.7.b
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_orthodox_ulema
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_is.7.c
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_ulema_sufi_arbitration
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 8. 香料港关税走私案 =====
+country_event = {
+	id = event_rework_rand_is.8
+	title = event_rework_rand_is.8.title
+	desc = event_rework_rand_is.8.desc
+	picture = HARBOUR_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_8_cd }
+			had_country_flag = {
+				flag = er_ris_8_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 564
+	}
+	immediate = {
+		clr_country_flag = er_ris_8_cd
+		set_country_flag = er_ris_8_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.8.a
+		add_treasury = 50
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_ris_port_customs
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.8.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_lower_spice_tariff
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.8.c
+		add_treasury = 75
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_ris_tax_farming
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 9. 大马士革织锦与钢坊纠纷 =====
+country_event = {
+	id = event_rework_rand_is.9
+	title = event_rework_rand_is.9.title
+	desc = event_rework_rand_is.9.desc
+	picture = BURGHER_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_9_cd }
+			had_country_flag = {
+				flag = er_ris_9_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 576
+	}
+	immediate = {
+		clr_country_flag = er_ris_9_cd
+		set_country_flag = er_ris_9_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.9.a
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_damascus_guilds
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.9.b
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_open_workshops
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.9.c
+		add_treasury = 75
+		add_mercantilism = 2
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_ris_royal_manufactories
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 10. 卡迪法官判例分歧 =====
+country_event = {
+	id = event_rework_rand_is.10
+	title = event_rework_rand_is.10.title
+	desc = event_rework_rand_is.10.desc
+	picture = ACCUSATION_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_10_cd }
+			had_country_flag = {
+				flag = er_ris_10_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 588
+	}
+	immediate = {
+		clr_country_flag = er_ris_10_cd
+		set_country_flag = er_ris_10_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.10.a
+		add_adm_power = 25
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_chief_mufti_doctrine
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.10.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_kadi_precedents
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.10.c
+		add_treasury = -30
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_legal_compendium
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 11. 咖啡馆夜谈议政 =====
+country_event = {
+	id = event_rework_rand_is.11
+	title = event_rework_rand_is.11.title
+	desc = event_rework_rand_is.11.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_11_cd }
+			had_country_flag = {
+				flag = er_ris_11_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+	immediate = {
+		clr_country_flag = er_ris_11_cd
+		set_country_flag = er_ris_11_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.11.a
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_coffeehouse_ban
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.11.b
+		add_stability = -1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_coffeehouse_talk
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.11.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_official_coffeehouse
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 12. 阿拉伯纯种战马马政 =====
+country_event = {
+	id = event_rework_rand_is.12
+	title = event_rework_rand_is.12.title
+	desc = event_rework_rand_is.12.desc
+	picture = HUSSARS_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_12_cd }
+			had_country_flag = {
+				flag = er_ris_12_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 486
+	}
+	immediate = {
+		clr_country_flag = er_ris_12_cd
+		set_country_flag = er_ris_12_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.12.a
+		add_treasury = -40
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_royal_stud
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.12.b
+		add_treasury = 50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_ris_free_horse_trade
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.12.c
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_ris_tribal_horse_levy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 13. 宫廷细密画师赞助 =====
+country_event = {
+	id = event_rework_rand_is.13
+	title = event_rework_rand_is.13.title
+	desc = event_rework_rand_is.13.desc
+	picture = ARTWORK_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_13_cd }
+			had_country_flag = {
+				flag = er_ris_13_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 498
+	}
+	immediate = {
+		clr_country_flag = er_ris_13_cd
+		set_country_flag = er_ris_13_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.13.a
+		add_treasury = -50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_ris_miniature_atelier
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.13.b
+		add_treasury = 50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_art_sparing
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.13.c
+		add_treasury = -25
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_illumination_studies
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 14. 海岸私掠船分赃争议 =====
+country_event = {
+	id = event_rework_rand_is.14
+	title = event_rework_rand_is.14.title
+	desc = event_rework_rand_is.14.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_14_cd }
+			had_country_flag = {
+				flag = er_ris_14_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 510
+	}
+	immediate = {
+		clr_country_flag = er_ris_14_cd
+		set_country_flag = er_ris_14_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.14.a
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_corsair_shares
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.14.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_corsair_self_rule
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.14.c
+		add_treasury = -40
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_ris_state_corsair_fleet
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 15. 外邦商馆领事裁判权 =====
+country_event = {
+	id = event_rework_rand_is.15
+	title = event_rework_rand_is.15.title
+	desc = event_rework_rand_is.15.desc
+	picture = DIPLOMACY_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_15_cd }
+			had_country_flag = {
+				flag = er_ris_15_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 522
+	}
+	immediate = {
+		clr_country_flag = er_ris_15_cd
+		set_country_flag = er_ris_15_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.15.a
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_consular_accord
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.15.b
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_consular_abolition
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.15.c
+		add_adm_power = 25
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_ris_joint_consular_court
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 16. 沙漠游牧部族过境草场费 =====
+country_event = {
+	id = event_rework_rand_is.16
+	title = event_rework_rand_is.16.title
+	desc = event_rework_rand_is.16.desc
+	picture = FARMING_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_16_cd }
+			had_country_flag = {
+				flag = er_ris_16_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 534
+	}
+	immediate = {
+		clr_country_flag = er_ris_16_cd
+		set_country_flag = er_ris_16_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.16.a
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_pasture_tolls
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.16.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_pasture_exclusion
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.16.c
+		add_treasury = -25
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_bedouin_alliance
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 17. 医院与药典抄录 =====
+country_event = {
+	id = event_rework_rand_is.17
+	title = event_rework_rand_is.17.title
+	desc = event_rework_rand_is.17.desc
+	picture = UNIVERSITY_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_17_cd }
+			had_country_flag = {
+				flag = er_ris_17_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 546
+	}
+	immediate = {
+		clr_country_flag = er_ris_17_cd
+		set_country_flag = er_ris_17_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.17.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_bimaristan_pharmacy
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.17.b
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_restricted_hospital
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.17.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_hospital_endowment
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 18. 清真寺穹顶修缮 =====
+country_event = {
+	id = event_rework_rand_is.18
+	title = event_rework_rand_is.18.title
+	desc = event_rework_rand_is.18.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_18_cd }
+			had_country_flag = {
+				flag = er_ris_18_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 558
+	}
+	immediate = {
+		clr_country_flag = er_ris_18_cd
+		set_country_flag = er_ris_18_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.18.a
+		add_treasury = -25
+		add_piety = 5
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_mosque_restoration
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.18.b
+		add_treasury = 50
+		add_piety = 5
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_mosque_levy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.18.c
+		add_treasury = -25
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_mosque_patchwork
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 19. 边疆堡垒补给骆驼队 =====
+country_event = {
+	id = event_rework_rand_is.19
+	title = event_rework_rand_is.19.title
+	desc = event_rework_rand_is.19.desc
+	picture = FORT_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_19_cd }
+			had_country_flag = {
+				flag = er_ris_19_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 570
+	}
+	immediate = {
+		clr_country_flag = er_ris_19_cd
+		set_country_flag = er_ris_19_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.19.a
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_official_camel_corps
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.19.b
+		add_treasury = 25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_contract_camel_caravans
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.19.c
+		add_treasury = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_tribal_camel_corps
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 20. 异教社区人头税（吉兹亚）争执 =====
+country_event = {
+	id = event_rework_rand_is.20
+	title = event_rework_rand_is.20.title
+	desc = event_rework_rand_is.20.desc
+	picture = CHURCH_ESTATE_1_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_20_cd }
+			had_country_flag = {
+				flag = er_ris_20_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 582
+	}
+	immediate = {
+		clr_country_flag = er_ris_20_cd
+		set_country_flag = er_ris_20_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.20.a
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_jizya_accord
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.20.b
+		add_treasury = 75
+		add_stability = -1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_jizya_strict
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.20.c
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_jizya_buyout
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 21. 地毯织坊出口争议 =====
+country_event = {
+	id = event_rework_rand_is.21
+	title = event_rework_rand_is.21.title
+	desc = event_rework_rand_is.21.desc
+	picture = ARTWORK_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_21_cd }
+			had_country_flag = {
+				flag = er_ris_21_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 482
+	}
+	immediate = {
+		clr_country_flag = er_ris_21_cd
+		set_country_flag = er_ris_21_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.21.a
+		add_treasury = 50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_ris_carpet_exports
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.21.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_carpet_guild_marks
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.21.c
+		add_adm_power = 25
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_ris_carpet_compact
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 22. 星象历法与斋月开斋观测 =====
+country_event = {
+	id = event_rework_rand_is.22
+	title = event_rework_rand_is.22.title
+	desc = event_rework_rand_is.22.desc
+	picture = UNIVERSITY_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_22_cd }
+			had_country_flag = {
+				flag = er_ris_22_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 494
+	}
+	immediate = {
+		clr_country_flag = er_ris_22_cd
+		set_country_flag = er_ris_22_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.22.a
+		add_treasury = 25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_calendar_fasting_rule
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.22.b
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_ruyat_confirmation
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.22.c
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_fasting_compromise
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 23. 沙漠盐井所有权纠纷 =====
+country_event = {
+	id = event_rework_rand_is.23
+	title = event_rework_rand_is.23.title
+	desc = event_rework_rand_is.23.desc
+	picture = TRADE_GOODS_FURS_FISH_AND_SALT_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_23_cd }
+			had_country_flag = {
+				flag = er_ris_23_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 506
+	}
+	immediate = {
+		clr_country_flag = er_ris_23_cd
+		set_country_flag = er_ris_23_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.23.a
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_salt_well_charter
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.23.b
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_ris_salt_well_tribal_rights
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.23.c
+		add_treasury = 75
+		add_adm_power = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_state_salt_monopoly
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 24. 总督包税制（伊尔提扎姆）弊案 =====
+country_event = {
+	id = event_rework_rand_is.24
+	title = event_rework_rand_is.24.title
+	desc = event_rework_rand_is.24.desc
+	picture = CORRUPTION_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_24_cd }
+			had_country_flag = {
+				flag = er_ris_24_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 518
+	}
+	immediate = {
+		clr_country_flag = er_ris_24_cd
+		set_country_flag = er_ris_24_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.24.a
+		add_treasury = 50
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_iltizam_audit
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.24.b
+		add_treasury = 75
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_iltizam_auction
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.24.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_partial_tax_farm
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 25. 宫廷诗人颂词与赏赐 =====
+country_event = {
+	id = event_rework_rand_is.25
+	title = event_rework_rand_is.25.title
+	desc = event_rework_rand_is.25.desc
+	picture = COURT_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_25_cd }
+			had_country_flag = {
+				flag = er_ris_25_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 530
+	}
+	immediate = {
+		clr_country_flag = er_ris_25_cd
+		set_country_flag = er_ris_25_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.25.a
+		add_treasury = -30
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_ris_royal_poet_laureate
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.25.b
+		add_adm_power = 25
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_ris_open_poetry_majlis
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.25.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_poetry_patronage_cut
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 26. 铜器与琉璃工坊学徒风波 =====
+country_event = {
+	id = event_rework_rand_is.26
+	title = event_rework_rand_is.26.title
+	desc = event_rework_rand_is.26.desc
+	picture = BURGHER_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_26_cd }
+			had_country_flag = {
+				flag = er_ris_26_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 542
+	}
+	immediate = {
+		clr_country_flag = er_ris_26_cd
+		set_country_flag = er_ris_26_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.26.a
+		add_treasury = 25
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_open_apprenticeship
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.26.b
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_guild_secrets
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.26.c
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_royal_craft_workshops
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 27. 商队汇率与银币成色案 =====
+country_event = {
+	id = event_rework_rand_is.27
+	title = event_rework_rand_is.27.title
+	desc = event_rework_rand_is.27.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_27_cd }
+			had_country_flag = {
+				flag = er_ris_27_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 554
+	}
+	immediate = {
+		clr_country_flag = er_ris_27_cd
+		set_country_flag = er_ris_27_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.27.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_mint_assay
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.27.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_money_changers_guild
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.27.c
+		add_treasury = 50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_ris_royal_exchange_office
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 28. 绿洲椰枣歉收赈济 =====
+country_event = {
+	id = event_rework_rand_is.28
+	title = event_rework_rand_is.28.title
+	desc = event_rework_rand_is.28.desc
+	picture = FAMINE_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_28_cd }
+			had_country_flag = {
+				flag = er_ris_28_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 566
+	}
+	immediate = {
+		clr_country_flag = er_ris_28_cd
+		set_country_flag = er_ris_28_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.28.a
+		add_treasury = -50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_date_palm_relief
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.28.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_date_palm_deferral
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.28.c
+		add_treasury = -25
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_ris_date_market_closure
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 29. 清真寺图书馆手稿失窃 =====
+country_event = {
+	id = event_rework_rand_is.29
+	title = event_rework_rand_is.29.title
+	desc = event_rework_rand_is.29.desc
+	picture = ACCUSATION_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_29_cd }
+			had_country_flag = {
+				flag = er_ris_29_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 578
+	}
+	immediate = {
+		clr_country_flag = er_ris_29_cd
+		set_country_flag = er_ris_29_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.29.a
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_library_guardians
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.29.b
+		add_adm_power = 25
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_manuscript_registry
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.29.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_library_compensation
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 30. 骑兵采邑子弟争产 =====
+country_event = {
+	id = event_rework_rand_is.30
+	title = event_rework_rand_is.30.title
+	desc = event_rework_rand_is.30.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_30_cd }
+			had_country_flag = {
+				flag = er_ris_30_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 590
+	}
+	immediate = {
+		clr_country_flag = er_ris_30_cd
+		set_country_flag = er_ris_30_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.30.a
+		add_mil_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_timar_inheritance
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.30.b
+		add_treasury = 25
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_reassigned_fiefs
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.30.c
+		add_treasury = 50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_fief_entry_fines
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 31. 海港灯塔修筑募捐 =====
+country_event = {
+	id = event_rework_rand_is.31
+	title = event_rework_rand_is.31.title
+	desc = event_rework_rand_is.31.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_31_cd }
+			had_country_flag = {
+				flag = er_ris_31_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 488
+	}
+	immediate = {
+		clr_country_flag = er_ris_31_cd
+		set_country_flag = er_ris_31_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.31.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_harbor_lighthouse
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.31.b
+		add_treasury = 25
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_ris_lighthouse_company
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.31.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_harbor_guides
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 32. 外籍火炮技师求职 =====
+country_event = {
+	id = event_rework_rand_is.32
+	title = event_rework_rand_is.32.title
+	desc = event_rework_rand_is.32.desc
+	picture = ADVISOR_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_32_cd }
+			had_country_flag = {
+				flag = er_ris_32_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 500
+	}
+	immediate = {
+		clr_country_flag = er_ris_32_cd
+		set_country_flag = er_ris_32_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.32.a
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_foreign_master_gunner
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.32.b
+		add_treasury = -25
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_artillery_instructors
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.32.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_local_artillery_works
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 33. 传统公共浴场（哈曼）税赋 =====
+country_event = {
+	id = event_rework_rand_is.33
+	title = event_rework_rand_is.33.title
+	desc = event_rework_rand_is.33.desc
+	picture = CITY_VIEW_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_33_cd }
+			had_country_flag = {
+				flag = er_ris_33_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 512
+	}
+	immediate = {
+		clr_country_flag = er_ris_33_cd
+		set_country_flag = er_ris_33_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.33.a
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_hammam_tax_fixed
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.33.b
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_hammam_farm
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.33.c
+		add_treasury = 50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_state_hammams
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 34. 香料船队季风延误 =====
+country_event = {
+	id = event_rework_rand_is.34
+	title = event_rework_rand_is.34.title
+	desc = event_rework_rand_is.34.desc
+	picture = HARBOUR_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_34_cd }
+			had_country_flag = {
+				flag = er_ris_34_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 524
+	}
+	immediate = {
+		clr_country_flag = er_ris_34_cd
+		set_country_flag = er_ris_34_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.34.a
+		add_treasury = -25
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_ris_monsoon_convoy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.34.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_overland_spice_route
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.34.c
+		add_treasury = 50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_ris_spice_specie_trade
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 35. 教法学者禁酒令风波 =====
+country_event = {
+	id = event_rework_rand_is.35
+	title = event_rework_rand_is.35.title
+	desc = event_rework_rand_is.35.desc
+	picture = RELIGION_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_35_cd }
+			had_country_flag = {
+				flag = er_ris_35_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 536
+	}
+	immediate = {
+		clr_country_flag = er_ris_35_cd
+		set_country_flag = er_ris_35_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.35.a
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_wine_prohibition
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.35.b
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_wine_taxed_toleration
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.35.c
+		add_treasury = 25
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_wine_restricted_hours
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 36. 边城驿马征发过重 =====
+country_event = {
+	id = event_rework_rand_is.36
+	title = event_rework_rand_is.36.title
+	desc = event_rework_rand_is.36.desc
+	picture = BORDER_TENSION_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_36_cd }
+			had_country_flag = {
+				flag = er_ris_36_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 548
+	}
+	immediate = {
+		clr_country_flag = er_ris_36_cd
+		set_country_flag = er_ris_36_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.36.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_post_horse_quota
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.36.b
+		add_treasury = -25
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_ris_frontier_post_horses
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.36.c
+		add_treasury = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_post_horse_levy
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 37. 商队保镖佣兵索薪 =====
+country_event = {
+	id = event_rework_rand_is.37
+	title = event_rework_rand_is.37.title
+	desc = event_rework_rand_is.37.desc
+	picture = MILITARY_CAMP_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_37_cd }
+			had_country_flag = {
+				flag = er_ris_37_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 560
+	}
+	immediate = {
+		clr_country_flag = er_ris_37_cd
+		set_country_flag = er_ris_37_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.37.a
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_caravan_guard_rolls
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.37.b
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_paid_caravan_guards
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.37.c
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_ris_private_caravan_guard
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 38. 贵族园林引水争端 =====
+country_event = {
+	id = event_rework_rand_is.38
+	title = event_rework_rand_is.38.title
+	desc = event_rework_rand_is.38.desc
+	picture = FARMING_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_38_cd }
+			had_country_flag = {
+				flag = er_ris_38_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 572
+	}
+	immediate = {
+		clr_country_flag = er_ris_38_cd
+		set_country_flag = er_ris_38_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.38.a
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_ris_garden_water_division
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.38.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_garden_compensation
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_is.38.c
+		add_treasury = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ris_garden_privilege
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 39. 市集假冒藏红花案 =====
+country_event = {
+	id = event_rework_rand_is.39
+	title = event_rework_rand_is.39.title
+	desc = event_rework_rand_is.39.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_39_cd }
+			had_country_flag = {
+				flag = er_ris_39_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 584
+	}
+	immediate = {
+		clr_country_flag = er_ris_39_cd
+		set_country_flag = er_ris_39_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.39.a
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_saffron_inspection
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.39.b
+		add_treasury = 25
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_ris_saffron_grading
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.39.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_guild_saffron_control
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 40. 苏丹/埃米尔微服私访见闻 =====
+country_event = {
+	id = event_rework_rand_is.40
+	title = event_rework_rand_is.40.title
+	desc = event_rework_rand_is.40.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+
+	trigger = {
+		OR = {
+			religion_group = muslim
+			technology_group = muslim
+			technology_group = ottoman
+		}
+		OR = {
+			NOT = { has_country_flag = er_ris_40_cd }
+			had_country_flag = {
+				flag = er_ris_40_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 596
+	}
+	immediate = {
+		clr_country_flag = er_ris_40_cd
+		set_country_flag = er_ris_40_cd
+	}
+
+	option = {
+		name = event_rework_rand_is.40.a
+		add_treasury = 25
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_royal_incognito_inquiry
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_is.40.b
+		add_treasury = -50
+		add_stability = 1
+		add_piety = 5
+		add_country_modifier = {
+			name = er_ris_popular_measures
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_is.40.c
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ris_secret_inspectorate
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}

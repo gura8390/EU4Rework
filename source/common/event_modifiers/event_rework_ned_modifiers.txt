@@ -1,0 +1,223 @@
+# EventRework - 荷兰/尼德兰（HOL/NED）事件修正
+# 所有修正以 er_ned_ 开头，避免与原版冲突
+
+# 圩田工程：筑环堤立风车，抽干内湖为新田
+er_ned_polder_works = {
+	development_cost = -0.05
+	build_cost = -0.03
+}
+
+# 商民私圩：许市镇乡绅合股筑圩，官收什一
+er_ned_private_polders = {
+	global_tax_modifier = 0.03
+	development_cost = -0.03
+}
+
+# 修堤防汛：专意加固旧堤，疏浚潮沟
+er_ned_dike_repair = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 水务议会：按亩摊费、按亩投票，圩田自治
+er_ned_water_board = {
+	global_tax_modifier = 0.04
+	development_cost = -0.03
+}
+
+# 伯爵直辖圩田：遣水务官督之，岁收其租
+er_ned_count_polders = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 鬻圩田于富商：售地得金，以充军资
+er_ned_sold_polders = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 鲱鱼护航船队：武装商船护渔，与汉萨争利
+er_ned_herring_fleet = {
+	naval_forcelimit = 0.1
+	global_sailors_modifier = 0.15
+}
+
+# 汉萨通行之约：纳金买路，保波罗的海商舵
+er_ned_hanse_accord = {
+	trade_efficiency = 0.06
+	diplomatic_reputation = 1
+}
+
+# 鲱鱼专营：盐渍桶装之利尽归官榷
+er_ned_herring_excise = {
+	global_tax_modifier = 0.04
+	trade_efficiency = -0.03
+}
+
+# 莱顿大学：广纳各派学者，不问宗派
+er_ned_leiden_university = {
+	adm_tech_cost_modifier = -0.03
+	prestige = 0.25
+}
+
+# 埃尔泽维尔印刷所：印行禁书而鬻于诸国
+er_ned_elzevir_press = {
+	trade_efficiency = 0.05
+	idea_cost = -0.03
+}
+
+# 教会审定书稿：禁异端之说，以端士习
+er_ned_press_oversight = {
+	stability_cost_modifier = -0.05
+	tolerance_heretic = -1
+}
+
+# 弗莱特船队：轻舸贱价，薄利而广载
+er_ned_fluyt_fleet = {
+	trade_efficiency = 0.08
+	global_ship_cost = -0.1
+}
+
+# 护航舰队：造重装快船，为商舶编队护航
+er_ned_convoy_navy = {
+	naval_forcelimit = 0.15
+	naval_morale = 0.1
+}
+
+# 私营船队：许船主渔民自筹，官课什一
+er_ned_private_shipping = {
+	global_trade_power = 0.06
+	global_sailors_modifier = 0.1
+	naval_morale = -0.05
+}
+
+# 阿姆斯特丹汇兑银行：以纯银为本，统一汇票划账
+er_ned_wisselbank = {
+	trade_efficiency = 0.06
+	interest = -0.5
+	global_trade_power = 0.03
+}
+
+# 交易所监理会：定经纪之规，禁买空卖空
+er_ned_bourse_oversight = {
+	trade_efficiency = 0.04
+	stability_cost_modifier = -0.03
+}
+
+# 自由银号：许钱商自设银号，官不干预
+er_ned_free_banking = {
+	global_trade_power = 0.08
+	interest = 0.25
+}
+
+# 共和订画：以公帑订制巨幅群像，彰市民之荣
+er_ned_civic_patronage = {
+	prestige = 0.5
+	stability_cost_modifier = -0.03
+}
+
+# 画市与画师行会：听画师鬻画于诸国
+er_ned_art_market = {
+	prestige = 0.25
+	trade_efficiency = 0.04
+}
+
+# 省画院之费：撙节艺文，以充造船之资
+er_ned_art_austerity = {
+	naval_forcelimit = 0.1
+	prestige = -0.25
+}
+
+# 东印度公司特许状：二十一年独占，得募兵铸炮
+er_ned_voc_charter = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.08
+}
+
+# 诸城合股：公司岁输股息，听议会查账
+er_ned_voc_states_share = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.04
+}
+
+# 自由香料贸易：不许一家专断，听散商自贩
+er_ned_free_spice_trade = {
+	trade_efficiency = -0.03
+	global_trade_power = 0.03
+}
+
+# 香料独占：以武力独占群岛，焚异邦商馆
+er_ned_spice_monopoly = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.05
+}
+
+# 航线共保：与英葡议分航路，共保香料之市
+er_ned_maritime_condominium = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 公司股息归公：尽取公司之利以充国用海军
+er_ned_voc_dividend = {
+	global_tax_modifier = 0.04
+	trade_efficiency = -0.03
+}
+
+# 泡沫禁令：禁商民认购外邦泡沫股票与彩票
+er_ned_bubble_act = {
+	stability_cost_modifier = -0.05
+	trade_efficiency = -0.03
+}
+
+# 保金之规：交易所立保证金，愿赌者自负其责
+er_ned_margin_rules = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.05
+}
+
+# 平准基金：官收官购外邦股票，以安商民
+er_ned_compensation_fund = {
+	global_tax_modifier = -0.03
+	stability_cost_modifier = -0.05
+}
+
+# 世袭执政：奥兰治亲王兼海陆军大元帅
+er_ned_hereditary_stadtholder = {
+	land_forcelimit_modifier = 0.05
+	global_unrest = -1
+}
+
+# 提示宪章：许亲王为执政而不许世袭，大事咨列省
+er_ned_petition_compromise = {
+	stability_cost_modifier = -0.05
+	global_trade_power = 0.03
+}
+
+# 共和寡头：拒执政之请，固守市镇议会旧制
+er_ned_republican_oligarchy = {
+	trade_efficiency = 0.05
+	land_forcelimit_modifier = -0.05
+}
+
+# 爱国者新宪：废世袭执政，诸教平等，市民选举议会
+er_ned_patriot_constitution = {
+	stability_cost_modifier = -0.05
+	tolerance_heretic = 1
+	tolerance_own = 1
+	prestige = -0.25
+}
+
+# 奥兰治复辟：倚旧党与雇佣军，镇压自由军团
+er_ned_orangist_restoration = {
+	discipline = 0.02
+	global_tax_modifier = 0.03
+	global_unrest = 2
+}
+
+# 武装中立：暂罢党争，整水师守中立以纾外患
+er_ned_armed_neutrality = {
+	naval_forcelimit = 0.1
+	trade_efficiency = 0.05
+}

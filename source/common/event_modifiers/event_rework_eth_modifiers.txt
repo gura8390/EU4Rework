@@ -1,0 +1,240 @@
+# EventRework - 埃塞俄比亚（ETH）事件修正
+# 所有修正以 er_eth_ 开头，避免与原版冲突
+
+# 阿克苏姆加冕：循所罗门旧典大行加冕礼，正统与教望俱隆而国用稍减
+er_eth_aksum_coronation = {
+	legitimacy = 0.5
+	tolerance_own = 1
+	global_tax_modifier = -0.02
+}
+
+# 约柜征贡：以圣物之名号令诸部征贡，兵额与岁入俱增而民力渐疲
+er_eth_ark_levies = {
+	global_manpower_modifier = 0.1
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 王室俭约：省仪典之费以筑边堡、募弩手，军备得修而君威稍损
+er_eth_crown_austerity = {
+	build_cost = -0.05
+	land_forcelimit_modifier = 0.05
+	legitimacy = -0.25
+}
+
+# 拉利贝拉庇护：厚给修道院田产与免役，教望归心而国课稍减
+er_eth_lalibela_patronage = {
+	tolerance_own = 1
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}
+
+# 清点寺产：收修道院兼并土地与隐漏人口归王廷，府库骤丰而教士怨望
+er_eth_monastery_survey = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 修士书吏：令修士兼习文书历算，入宫廷为书吏与医士
+er_eth_monastic_scribes = {
+	adm_tech_cost_modifier = -0.03
+	global_institution_spread = 0.03
+}
+
+# 拉丁使节：遣使远赴罗马与里斯本，声名远播而商路渐通
+er_eth_portuguese_embassy = {
+	diplomatic_reputation = 2
+	trade_efficiency = 0.04
+}
+
+# 红海通商：遣使往来威尼斯与开罗，商路得通而邦交稍固
+er_eth_red_sea_diplomacy = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 高原自守：闭关自守、专修防务，内乱稍息而新学难入
+er_eth_highland_isolation = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 法兰克火枪手：留欧西枪手为教习，编练火枪营
+er_eth_portuguese_gunners = {
+	infantry_power = 0.1
+	discipline = 0.02
+}
+
+# 红海岸炮：留炮匠修铸岸防炮，巡守红海港口与岛礁
+er_eth_red_sea_artillery = {
+	naval_forcelimit = 0.1
+	naval_morale = 0.1
+	trade_efficiency = 0.04
+}
+
+# 仿造火绳枪：厚购火器图样，自设枪坊仿造
+er_eth_copied_matchlocks = {
+	infantry_power = 0.05
+	mil_tech_cost_modifier = -0.03
+}
+
+# 高原壁垒：退守高原山险、坚壁清野，敌骑难入而商旅渐稀
+er_eth_highland_bastion = {
+	land_morale = 0.05
+	global_unrest = -1
+	trade_efficiency = -0.03
+}
+
+# 红海堡寨：筑沿岸堡寨与望楼，结好沿海商邦以通商路
+er_eth_red_sea_forts = {
+	trade_efficiency = 0.07
+	build_cost = -0.05
+}
+
+# 高原野战军：倾府库募精兵、铸火器，与阿达尔争锋
+er_eth_imperial_field_army = {
+	land_forcelimit_modifier = 0.1
+	infantry_power = 0.05
+	global_tax_modifier = -0.03
+}
+
+# 吉兹编年史：敕设王家史馆，以吉兹文编修国史与列王纪传
+er_eth_geez_chronicle = {
+	prestige = 0.5
+	adm_tech_cost_modifier = -0.03
+}
+
+# 《律法书》：颁为断狱准绳，设王室法官巡行诸省
+er_eth_fetha_nagast = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+}
+
+# 修道院抄经：厚给修道院抄经修堂，令其教导乡里子弟
+er_eth_scriptorium_patronage = {
+	tolerance_own = 1
+	global_institution_spread = 0.03
+	global_tax_modifier = -0.02
+}
+
+# 贡德尔城堡群：营建石砌城堡与宫殿，王都形胜（省级修正）
+er_eth_gondar_castles = {
+	local_tax_modifier = 0.15
+	local_defensiveness = 0.25
+	local_production_efficiency = 0.05
+}
+
+# 贡德尔教堂群：先修圣三一教堂与王都修道院，安教会与民心（省级修正）
+er_eth_gondar_churches = {
+	local_tax_modifier = 0.05
+	local_unrest = -2
+	local_production_efficiency = 0.05
+}
+
+# 巡游行宫：罢新都之役，仍居旧都，以帑银修边堡、募亲兵
+er_eth_itinerant_court = {
+	land_forcelimit_modifier = 0.05
+	state_maintenance_modifier = -0.05
+	prestige = -0.25
+}
+
+# 王廷官坊：招外邦工匠入官坊，授宅地给俸禄，营造省费而百工精进
+er_eth_royal_workshops = {
+	build_cost = -0.05
+	production_efficiency = 0.08
+}
+
+# 王城行会市集：许商贾立行会自治、官定税则，商利日增而吏治渐腐
+er_eth_gondar_market = {
+	trade_efficiency = 0.07
+	global_tax_modifier = 0.03
+	yearly_corruption = 0.05
+}
+
+# 本土行会：逐外邦商贾与传教士，专任本土行会与修士
+er_eth_native_guilds = {
+	stability_cost_modifier = -0.05
+	tolerance_own = 1
+	trade_efficiency = -0.05
+}
+
+# 咖啡王榷：咖啡尽归王室专营，设官栈收买转贩，岁入大增而生产受抑
+er_eth_coffee_regale = {
+	global_tax_modifier = 0.05
+	trade_efficiency = 0.04
+	production_efficiency = -0.03
+}
+
+# 高原梯田：许农人垦坡筑梯田，官给种籽、免赋三年，丁壮与农产俱增
+er_eth_terraced_highlands = {
+	global_manpower_modifier = 0.1
+	production_efficiency = 0.05
+	global_tax_modifier = -0.02
+}
+
+# 咖啡关卡：听商民自贩咖啡，官设关卡抽其什一
+er_eth_coffee_tolls = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.04
+}
+
+# 王室直税：遣税吏直收港税、置巡船缉私，府库充实而诸侯怨望
+er_eth_royal_customs = {
+	global_tax_modifier = 0.05
+	trade_efficiency = 0.03
+	global_unrest = 1
+}
+
+# 口岸包税：许商贾与领主包税，岁纳定额而胥吏因缘为奸
+er_eth_tax_farmers = {
+	trade_efficiency = 0.06
+	global_tax_modifier = 0.02
+	yearly_corruption = 0.1
+}
+
+# 闭港自守：闭港口、禁外邦商贾入境，专恃高原自给
+er_eth_closed_ports = {
+	stability_cost_modifier = -0.05
+	trade_efficiency = -0.05
+}
+
+# 诸侯屏藩：倚最强诸侯为屏藩，许其世袭领地与征兵之权
+er_eth_regional_lords = {
+	land_forcelimit_modifier = 0.1
+	global_tax_modifier = -0.04
+}
+
+# 皇帝火枪亲兵：募火枪亲兵直属皇帝，以削诸侯兵权而地方不宁
+er_eth_imperial_musketeers = {
+	discipline = 0.03
+	infantry_power = 0.08
+	global_unrest = 1
+}
+
+# 教会地方盟约：召教会与地方议会共立盟约，共保高原残局
+er_eth_church_pact = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+	land_forcelimit_modifier = -0.05
+}
+
+# 中兴常备军：练新式常备军，以火枪与纪律削平诸侯、重树王权
+er_eth_reunification_army = {
+	discipline = 0.03
+	land_forcelimit_modifier = 0.08
+	global_unrest = 1
+}
+
+# 高原盟约：召开教会与诸侯大会，重订赋役与兵役盟约
+er_eth_highland_covenant = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+	land_forcelimit_modifier = -0.03
+}
+
+# 借外力中兴：结好红海对岸强权与欧商，借外力压服诸侯而内议沸腾
+er_eth_foreign_patronage = {
+	diplomatic_reputation = 2
+	trade_efficiency = 0.05
+	global_unrest = 1
+}

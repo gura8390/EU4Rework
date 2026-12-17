@@ -1,0 +1,652 @@
+namespace = event_rework_por
+
+# EventRework - 葡萄牙（POR）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 3 组事件链
+# 已核实省份：227 里斯本、231 波尔图、228 贝拉
+
+# ===== 地理大发现时代 1/3：萨格里什的航海学校（事件链一 1/2） =====
+country_event = {
+	id = event_rework_por.1
+	title = event_rework_por.1.title
+	desc = event_rework_por.1.desc
+	picture = EXPLORERS_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POR
+		is_year = 1444
+		NOT = { is_year = 1480 }
+		owns_core_province = 227
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_por.1.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_por_henry_school
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_por.2
+			days = 360
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_por.1.b
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_por_island_settlement
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_por.2
+			days = 420
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_por.1.c
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_por_foreign_pilots
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：风暴角与印度航线（事件链一 2/2） =====
+country_event = {
+	id = event_rework_por.2
+	title = event_rework_por.2.title
+	desc = event_rework_por.2.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_por.2.a
+		add_treasury = -150
+		add_mercantilism = 5
+		add_country_modifier = {
+			name = er_por_feitorias
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.2.b
+		add_treasury = 200
+		add_country_modifier = {
+			name = er_por_crown_monopoly
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.2.c
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_por_local_alliance
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：里斯本的印度之家 =====
+country_event = {
+	id = event_rework_por.3
+	title = event_rework_por.3.title
+	desc = event_rework_por.3.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POR
+		is_year = 1500
+		NOT = { is_year = 1560 }
+		owns_core_province = 227
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_por.3.a
+		add_treasury = 150
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_por_casa_india
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.3.b
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_por_license_trade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.3.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_por_augsburg_loan
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：香料商站的补给（事件链二 1/2） =====
+country_event = {
+	id = event_rework_por.4
+	title = event_rework_por.4.title
+	desc = event_rework_por.4.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POR
+		is_year = 1530
+		NOT = { is_year = 1600 }
+		owns_core_province = 227
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_por.4.a
+		add_treasury = -150
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_por_fortified_feitoria
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_por.5
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.4.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_por_gift_alliance
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_por.5
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.4.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_por_private_traders
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：印度航线的危机（事件链二 2/2） =====
+country_event = {
+	id = event_rework_por.5
+	title = event_rework_por.5.title
+	desc = event_rework_por.5.desc
+	picture = BATTLE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_por.5.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_por_convoy_system
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.5.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_por_brazil_pivot
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.5.c
+		add_treasury = 150
+		add_prestige = -10
+		add_country_modifier = {
+			name = er_por_dutch_peace
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：波尔图的酒与英商 =====
+country_event = {
+	id = event_rework_por.6
+	title = event_rework_por.6.title
+	desc = event_rework_por.6.desc
+	picture = FARMING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POR
+		is_year = 1540
+		NOT = { is_year = 1610 }
+		owns_core_province = 231
+	}
+	mean_time_to_happen = {
+		months = 84
+	}
+
+	option = {
+		name = event_rework_por.6.a
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_por_english_priviledge
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.6.b
+		add_treasury = -50
+		231 = {
+			add_province_modifier = {
+				name = er_por_douro_vineyards
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.6.c
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_por_diversified_farming
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：贝拉的羊毛与巴西的蔗糖 =====
+country_event = {
+	id = event_rework_por.7
+	title = event_rework_por.7.title
+	desc = event_rework_por.7.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POR
+		is_year = 1620
+		owns_core_province = 228
+	}
+	mean_time_to_happen = {
+		months = 84
+	}
+
+	option = {
+		name = event_rework_por.7.a
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_por_sugar_plantations
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.7.b
+		add_treasury = -50
+		228 = {
+			add_province_modifier = {
+				name = er_por_beira_wool
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.7.c
+		add_treasury = 150
+		add_country_modifier = {
+			name = er_por_crown_sugar
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：米纳斯吉拉斯的黄金 =====
+country_event = {
+	id = event_rework_por.8
+	title = event_rework_por.8.title
+	desc = event_rework_por.8.desc
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POR
+		is_year = 1695
+		owns_core_province = 227
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_por.8.a
+		add_treasury = 200
+		add_inflation = 3
+		add_country_modifier = {
+			name = er_por_gold_mint
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.8.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_por_free_mining
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.8.c
+		add_treasury = 150
+		add_country_modifier = {
+			name = er_por_gold_reserve
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：约翰五世的黄金时代 =====
+country_event = {
+	id = event_rework_por.9
+	title = event_rework_por.9.title
+	desc = event_rework_por.9.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POR
+		is_year = 1706
+		NOT = { is_year = 1770 }
+		owns_core_province = 227
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_por.9.a
+		add_treasury = -200
+		add_prestige = 15
+		add_country_modifier = {
+			name = er_por_magisterial_building
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.9.b
+		add_treasury = -100
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_por_academy_library
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.9.c
+		add_treasury = 200
+		add_country_modifier = {
+			name = er_por_war_chest
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：里斯本大地震（事件链三 1/2） =====
+country_event = {
+	id = event_rework_por.10
+	title = event_rework_por.10.title
+	desc = event_rework_por.10.desc
+	picture = FAMINE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POR
+		is_year = 1755
+		owns_core_province = 227
+	}
+	mean_time_to_happen = {
+		months = 6
+	}
+
+	option = {
+		name = event_rework_por.10.a
+		add_treasury = -150
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_por_immediate_rebuild
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_por.11
+			days = 120
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_por.10.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_por_church_relief
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_por.11
+			days = 180
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_por.10.c
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_por_relocate_capital
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：庞巴尔的重建（事件链三 2/2） =====
+country_event = {
+	id = event_rework_por.11
+	title = event_rework_por.11.title
+	desc = event_rework_por.11.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_por.11.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_por_pombaline_style
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.11.b
+		add_treasury = 100
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_por_trading_companies
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.11.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_por_anti_speculation
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：港口开放与宫廷南迁 =====
+country_event = {
+	id = event_rework_por.12
+	title = event_rework_por.12.title
+	desc = event_rework_por.12.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POR
+		is_year = 1807
+		owns_core_province = 227
+	}
+	mean_time_to_happen = {
+		months = 12
+	}
+
+	option = {
+		name = event_rework_por.12.a
+		add_treasury = 200
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_por_open_ports
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_por.12.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_por_rio_court
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_por.12.c
+		add_treasury = -100
+		add_stability = -2
+		add_country_modifier = {
+			name = er_por_continental_blockade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}

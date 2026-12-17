@@ -1,0 +1,653 @@
+namespace = event_rework_ara
+
+# EventRework - 阿拉贡（ARA）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 2 组事件链
+# 已核实省份：213 巴塞罗那、220 瓦伦西亚、214 萨拉戈萨
+
+# ===== 地理大发现时代 1/3：巴塞罗那的海洋领事馆（事件链一 1/2） =====
+country_event = {
+	id = event_rework_ara.1
+	title = event_rework_ara.1.title
+	desc = event_rework_ara.1.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1444
+		NOT = { is_year = 1520 }
+		owns_core_province = 213
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_ara.1.a
+		add_treasury = -50
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_ara_consolat_de_mar
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_ara.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_ara.1.b
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_ara_genoa_rivalry
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_ara.2
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_ara.1.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_ara_merchant_tax
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：地中海商法（事件链一 2/2） =====
+country_event = {
+	id = event_rework_ara.2
+	title = event_rework_ara.2.title
+	desc = event_rework_ara.2.desc
+	picture = BIG_BOOK_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_ara.2.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_ara_maritime_code
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.2.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_ara_foreign_merchants
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_ara.2.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ara_local_courts
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：瓦伦西亚的丝绸 =====
+country_event = {
+	id = event_rework_ara.3
+	title = event_rework_ara.3.title
+	desc = event_rework_ara.3.desc
+	picture = TRADE_GOODS_FURS_FISH_AND_SALT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1470
+		NOT = { is_year = 1530 }
+		owns_core_province = 220
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_ara.3.a
+		add_treasury = 150
+		add_mercantilism = 3
+		220 = {
+			add_province_modifier = {
+				name = er_ara_valencia_silk
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.3.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_ara_moorish_craftsmen
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_ara.3.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ara_silk_guild
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：阿拉贡的司法官 =====
+country_event = {
+	id = event_rework_ara.4
+	title = event_rework_ara.4.title
+	desc = event_rework_ara.4.desc
+	picture = SEJM_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1530
+		NOT = { is_year = 1610 }
+		owns_core_province = 214
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_ara.4.a
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ara_fueros
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.4.b
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_ara_justicia
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_ara.4.c
+		add_absolutism = 5
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ara_crown_authority
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：那不勒斯的宫廷 =====
+country_event = {
+	id = event_rework_ara.5
+	title = event_rework_ara.5.title
+	desc = event_rework_ara.5.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1540
+		NOT = { is_year = 1610 }
+		owns_core_province = 213
+	}
+	mean_time_to_happen = {
+		months = 84
+	}
+
+	option = {
+		name = event_rework_ara.5.a
+		add_treasury = -100
+		add_prestige = 15
+		add_country_modifier = {
+			name = er_ara_naples_court
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.5.b
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_ara_humanists
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_ara.5.c
+		add_treasury = 100
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ara_arts_patronage
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：勒班陀之后 =====
+country_event = {
+	id = event_rework_ara.6
+	title = event_rework_ara.6.title
+	desc = event_rework_ara.6.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1571
+		NOT = { is_year = 1620 }
+		owns_core_province = 213
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_ara.6.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_ara_holy_league
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.6.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_ara_med_navy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_ara.6.c
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_ara_trade_peace
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：加泰罗尼亚的自治危机（事件链二 1/2） =====
+country_event = {
+	id = event_rework_ara.7
+	title = event_rework_ara.7.title
+	desc = event_rework_ara.7.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1640
+		NOT = { is_year = 1680 }
+		owns_core_province = 213
+	}
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	option = {
+		name = event_rework_ara.7.a
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_ara_dialogue
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_ara.8
+			days = 180
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_ara.7.b
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ara_catalan_crisis
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_ara.8
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.7.c
+		add_treasury = 100
+		add_prestige = -10
+		add_country_modifier = {
+			name = er_ara_french_protection
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：收割者起义（事件链二 2/2） =====
+country_event = {
+	id = event_rework_ara.8
+	title = event_rework_ara.8.title
+	desc = event_rework_ara.8.desc
+	picture = CIVIL_WAR_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_ara.8.a
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ara_concessions
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.8.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_ara_french_ally
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_ara.8.c
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ara_repression
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：自由贸易与纺织 =====
+country_event = {
+	id = event_rework_ara.9
+	title = event_rework_ara.9.title
+	desc = event_rework_ara.9.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1680
+		NOT = { is_year = 1750 }
+		owns_core_province = 213
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_ara.9.a
+		add_treasury = 100
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_ara_free_port_bcn
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.9.b
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_ara_textile_industry
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_ara.9.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ara_guild_protection
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：新基本法 =====
+country_event = {
+	id = event_rework_ara.10
+	title = event_rework_ara.10.title
+	desc = event_rework_ara.10.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1716
+		owns_core_province = 214
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_ara.10.a
+		add_absolutism = 5
+		add_stability = -2
+		add_treasury = 150
+		add_country_modifier = {
+			name = er_ara_nueva_planta
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.10.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ara_autonomy_pact
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_ara.10.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_ara_fiscal_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：启蒙经济学会 =====
+country_event = {
+	id = event_rework_ara.11
+	title = event_rework_ara.11.title
+	desc = event_rework_ara.11.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1770
+		owns_core_province = 213
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_ara.11.a
+		add_treasury = -50
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_ara_economic_society
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_ara.11.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_ara_manufactures
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_ara.11.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ara_clergy_education
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：半岛战争与加的斯 =====
+country_event = {
+	id = event_rework_ara.12
+	title = event_rework_ara.12.title
+	desc = event_rework_ara.12.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ARA
+		is_year = 1808
+		owns_core_province = 214
+	}
+	mean_time_to_happen = {
+		months = 12
+	}
+
+	option = {
+		name = event_rework_ara.12.a
+		add_adm_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_ara_cadiz_cortes
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_ara.12.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_ara_constitution
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_ara.12.c
+		add_mil_power = 50
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_ara_guerrilla
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

@@ -1,0 +1,12 @@
+# EU4 Rework - 教廷系统 on_actions 挂载
+# 1.36+ 版本多个文件的同名 on_action 会合并，因此这里只追加我们的结算钩子，不覆盖原版。
+on_monarch_death = {
+	if = {
+		limit = {
+			tag = PAP
+		}
+		country_event = {
+			id = eu4r_papacy.1
+		}
+	}
+}

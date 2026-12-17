@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "event_file_count": 217,
+  "custom_event_file_count": 40,
+  "vanilla_override_event_file_count": 177,
+  "custom_event_count": 620,
+  "custom_option_count": 1842,
+  "source_custom_modifier_count": 1718,
+  "source_custom_modifier_files": 40,
+  "source_decisions": 8,
+  "localisation_files": 42,
+  "localisation_keys": 6754,
+  "duplicate_event_ids": {},
+  "duplicate_custom_modifiers": {},
+  "vanilla_modifier_collisions": [],
+  "errors": []
+}

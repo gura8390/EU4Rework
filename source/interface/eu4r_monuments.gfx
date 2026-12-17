@@ -1,0 +1,141 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_great_project_eu4r_warsaw_royal_castle"
+		texturefile = "gfx//interface//great_projects//great_project_royal_palace_caserta.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_gniezno_cathedral"
+		texturefile = "gfx//interface//great_projects//great_project_cologne_cathedral.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_danzig_crane_port"
+		texturefile = "gfx//interface//great_projects//great_project_belem_tower.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_vilnius_cathedral_university"
+		texturefile = "gfx//interface//great_projects//great_project_StBasil_cathedral.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_lviv_old_town"
+		texturefile = "gfx//interface//great_projects//great_project_prague.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_uppsala_cathedral"
+		texturefile = "gfx//interface//great_projects//great_project_cologne_cathedral.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_nidaros_cathedral"
+		texturefile = "gfx//interface//great_projects//great_project_heddal_stave_church.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_kalmar_castle"
+		texturefile = "gfx//interface//great_projects//great_project_kronborg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_turku_castle"
+		texturefile = "gfx//interface//great_projects//great_project_bran_castle.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_brno_spilberk"
+		texturefile = "gfx//interface//great_projects//great_project_Edinburgh.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_nuremberg_castle"
+		texturefile = "gfx//interface//great_projects//great_project_malbork_castle.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_lubeck_holstentor"
+		texturefile = "gfx//interface//great_projects//great_project_brandenburg_gate.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_pozsony_st_martin"
+		texturefile = "gfx//interface//great_projects//great_project_notre_dame.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_bukhara_kalan"
+		texturefile = "gfx//interface//great_projects//great_project_registan_square.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_herat_friday_mosque"
+		texturefile = "gfx//interface//great_projects//great_project_baiturrahman_grand_mosque.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_merv_caravanserai"
+		texturefile = "gfx//interface//great_projects//great_project_ait_benhaddou.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_astrakhan_volga_port"
+		texturefile = "gfx//interface//great_projects//great_project_city_of_sarai.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_sofala_port"
+		texturefile = "gfx//interface//great_projects//great_project_kilwa_city.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_ife_sacred_city"
+		texturefile = "gfx//interface//great_projects//great_project_walls_benin2.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_gao_askia_tomb"
+		texturefile = "gfx//interface//great_projects//great_project_great_mosque_djenne.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_mombasa_jesus_fort"
+		texturefile = "gfx//interface//great_projects//great_project_malta_forts.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_hanoi_temple_literature"
+		texturefile = "gfx//interface//great_projects//great_project_temple_of_confucius.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_sukhothai_wat"
+		texturefile = "gfx//interface//great_projects//great_project_bagan_temples.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_suwon_hwaseong"
+		texturefile = "gfx//interface//great_projects//great_project_himeji_castle.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_quanzhou_qingjing_mosque"
+		texturefile = "gfx//interface//great_projects//great_project_porcelain_tower_nanjing.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_cuzco_coricancha"
+		texturefile = "gfx//interface//great_projects//great_project_machu_picchu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_cholula_great_pyramid"
+		texturefile = "gfx//interface//great_projects//great_project_chichen_itza.dds"
+	}
+
+	spriteType = {
+		name = "GFX_great_project_eu4r_havana_morro"
+		texturefile = "gfx//interface//great_projects//great_project_fuerte_del_morro.dds"
+	}
+}

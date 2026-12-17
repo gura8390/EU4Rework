@@ -1,0 +1,225 @@
+# EventRework - 瑞典（SWE）事件修正
+# 所有修正以 er_swe_ 开头，避免与原版冲突
+
+# 法伦铜矿：铜脉如枝，烟尘蔽天
+er_swe_falu_copper = {
+	global_tax_modifier = 0.04
+	production_efficiency = 0.03
+}
+
+# 许矿主自营：课减而矿盛
+er_swe_free_miners = {
+	production_efficiency = 0.05
+	yearly_corruption = 0.1
+}
+
+# 招外邦匠人：其技可学，其费不赀
+er_swe_foreign_smiths = {
+	build_cost = -0.05
+	production_efficiency = 0.03
+}
+
+# 汉萨之贷：以铜易金，以利相偿
+er_swe_hanse_loan = {
+	trade_efficiency = 0.03
+	global_ship_cost = -0.05
+}
+
+# 借教会之财：取其什一，以充军费
+er_swe_church_land = {
+	global_tax_modifier = 0.04
+	prestige = -0.25
+}
+
+# 乡兵起义：达拉纳之民，持斧而从
+er_swe_peasant_army = {
+	manpower_recovery_speed = 0.05
+	land_morale = 0.02
+}
+
+# 没收教产：田归于王，赋入于库
+er_swe_crown_estates = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 减税安民：取之有度，民力稍苏
+er_swe_tax_relief = {
+	global_tax_modifier = -0.03
+	global_unrest = -1
+}
+
+# 铸铜币：以铜杂银，币轻物贵
+er_swe_copper_coin = {
+	global_tax_modifier = 0.03
+	inflation_reduction = -0.05
+}
+
+# 国立教会：一国一宗，礼仪归一
+er_swe_state_church = {
+	stability_cost_modifier = -0.05
+	tolerance_own = 1
+}
+
+# 广设学堂：村有蒙学，城有书院
+er_swe_parish_schools = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 容旧仪：存其礼文，以安旧信
+er_swe_catholic_rites = {
+	tolerance_heretic = 1
+	diplomatic_reputation = 1
+}
+
+# 皇家海军：船厂并立，帆樯相望
+er_swe_royal_navy = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 私掠之利：掠其商舶，取其货财
+er_swe_privateers = {
+	trade_efficiency = 0.04
+	prestige = -0.25
+}
+
+# 议和之党：息兵于外，专意于内
+er_swe_peace_party = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 自由港：免其入口之税，商舶辐辏
+er_swe_free_port = {
+	local_production_efficiency = 0.15
+	local_tax_modifier = 0.1
+}
+
+# 商站之设：波罗的海之货，聚于斯
+er_swe_trading_stations = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.05
+}
+
+# 与丹麦争：海峡之利，不可让人
+er_swe_danish_rivalry = {
+	naval_morale = 0.05
+	prestige = 0.25
+}
+
+# 线列之制：行则齐步，止则齐列
+er_swe_linear_tactics = {
+	discipline = 0.03
+	infantry_power = 0.05
+}
+
+# 东约特兰之团：十人出一兵，村自为伍
+er_swe_ostergotland_levy = {
+	local_manpower = 0.15
+	local_defensiveness = 0.1
+}
+
+# 轻便之炮：随阵而进，不待道路
+er_swe_light_artillery = {
+	artillery_power = 0.1
+	land_morale = 0.02
+}
+
+# 仍用旧法：临时徵召，兵额不常
+er_swe_old_levy = {
+	global_tax_modifier = 0.03
+	land_forcelimit_modifier = -0.03
+}
+
+# 波罗的海之霸权：诸港归我，商路归一
+er_swe_baltic_empire = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 结盟之网：以姻亲与盟约固其势
+er_swe_alliance_web = {
+	diplomatic_reputation = 1
+	global_tax_modifier = 0.02
+}
+
+# 敛兵回国：守其本土，不事远征
+er_swe_home_defense = {
+	global_unrest = -1
+	land_morale = 0.03
+}
+
+# 先发制人：渡海峡而击之
+er_swe_preemptive_war = {
+	land_morale = 0.05
+	land_maintenance_modifier = 0.03
+}
+
+# 结盟以待：待其师老，而后动
+er_swe_coalition_wait = {
+	diplomatic_reputation = 1
+	trade_efficiency = 0.03
+}
+
+# 守中立：不预兵事，专意于商
+er_swe_neutrality = {
+	trade_efficiency = 0.05
+	stability_cost_modifier = -0.03
+}
+
+# 卡罗琳之军：虽败而不屈
+er_swe_carolean_war = {
+	infantry_power = 0.05
+	manpower_recovery_speed = 0.05
+	global_unrest = 1
+}
+
+# 议和割地：失其东境，而国得息肩
+er_swe_peace_terms = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+}
+
+# 改革军制：去其冗兵，练其精卒
+er_swe_reform_army = {
+	discipline = 0.02
+	land_forcelimit_modifier = 0.05
+}
+
+# 林奈之学：草木有名，万物有序
+er_swe_linnaean = {
+	adm_tech_cost_modifier = -0.05
+	prestige = 0.5
+}
+
+# 实用之学：矿冶、农桑、医药
+er_swe_practical_science = {
+	production_efficiency = 0.04
+	development_cost = -0.03
+}
+
+# 教会审查：异说不得刊行
+er_swe_clergy_censor = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 王权复辟：废议会之制，归于一人
+er_swe_royal_restoration = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 议会之制：四等级共议，王不得专
+er_swe_parliamentary_rule = {
+	global_unrest = -1
+	stability_cost_modifier = -0.03
+}
+
+# 王家剧院：歌剧与芭蕾，一夕千金
+er_swe_royal_theatre = {
+	prestige = 0.5
+	global_unrest = -1
+}

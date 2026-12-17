@@ -1,0 +1,141 @@
+# EventRework - 立陶宛（LIT）事件修正
+# 所有修正以 er_lit_ 开头，避免与原版冲突
+
+# 仍循旧例：无法典可依
+er_lit_old_custom = {
+	stability_cost_modifier = 0.05
+}
+
+# 独尊公教
+er_lit_catholic_primacy = {
+	tolerance_own = 1
+	tolerance_heretic = -1
+}
+
+# 诸教并容
+er_lit_religious_tolerance = {
+	global_unrest = -1
+	tolerance_heretic = 1
+}
+
+# 联合教会：东方礼归罗马
+er_lit_uniate_church = {
+	global_missionary_strength = 0.01
+	tolerance_heretic = 1
+}
+
+# 维尔纽斯印刷所
+er_lit_vilnius_press = {
+	adm_tech_cost_modifier = -0.05
+	prestige = 0.25
+}
+
+# 鲁塞尼亚文书：以本邦文字行公文
+er_lit_ruthenian_chancery = {
+	adm_tech_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+# 哥萨克注册军
+er_lit_cossack_host = {
+	cavalry_power = 0.05
+	manpower_recovery_speed = 0.1
+	global_unrest = 1
+}
+
+# 基辅边堡
+er_lit_border_fort = {
+	local_defensiveness = 0.25
+	local_manpower = 0.15
+}
+
+# 琥珀与林木专营
+er_lit_amber_timber = {
+	trade_efficiency = 0.05
+	production_efficiency = 0.05
+}
+
+# 特拉凯财政整顿
+er_lit_trakai_treasury = {
+	global_tax_modifier = 0.05
+	inflation_reduction = 0.05
+}
+
+# 贵族自由：军役可缓，田产自专
+er_lit_noble_liberty = {
+	global_unrest = -1
+	cavalry_cost = -0.03
+}
+
+# 大公猎场：岁猎习骑，马壮士闲
+er_lit_hunting_host = {
+	cavalry_cost = -0.05
+	manpower_recovery_speed = 0.05
+}
+
+# 军役名册：按户出丁，不得规避
+er_lit_service_register = {
+	manpower_recovery_speed = 0.1
+	land_forcelimit_modifier = 0.05
+}
+
+# 以钱代役：国库得钱，武备渐弛
+er_lit_scutage = {
+	global_tax_modifier = 0.05
+	manpower_recovery_speed = -0.05
+}
+
+# 维尔纽斯学院：天文格物，西书入邦
+er_lit_vilnius_academy = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 耶稣会学堂：经学为本，教化有序
+er_lit_jesuit_school = {
+	global_missionary_strength = 0.01
+	tolerance_own = 1
+}
+
+# 注册哥萨克：给饷守边，为我爪牙
+er_lit_registered_cossacks = {
+	cavalry_power = 0.05
+	manpower_recovery_speed = 0.1
+	global_unrest = 1
+}
+
+# 第聂伯河堡垒：列戍置堡，河防渐固
+er_lit_dnieper_forts = {
+	local_defensiveness = 0.25
+	local_manpower = 0.15
+}
+
+# 大贵族守边：以边地委之豪门
+er_lit_magnate_march = {
+	global_unrest = -1
+	global_tax_modifier = -0.02
+}
+
+# 财政统一：币制税册，举国归一
+er_lit_unified_finance = {
+	global_tax_modifier = 0.05
+	inflation_reduction = 0.05
+}
+
+# 联邦金库：两国共库，岁入分拨
+er_lit_federal_treasury = {
+	global_tax_modifier = 0.03
+	trade_efficiency = 0.05
+}
+
+# 共同誓约：两邦互保，合力御敌
+er_lit_mutual_pledge = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+}
+
+# 旧日自由：守贵族之权，拒新说
+er_lit_old_liberty = {
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}

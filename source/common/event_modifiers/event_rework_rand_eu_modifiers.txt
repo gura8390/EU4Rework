@@ -1,0 +1,641 @@
+# EventRework - 欧洲文化圈随机事件池（上，20 事件）修正
+# 所有修正以 er_reu_ 开头，持续 5-10 年（1825-3650 日），避免与原版冲突
+# 数值仅使用已验证的 EU4 修正键
+
+# 1. 城市行会学徒纠纷
+er_reu_guild_restriction = {
+	stability_cost_modifier = -0.02
+	production_efficiency = 0.02
+}
+
+er_reu_open_guilds = {
+	production_efficiency = 0.03
+	trade_efficiency = 0.03
+}
+
+er_reu_guild_charter_reform = {
+	stability_cost_modifier = -0.02
+	production_efficiency = 0.02
+}
+
+# 2. 大学经院与人文辩论
+er_reu_humanist_chairs = {
+	adm_tech_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+er_reu_scholastic_orthodoxy = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.02
+}
+
+er_reu_two_faculties = {
+	adm_tech_cost_modifier = -0.01
+	stability_cost_modifier = -0.02
+}
+
+# 3. 自由市特许状续签
+er_reu_free_city_charter = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_reu_perpetual_charter = {
+	trade_efficiency = 0.04
+	global_tax_modifier = -0.02
+}
+
+er_reu_crown_oversight = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 4. 宫廷画师与乐师聘任
+er_reu_renaissance_patronage = {
+	prestige = 0.2
+	stability_cost_modifier = -0.02
+}
+
+er_reu_court_musicians = {
+	stability_cost_modifier = -0.03
+	prestige = 0.1
+}
+
+er_reu_art_frugality = {
+	state_maintenance_modifier = -0.03
+	prestige = -0.1
+}
+
+# 5. 领主庄园公地圈占
+er_reu_enclosure_common_land = {
+	production_efficiency = 0.04
+	global_unrest = 1
+}
+
+er_reu_common_land_protected = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.02
+}
+
+er_reu_enclosure_compromise = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.03
+}
+
+# 6. 修道院酿酒税争议
+er_reu_monastic_brewing = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_reu_abbey_taxed = {
+	global_tax_modifier = 0.03
+	trade_efficiency = 0.02
+}
+
+er_reu_abbey_levy_rules = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 7. 骑士决斗禁令风波
+er_reu_duel_ban = {
+	stability_cost_modifier = -0.03
+}
+
+er_reu_tournament_arenas = {
+	land_morale = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_reu_duel_licenses = {
+	land_forcelimit_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 8. 印刷所小册子风潮
+er_reu_press_licensing = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.02
+}
+
+er_reu_press_freedom = {
+	idea_cost = -0.02
+	adm_tech_cost_modifier = -0.02
+}
+
+er_reu_royal_printing_house = {
+	global_tax_modifier = 0.02
+	adm_tech_cost_modifier = -0.02
+}
+
+# 9. 银行家公债承销
+er_reu_banker_loans = {
+	interest = -0.25
+	trade_efficiency = 0.02
+}
+
+er_reu_parliamentary_debt = {
+	interest = -0.25
+	stability_cost_modifier = -0.02
+}
+
+er_reu_austerity_levy = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 10. 雇佣兵团讨饷哗变
+er_reu_paid_mercenaries = {
+	discipline = 0.02
+	land_morale = 0.02
+}
+
+er_reu_mercenary_contributions = {
+	land_morale = 0.02
+	global_unrest = 1
+}
+
+er_reu_mercenaries_frontier = {
+	land_forcelimit_modifier = 0.03
+	stability_cost_modifier = -0.03
+}
+
+# 11. 港口引水人行会罢工
+er_reu_pilots_guild = {
+	trade_efficiency = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_reu_open_pilotage = {
+	trade_efficiency = 0.04
+	naval_forcelimit = 0.03
+}
+
+er_reu_port_compromise = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 12. 贵族沙龙讽刺剧
+er_reu_salon_comedy = {
+	prestige = 0.2
+	idea_cost = -0.02
+}
+
+er_reu_salon_censorship = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_reu_court_dramatist = {
+	prestige = 0.2
+	stability_cost_modifier = -0.02
+}
+
+# 13. 矿山排水技术革新
+er_reu_mine_drainage_engine = {
+	production_efficiency = 0.03
+	development_cost = -0.02
+}
+
+er_reu_mining_patents = {
+	production_efficiency = 0.02
+	global_tax_modifier = 0.02
+}
+
+er_reu_shallow_mines = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 14. 大教堂钟楼修缮募捐
+er_reu_cathedral_donations = {
+	prestige = 0.2
+	stability_cost_modifier = -0.03
+}
+
+er_reu_public_subscription = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.02
+}
+
+er_reu_private_chapels = {
+	trade_efficiency = 0.02
+	prestige = 0.1
+}
+
+# 15. 异端审讯越权争议
+er_reu_inquisition_unchecked = {
+	stability_cost_modifier = -0.03
+	adm_tech_cost_modifier = 0.02
+}
+
+er_reu_mixed_tribunal = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = -0.02
+}
+
+er_reu_dual_jurisdiction = {
+	stability_cost_modifier = -0.02
+	global_tax_modifier = 0.02
+}
+
+# 16. 边境关卡通行税纠纷
+er_reu_customs_clearance = {
+	trade_efficiency = 0.04
+	yearly_corruption = -0.02
+}
+
+er_reu_border_tariffs = {
+	global_tax_modifier = 0.03
+	trade_efficiency = -0.02
+}
+
+er_reu_reciprocal_trade_treaty = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.03
+}
+
+# 17. 集市度量衡统一
+er_reu_standard_weights = {
+	trade_efficiency = 0.04
+	yearly_corruption = -0.02
+}
+
+er_reu_market_verification = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_reu_guild_standards = {
+	trade_efficiency = 0.02
+	production_efficiency = 0.02
+}
+
+# 18. 殖民商船意外返港
+er_reu_crown_charter_expedition = {
+	global_trade_power = 0.03
+	naval_morale = 0.02
+}
+
+er_reu_chartered_trading_company = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.03
+}
+
+er_reu_open_colonial_trade = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+# 19. 医学解剖演示风波
+er_reu_anatomy_theatre = {
+	adm_tech_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+er_reu_secret_anatomy = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.02
+}
+
+er_reu_galenic_medicine = {
+	stability_cost_modifier = -0.02
+	idea_cost = 0.02
+}
+
+# 20. 宫廷炼金术士献艺
+er_reu_alchemical_furnace = {
+	adm_tech_cost_modifier = -0.01
+	production_efficiency = 0.01
+}
+
+er_reu_public_alchemical_trials = {
+	adm_tech_cost_modifier = -0.01
+	yearly_corruption = -0.02
+}
+
+er_reu_expel_alchemists = {
+	state_maintenance_modifier = -0.02
+	stability_cost_modifier = -0.02
+}
+
+# 21. 咖啡馆与政治报刊风潮
+er_reu_cafe_censorship = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.02
+}
+
+er_reu_political_press = {
+	stability_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+er_reu_official_gazette = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = -0.01
+}
+
+# 22. 皇家驿车与邮路扩建
+er_reu_royal_post = {
+	trade_efficiency = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_reu_postal_farm = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.02
+}
+
+er_reu_official_post_only = {
+	state_maintenance_modifier = -0.02
+	trade_efficiency = -0.02
+}
+
+# 23. 工场手工业童工争议
+er_reu_child_labour_limit = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.02
+}
+
+er_reu_factory_inspection = {
+	stability_cost_modifier = -0.01
+	production_efficiency = 0.02
+}
+
+er_reu_unregulated_child_labour = {
+	production_efficiency = 0.03
+	development_cost = 0.02
+}
+
+# 24. 贵族土地继承诉讼
+er_reu_feudal_inheritance = {
+	stability_cost_modifier = -0.02
+	land_forcelimit_modifier = 0.02
+}
+
+er_reu_female_inheritance_charter = {
+	stability_cost_modifier = -0.01
+	global_tax_modifier = 0.02
+}
+
+er_reu_partible_inheritance = {
+	stability_cost_modifier = -0.02
+	global_tax_modifier = 0.02
+}
+
+# 25. 城市消防与木屋改建
+er_reu_fire_ordinance = {
+	build_cost = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_reu_brick_loans = {
+	development_cost = -0.02
+	production_efficiency = 0.02
+}
+
+er_reu_watch_and_buckets = {
+	stability_cost_modifier = -0.02
+}
+
+# 26. 葡萄园霜冻与酒税减免
+er_reu_wine_tax_relief = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.02
+}
+
+er_reu_wine_tax_deferral = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_reu_wine_monopoly_relief = {
+	trade_efficiency = 0.03
+	global_tax_modifier = 0.02
+}
+
+# 27. 海军压榨征兵风波
+er_reu_press_gang_limits = {
+	naval_forcelimit = 0.03
+	stability_cost_modifier = -0.02
+}
+
+er_reu_unlimited_impressment = {
+	naval_forcelimit = 0.04
+	stability_cost_modifier = -0.03
+}
+
+er_reu_volunteer_navy = {
+	naval_forcelimit = 0.03
+	naval_morale = 0.02
+}
+
+# 28. 科学学会实验演示
+er_reu_royal_scientific_society = {
+	adm_tech_cost_modifier = -0.02
+	idea_cost = -0.02
+}
+
+er_reu_private_scientific_circle = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.02
+}
+
+er_reu_practical_science_patronage = {
+	artillery_power = 0.02
+	production_efficiency = 0.02
+}
+
+# 29. 假币与剪边银币案
+er_reu_coin_reform = {
+	trade_efficiency = 0.03
+	global_tax_modifier = 0.02
+}
+
+er_reu_coin_assay = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_reu_market_assay_only = {
+	trade_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 30. 孤儿院与济贫法争议
+er_reu_poor_law_levy = {
+	stability_cost_modifier = -0.03
+	development_cost = -0.02
+}
+
+er_reu_parish_relief = {
+	stability_cost_modifier = -0.02
+	prestige = 0.1
+}
+
+er_reu_workhouse_system = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 31. 外籍工匠避难申请
+er_reu_artisan_refugees = {
+	production_efficiency = 0.03
+	trade_efficiency = 0.02
+}
+
+er_reu_guild_absorption = {
+	stability_cost_modifier = -0.02
+	production_efficiency = 0.02
+}
+
+er_reu_refugee_exclusion = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = -0.02
+}
+
+# 32. 运河闸口收费争端
+er_reu_canal_lock_rules = {
+	trade_efficiency = 0.04
+	yearly_corruption = -0.02
+}
+
+er_reu_canal_tolls_kept = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_reu_canal_lease = {
+	global_tax_modifier = 0.02
+	trade_efficiency = 0.02
+}
+
+# 33. 军官卖官鬻爵丑闻
+er_reu_officer_merit_rules = {
+	discipline = 0.02
+	land_morale = 0.02
+}
+
+er_reu_purchased_commissions = {
+	land_forcelimit_modifier = 0.02
+	yearly_corruption = 0.03
+}
+
+er_reu_venal_commissions = {
+	land_forcelimit_modifier = 0.03
+	discipline = -0.02
+}
+
+# 34. 宫廷歌剧院财政赤字
+er_reu_royal_opera_house = {
+	prestige = 0.2
+	stability_cost_modifier = -0.02
+}
+
+er_reu_retrenched_opera = {
+	state_maintenance_modifier = -0.02
+	prestige = 0.1
+}
+
+er_reu_private_opera_management = {
+	trade_efficiency = 0.02
+	prestige = 0.1
+}
+
+# 35. 教会地产什一税争执
+er_reu_tithe_enforced = {
+	global_tax_modifier = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_reu_tithe_commuted = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.01
+}
+
+er_reu_tithe_composition = {
+	stability_cost_modifier = -0.02
+	global_tax_modifier = 0.02
+}
+
+# 36. 火枪操典与线列演习
+er_reu_line_infantry_drill = {
+	infantry_power = 0.03
+	land_morale = 0.02
+}
+
+er_reu_selective_drill = {
+	infantry_power = 0.02
+	discipline = 0.01
+}
+
+er_reu_cavalry_doctrine = {
+	cavalry_power = 0.03
+	stability_cost_modifier = -0.01
+}
+
+# 37. 殖民地香料走私案
+er_reu_company_monopoly_enforced = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.02
+}
+
+er_reu_free_port_policy = {
+	trade_efficiency = 0.04
+	global_trade_power = 0.03
+}
+
+er_reu_company_patrols = {
+	trade_efficiency = 0.02
+	yearly_corruption = 0.03
+}
+
+# 38. 地方议会拒批军费
+er_reu_parliamentary_subsidy = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}
+
+er_reu_forced_subsidy = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+er_reu_joint_military_audit = {
+	stability_cost_modifier = -0.02
+	state_maintenance_modifier = -0.02
+}
+
+# 39. 农业轮作与苜蓿推广
+er_reu_four_course_rotation = {
+	development_cost = -0.02
+	production_efficiency = 0.03
+}
+
+er_reu_estate_farming_trials = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+er_reu_manure_and_seed = {
+	production_efficiency = 0.02
+	stability_cost_modifier = -0.02
+}
+
+# 40. 大学学生街头骚动
+er_reu_university_autonomy = {
+	idea_cost = -0.02
+	stability_cost_modifier = -0.02
+}
+
+er_reu_disciplined_students = {
+	stability_cost_modifier = -0.02
+	adm_tech_cost_modifier = 0.02
+}
+
+er_reu_town_gown_accord = {
+	stability_cost_modifier = -0.02
+	trade_efficiency = 0.02
+}

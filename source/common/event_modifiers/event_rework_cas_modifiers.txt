@@ -1,0 +1,170 @@
+# EventRework - 卡斯蒂利亚/西班牙（CAS）事件修正
+# 所有修正以 er_cas_ 开头，避免与原版冲突
+
+# 托莱多译经院：三语之典，汇于一院
+er_cas_toledo_school = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 严其正统：只译经义，余皆禁之
+er_cas_scholastic_curb = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 西印度贸易院：万舶归塞维利亚
+er_cas_casa_sevilla = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.05
+}
+
+# 开港通商：许外邦之舶入
+er_cas_opened_ports = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 包税之制：岁入有常，而吏得其利
+er_cas_tax_farming = {
+	global_tax_modifier = 0.05
+	yearly_corruption = 0.1
+}
+
+# 白银舰队：护航之制，岁一往返
+er_cas_silver_fleet = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 散舶贸易：不聚一队，风险稍分
+er_cas_scattered_trade = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 假手外邦之舶：运费省而利分于人
+er_cas_foreign_carriers = {
+	global_ship_cost = -0.05
+	trade_efficiency = 0.03
+}
+
+# 大方阵：长矛与火铳相杂
+er_cas_tercio = {
+	infantry_power = 0.05
+	discipline = 0.02
+}
+
+# 募佣兵：金多则兵集，金尽则兵散
+er_cas_mercenaries = {
+	land_maintenance_modifier = -0.03
+	manpower_recovery_speed = 0.05
+}
+
+# 萨拉曼卡学派：自然法与人权之辩
+er_cas_salamanca = {
+	adm_tech_cost_modifier = -0.03
+	idea_cost = -0.03
+}
+
+# 正统之学：异说不得立说
+er_cas_orthodoxy = {
+	tolerance_own = 1
+	global_missionary_strength = 0.01
+}
+
+# 禁银出境：银不外流，而商路滞
+er_cas_silver_ban = {
+	inflation_reduction = 0.05
+	global_tax_modifier = -0.02
+}
+
+# 货物税：百物皆征，民怨沸腾
+er_cas_excise = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 听物价自平：不抑其价，商得其利
+er_cas_free_prices = {
+	production_efficiency = 0.05
+	global_unrest = 1
+}
+
+# 减色铸币：以铜杂银，币轻物贵
+er_cas_debased_coin = {
+	global_tax_modifier = 0.03
+	inflation_reduction = -0.05
+}
+
+# 债务重组：与债主约，减其息
+er_cas_debt_restructure = {
+	interest = -1
+	global_tax_modifier = 0.02
+}
+
+# 书报之禁：异端之说不得刊行
+er_cas_censorship = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 黄金世纪：剧院与书肆并盛
+er_cas_golden_age = {
+	prestige = 1
+	global_unrest = -1
+}
+
+# 宫廷奖掖：诗人画家，皆食于王
+er_cas_court_patronage = {
+	prestige = 0.5
+	idea_cost = -0.03
+}
+
+# 新矿：凿山取矿，深井提水
+er_cas_new_mines = {
+	local_production_efficiency = 0.15
+	local_tax_modifier = 0.1
+}
+
+# 兴工场：毛织、丝织、制铁
+er_cas_manufactures = {
+	production_efficiency = 0.05
+	build_cost = -0.05
+}
+
+# 新政法令：废地方之特权，政令归一
+er_cas_nueva_planta = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 财政协定：与议会约，岁输定额
+er_cas_fiscal_pact = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.03
+}
+
+# 存其旧法：地方自治如故
+er_cas_foral_autonomy = {
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}
+
+# 经济学会：以格物之理，究农工商
+er_cas_economic_society = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.05
+}
+
+# 务实之政：兴水利、减冗费
+er_cas_practical_reform = {
+	development_cost = -0.05
+	state_maintenance_modifier = -0.03
+}
+
+# 自由贸易之诏：殖民地港口尽开
+er_cas_free_trade_decree = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}

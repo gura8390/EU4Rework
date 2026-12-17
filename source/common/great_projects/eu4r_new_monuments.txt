@@ -1,0 +1,5120 @@
+eu4r_warsaw_royal_castle = {
+	# province it starts in
+	start = 257
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1596.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			stability_cost_modifier = -0.02
+			governing_capacity_modifier = 0.02
+			advisor_cost = -0.02
+			prestige = 0.1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.10
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			stability_cost_modifier = -0.03
+			governing_capacity_modifier = 0.03
+			advisor_cost = -0.03
+			prestige = 0.2
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			stability_cost_modifier = -0.05
+			governing_capacity_modifier = 0.05
+			advisor_cost = -0.05
+			prestige = 0.3
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.25
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			stability_cost_modifier = -0.07
+			governing_capacity_modifier = 0.08
+			advisor_cost = -0.07
+			prestige = 0.5
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_gniezno_cathedral = {
+	# province it starts in
+	start = 4526
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1340.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			stability_cost_modifier = -0.02
+			church_loyalty_modifier = 0.05
+			prestige = 0.1
+			tolerance_own = 0.5
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			stability_cost_modifier = -0.03
+			church_loyalty_modifier = 0.08
+			prestige = 0.2
+			tolerance_own = 0.75
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			stability_cost_modifier = -0.05
+			church_loyalty_modifier = 0.12
+			prestige = 0.3
+			tolerance_own = 1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			stability_cost_modifier = -0.07
+			church_loyalty_modifier = 0.15
+			prestige = 0.5
+			tolerance_own = 1.5
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_danzig_crane_port = {
+	# province it starts in
+	start = 43
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1444.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 5
+			trade_value_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.03
+			global_trade_power = 0.02
+			global_sailors_modifier = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 10
+			trade_value_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.05
+			global_trade_power = 0.03
+			global_sailors_modifier = 0.1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 15
+			trade_value_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.08
+			global_trade_power = 0.05
+			global_sailors_modifier = 0.15
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 25
+			trade_value_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.12
+			global_trade_power = 0.08
+			global_sailors_modifier = 0.2
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_vilnius_cathedral_university = {
+	# province it starts in
+	start = 272
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1387.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			advisor_cost = -0.02
+			technology_cost = -0.01
+			tolerance_own = 0.5
+			prestige = 0.1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			advisor_cost = -0.03
+			technology_cost = -0.02
+			tolerance_own = 0.75
+			prestige = 0.2
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			advisor_cost = -0.05
+			technology_cost = -0.03
+			tolerance_own = 1
+			prestige = 0.3
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.25
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			advisor_cost = -0.08
+			technology_cost = -0.05
+			tolerance_own = 1.5
+			prestige = 0.5
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_lviv_old_town = {
+	# province it starts in
+	start = 2961
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1356.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+			local_unrest = -1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.02
+			tolerance_heretic = 0.5
+			improve_relation_modifier = 0.05
+			prestige = 0.1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+			local_unrest = -1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.04
+			tolerance_heretic = 0.75
+			improve_relation_modifier = 0.08
+			prestige = 0.2
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+			local_unrest = -2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.06
+			tolerance_heretic = 1
+			improve_relation_modifier = 0.12
+			prestige = 0.3
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.2
+			local_unrest = -2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.10
+			tolerance_heretic = 1.5
+			improve_relation_modifier = 0.15
+			prestige = 0.4
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_uppsala_cathedral = {
+	# province it starts in
+	start = 1
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1435.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			tolerance_own = 0.5
+			church_loyalty_modifier = 0.05
+			prestige = 0.1
+			stability_cost_modifier = -0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			tolerance_own = 0.75
+			church_loyalty_modifier = 0.08
+			prestige = 0.2
+			stability_cost_modifier = -0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			tolerance_own = 1
+			church_loyalty_modifier = 0.12
+			prestige = 0.3
+			stability_cost_modifier = -0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			tolerance_own = 1.5
+			church_loyalty_modifier = 0.15
+			prestige = 0.5
+			stability_cost_modifier = -0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_nidaros_cathedral = {
+	# province it starts in
+	start = 20
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1300.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			religious_unity = 0.05
+			tolerance_heretic = 0.5
+			prestige = 0.1
+			stability_cost_modifier = -0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			religious_unity = 0.08
+			tolerance_heretic = 0.75
+			prestige = 0.2
+			stability_cost_modifier = -0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			religious_unity = 0.12
+			tolerance_heretic = 1
+			prestige = 0.3
+			stability_cost_modifier = -0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			religious_unity = 0.15
+			tolerance_heretic = 1.5
+			prestige = 0.5
+			stability_cost_modifier = -0.06
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_kalmar_castle = {
+	# province it starts in
+	start = 3
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1397.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.1
+			local_garrison_size = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			land_morale = 0.02
+			army_tradition = 0.1
+			naval_morale = 0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.2
+			local_garrison_size = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			land_morale = 0.03
+			army_tradition = 0.2
+			naval_morale = 0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.3
+			local_garrison_size = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			land_morale = 0.05
+			army_tradition = 0.3
+			naval_morale = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.5
+			local_garrison_size = 0.3
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			land_morale = 0.07
+			army_tradition = 0.45
+			naval_morale = 0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_turku_castle = {
+	# province it starts in
+	start = 28
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1280.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.03
+			naval_forcelimit_modifier = 0.05
+			trade_efficiency = 0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.05
+			naval_forcelimit_modifier = 0.08
+			trade_efficiency = 0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.3
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.07
+			naval_forcelimit_modifier = 0.12
+			trade_efficiency = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.45
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.1
+			naval_forcelimit_modifier = 0.15
+			trade_efficiency = 0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_brno_spilberk = {
+	# province it starts in
+	start = 265
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1270.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.1
+			local_unrest = -1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			garrison_size = 0.05
+			land_morale = 0.02
+			stability_cost_modifier = -0.01
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.2
+			local_unrest = -1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			garrison_size = 0.1
+			land_morale = 0.03
+			stability_cost_modifier = -0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.3
+			local_unrest = -1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			garrison_size = 0.15
+			land_morale = 0.05
+			stability_cost_modifier = -0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.5
+			local_unrest = -2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			garrison_size = 0.25
+			land_morale = 0.07
+			stability_cost_modifier = -0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_nuremberg_castle = {
+	# province it starts in
+	start = 67
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1050.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.1
+			land_morale = 0.02
+			advisor_cost = -0.02
+			improve_relation_modifier = 0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.2
+			land_morale = 0.03
+			advisor_cost = -0.03
+			improve_relation_modifier = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.3
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.3
+			land_morale = 0.05
+			advisor_cost = -0.05
+			improve_relation_modifier = 0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.45
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.5
+			land_morale = 0.07
+			advisor_cost = -0.07
+			improve_relation_modifier = 0.1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_lubeck_holstentor = {
+	# province it starts in
+	start = 45
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1464.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 5
+			trade_value_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.03
+			global_trade_power = 0.02
+			global_sailors_modifier = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 10
+			trade_value_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.05
+			global_trade_power = 0.03
+			global_sailors_modifier = 0.08
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 15
+			trade_value_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.08
+			global_trade_power = 0.05
+			global_sailors_modifier = 0.12
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 25
+			trade_value_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.12
+			global_trade_power = 0.08
+			global_sailors_modifier = 0.15
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_pozsony_st_martin = {
+	# province it starts in
+	start = 1772
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1452.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.1
+			stability_cost_modifier = -0.02
+			tolerance_own = 0.5
+			improve_relation_modifier = 0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.2
+			stability_cost_modifier = -0.03
+			tolerance_own = 0.75
+			improve_relation_modifier = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.3
+			stability_cost_modifier = -0.05
+			tolerance_own = 1
+			improve_relation_modifier = 0.08
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.5
+			stability_cost_modifier = -0.07
+			tolerance_own = 1.5
+			improve_relation_modifier = 0.1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_bukhara_kalan = {
+	# province it starts in
+	start = 442
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1127.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+			province_trade_power_value = 5
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.001
+			tolerance_own = 0.5
+			trade_efficiency = 0.02
+			prestige = 0.1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+			province_trade_power_value = 10
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.0015
+			tolerance_own = 0.75
+			trade_efficiency = 0.03
+			prestige = 0.2
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+			province_trade_power_value = 15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.002
+			tolerance_own = 1
+			trade_efficiency = 0.05
+			prestige = 0.3
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.2
+			province_trade_power_value = 20
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.003
+			tolerance_own = 1.5
+			trade_efficiency = 0.08
+			prestige = 0.5
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_herat_friday_mosque = {
+	# province it starts in
+	start = 446
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1200.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.001
+			tolerance_heretic = 0.5
+			prestige = 0.1
+			stability_cost_modifier = -0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.0015
+			tolerance_heretic = 0.75
+			prestige = 0.2
+			stability_cost_modifier = -0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.002
+			tolerance_heretic = 1
+			prestige = 0.3
+			stability_cost_modifier = -0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.25
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.003
+			tolerance_heretic = 1.5
+			prestige = 0.5
+			stability_cost_modifier = -0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_merv_caravanserai = {
+	# province it starts in
+	start = 445
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1200.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 5
+			trade_value_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.03
+			caravan_power = 0.05
+			global_trade_power = 0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 10
+			trade_value_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.05
+			caravan_power = 0.08
+			global_trade_power = 0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 15
+			trade_value_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.08
+			caravan_power = 0.12
+			global_trade_power = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 25
+			trade_value_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.11
+			caravan_power = 0.15
+			global_trade_power = 0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_astrakhan_volga_port = {
+	# province it starts in
+	start = 464
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1450.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 5
+			trade_value_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.03
+			global_trade_power = 0.02
+			caravan_power = 0.05
+			global_sailors_modifier = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 10
+			trade_value_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.05
+			global_trade_power = 0.03
+			caravan_power = 0.08
+			global_sailors_modifier = 0.08
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 15
+			trade_value_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.08
+			global_trade_power = 0.05
+			caravan_power = 0.12
+			global_sailors_modifier = 0.12
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 25
+			trade_value_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.11
+			global_trade_power = 0.07
+			caravan_power = 0.15
+			global_sailors_modifier = 0.15
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_sofala_port = {
+	# province it starts in
+	start = 1186
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1300.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 5
+			trade_value_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.03
+			global_trade_power = 0.02
+			trade_steering = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 10
+			trade_value_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.05
+			global_trade_power = 0.03
+			trade_steering = 0.08
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 15
+			trade_value_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.08
+			global_trade_power = 0.05
+			trade_steering = 0.12
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 25
+			trade_value_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.11
+			global_trade_power = 0.07
+			trade_steering = 0.15
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_ife_sacred_city = {
+	# province it starts in
+	start = 1146
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1100.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.1
+			tolerance_own = 0.5
+			religious_unity = 0.05
+			culture_conversion_cost = -0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.2
+			tolerance_own = 0.75
+			religious_unity = 0.08
+			culture_conversion_cost = -0.04
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.3
+			tolerance_own = 1
+			religious_unity = 0.12
+			culture_conversion_cost = -0.06
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.5
+			tolerance_own = 1.5
+			religious_unity = 0.15
+			culture_conversion_cost = -0.08
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_gao_askia_tomb = {
+	# province it starts in
+	start = 1133
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1495.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.001
+			tolerance_own = 0.5
+			global_tax_modifier = 0.02
+			prestige = 0.1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.0015
+			tolerance_own = 0.75
+			global_tax_modifier = 0.03
+			prestige = 0.2
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.002
+			tolerance_own = 1
+			global_tax_modifier = 0.04
+			prestige = 0.3
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.25
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.003
+			tolerance_own = 1.5
+			global_tax_modifier = 0.05
+			prestige = 0.5
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_mombasa_jesus_fort = {
+	# province it starts in
+	start = 1202
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1593.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.1
+			local_hostile_attrition = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.02
+			naval_forcelimit_modifier = 0.05
+			trade_efficiency = 0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.2
+			local_hostile_attrition = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.03
+			naval_forcelimit_modifier = 0.08
+			trade_efficiency = 0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.3
+			local_hostile_attrition = 0.3
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.05
+			naval_forcelimit_modifier = 0.12
+			trade_efficiency = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.5
+			local_hostile_attrition = 0.5
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.07
+			naval_forcelimit_modifier = 0.15
+			trade_efficiency = 0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_hanoi_temple_literature = {
+	# province it starts in
+	start = 613
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1070.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			technology_cost = -0.02
+			advisor_cost = -0.02
+			stability_cost_modifier = -0.02
+			prestige = 0.1
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			technology_cost = -0.03
+			advisor_cost = -0.03
+			stability_cost_modifier = -0.03
+			prestige = 0.2
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			technology_cost = -0.05
+			advisor_cost = -0.05
+			stability_cost_modifier = -0.05
+			prestige = 0.3
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.25
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			technology_cost = -0.07
+			advisor_cost = -0.07
+			stability_cost_modifier = -0.07
+			prestige = 0.5
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_sukhothai_wat = {
+	# province it starts in
+	start = 601
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1292.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			tolerance_own = 0.5
+			religious_unity = 0.05
+			prestige = 0.1
+			stability_cost_modifier = -0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			tolerance_own = 0.75
+			religious_unity = 0.08
+			prestige = 0.2
+			stability_cost_modifier = -0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			tolerance_own = 1
+			religious_unity = 0.12
+			prestige = 0.3
+			stability_cost_modifier = -0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			tolerance_own = 1.5
+			religious_unity = 0.15
+			prestige = 0.5
+			stability_cost_modifier = -0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_suwon_hwaseong = {
+	# province it starts in
+	start = 4230
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1796.01.01
+
+	#time to build
+	time = {
+		months = 180
+	}
+
+	#how much to build one
+	build_cost = 750
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.1
+			local_tax_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			garrison_size = 0.05
+			land_morale = 0.02
+			stability_cost_modifier = -0.01
+			governing_capacity_modifier = 0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.2
+			local_tax_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			garrison_size = 0.1
+			land_morale = 0.03
+			stability_cost_modifier = -0.02
+			governing_capacity_modifier = 0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.3
+			local_tax_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			garrison_size = 0.15
+			land_morale = 0.05
+			stability_cost_modifier = -0.03
+			governing_capacity_modifier = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.5
+			local_tax_modifier = 0.25
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			garrison_size = 0.25
+			land_morale = 0.07
+			stability_cost_modifier = -0.05
+			governing_capacity_modifier = 0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_quanzhou_qingjing_mosque = {
+	# province it starts in
+	start = 1829
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1009.01.01
+
+	#time to build
+	time = {
+		months = 180
+	}
+
+	#how much to build one
+	build_cost = 750
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 5
+			trade_value_modifier = 0.05
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.03
+			global_trade_power = 0.02
+			tolerance_heretic = 0.5
+			global_sailors_modifier = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 10
+			trade_value_modifier = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.05
+			global_trade_power = 0.03
+			tolerance_heretic = 0.75
+			global_sailors_modifier = 0.08
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 15
+			trade_value_modifier = 0.15
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.08
+			global_trade_power = 0.05
+			tolerance_heretic = 1
+			global_sailors_modifier = 0.12
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			province_trade_power_value = 25
+			trade_value_modifier = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			trade_efficiency = 0.12
+			global_trade_power = 0.08
+			tolerance_heretic = 1.5
+			global_sailors_modifier = 0.15
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_cuzco_coricancha = {
+	# province it starts in
+	start = 808
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1438.01.01
+
+	#time to build
+	time = {
+		months = 180
+	}
+
+	#how much to build one
+	build_cost = 750
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+			local_defensiveness = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.1
+			stability_cost_modifier = -0.02
+			legitimacy = 0.5
+			development_cost = -0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+			local_defensiveness = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.2
+			stability_cost_modifier = -0.03
+			legitimacy = 1
+			development_cost = -0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+			local_defensiveness = 0.3
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.3
+			stability_cost_modifier = -0.05
+			legitimacy = 1.5
+			development_cost = -0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.25
+			local_defensiveness = 0.45
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			prestige = 0.5
+			stability_cost_modifier = -0.07
+			legitimacy = 2
+			development_cost = -0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_cholula_great_pyramid = {
+	# province it starts in
+	start = 2644
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 900.01.01
+
+	#time to build
+	time = {
+		months = 120
+	}
+
+	#how much to build one
+	build_cost = 500
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.05
+			local_unrest = -1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.001
+			tolerance_own = 0.5
+			prestige = 0.1
+			religious_unity = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.1
+			local_unrest = -1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.0015
+			tolerance_own = 0.75
+			prestige = 0.2
+			religious_unity = 0.08
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.15
+			local_unrest = -2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.002
+			tolerance_own = 1
+			prestige = 0.3
+			religious_unity = 0.12
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_tax_modifier = 0.2
+			local_unrest = -2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			monthly_piety_accelerator = 0.003
+			tolerance_own = 1.5
+			prestige = 0.5
+			religious_unity = 0.15
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+
+eu4r_havana_morro = {
+	# province it starts in
+	start = 484
+
+	# date built in real life (so anything built during game time will be there if you start a game after that date)
+	date = 1589.01.01
+
+	#time to build
+	time = {
+		months = 180
+	}
+
+	#how much to build one
+	build_cost = 750
+
+	#can we move it?
+	can_be_moved = no
+
+	#time to move the project one unit of distance, in days
+	move_days_per_unit_distance = 1
+
+	#tier that the project starts at when first placed in the game
+	starting_tier = 0
+
+	#project type
+	type = monument
+
+	#can we build it?
+	build_trigger = {
+	}
+
+	#what to do when it's built
+	on_built = {
+	}
+
+	#what to do when it's destroyed
+	on_destroyed = {
+	}
+
+	#can our country use it?
+	can_use_modifiers_trigger = {
+	}
+
+	#can our country upgrade it?
+	can_upgrade_trigger = {
+	}
+
+	#can our country keep it or is it destroyed when we get hold of it?
+	keep_trigger = {
+	}
+
+	#tier data
+	tier_0 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 0
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 0
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.1
+			local_hostile_attrition = 0.1
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.02
+			naval_forcelimit_modifier = 0.05
+			trade_efficiency = 0.02
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 120
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 1000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.2
+			local_hostile_attrition = 0.2
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.03
+			naval_forcelimit_modifier = 0.08
+			trade_efficiency = 0.03
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_2 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 240
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 2500
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.3
+			local_hostile_attrition = 0.3
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.05
+			naval_forcelimit_modifier = 0.12
+			trade_efficiency = 0.05
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+	tier_3 = {
+		#time to upgrade to this level
+		upgrade_time = {
+			months = 480
+		}
+
+		#cost to upgrade to this level
+		cost_to_upgrade = {
+			factor = 5000
+		}
+
+		#what modifiers are added to the province when we have this project here on this tier
+		province_modifiers = {
+			local_defensiveness = 0.5
+			local_hostile_attrition = 0.5
+		}
+
+		#what modifiers are added to the provinces in the map area when we have this project here on this tier
+		area_modifier = {
+		}
+
+		#what modifiers are added to the country when we have this project here on this tier
+		country_modifiers = {
+			naval_morale = 0.07
+			naval_forcelimit_modifier = 0.15
+			trade_efficiency = 0.07
+		}
+
+		#what effects happen when this tier is achieved
+		on_upgraded = {
+		}
+	}
+}
+

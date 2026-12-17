@@ -1,0 +1,706 @@
+# EventRework - 波兰风味事件
+# namespace: event_rework_pol
+namespace = event_rework_pol
+
+# 事件链 1/2：维斯瓦河谷物贸易
+country_event = {
+	id = event_rework_pol.1
+	title = event_rework_pol.1.title
+	desc = event_rework_pol.1.desc
+	picture = TRADE_GOODS_FURS_FISH_AND_SALT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_year = 1500
+		owns_core_province = 43
+	}
+	mean_time_to_happen = {
+		months = 96
+		modifier = {
+			factor = 0.9
+			treasury = 800
+		}
+	}
+
+	option = {
+		name = event_rework_pol.1.a
+		add_treasury = -100
+		43 = {
+			add_province_modifier = {
+				name = er_pol_royal_granary
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_pol.2
+			days = 180
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_pol.1.b
+		add_treasury = 150
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_pol_gdansk_privilege
+			duration = 7300
+		}
+		country_event = {
+			id = event_rework_pol.2
+			days = 210
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pol.1.c
+		add_treasury = -50
+		add_mercantilism = 3
+		add_stability = -1
+		add_country_modifier = {
+			name = er_pol_vistula_grain_trade
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 事件链 2/2：但泽的秤与刀
+country_event = {
+	id = event_rework_pol.2
+	title = event_rework_pol.2.title
+	desc = event_rework_pol.2.desc
+	picture = BURGHER_ESTATE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_pol.2.a
+		add_treasury = -50
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_pol_gdansk_submission
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_pol.2.b
+		add_treasury = 100
+		add_stability = 1
+		add_country_modifier = {
+			name = er_pol_gdansk_privilege
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_pol.2.c
+		add_treasury = -100
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_pol_secondary_port
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 克拉科夫雅盖隆大学与天文星表
+country_event = {
+	id = event_rework_pol.3
+	title = event_rework_pol.3.title
+	desc = event_rework_pol.3.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_year = 1510
+		owns_core_province = 262
+	}
+	mean_time_to_happen = {
+		months = 108
+	}
+
+	option = {
+		name = event_rework_pol.3.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_prestige = 10
+		add_country_modifier = {
+			name = er_pol_jagiellonian_university
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_pol.3.b
+		add_stability = 1
+		add_adm_power = 25
+		add_prestige = -5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_pol.3.c
+		add_treasury = -50
+		add_dip_power = 50
+		add_adm_power = 50
+		add_prestige = 5
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 施拉赫塔自由权与瑟姆议会
+country_event = {
+	id = event_rework_pol.4
+	title = event_rework_pol.4.title
+	desc = event_rework_pol.4.desc
+	picture = SEJM_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_year = 1505
+		owns_core_province = 257
+	}
+	mean_time_to_happen = {
+		months = 114
+	}
+
+	option = {
+		name = event_rework_pol.4.a
+		add_treasury = 150
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_pol_golden_liberty
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pol.4.b
+		add_treasury = 100
+		add_mil_power = 50
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_pol.4.c
+		add_treasury = -50
+		add_stability = 1
+		add_prestige = 10
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_pol_sarmatism
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# 翼骑兵与马政改革
+country_event = {
+	id = event_rework_pol.5
+	title = event_rework_pol.5.title
+	desc = event_rework_pol.5.desc
+	picture = HUSSARS_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_year = 1520
+		owns_core_province = 262
+	}
+	mean_time_to_happen = {
+		months = 120
+	}
+
+	option = {
+		name = event_rework_pol.5.a
+		add_treasury = -200
+		add_army_tradition = 15
+		add_country_modifier = {
+			name = er_pol_hussar_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_pol.5.b
+		add_treasury = -100
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_pol_infantry_reform
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_pol.5.c
+		add_treasury = -100
+		add_manpower = 5
+		add_country_modifier = {
+			name = er_pol_horse_breeding
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 维利奇卡盐矿王室专营
+country_event = {
+	id = event_rework_pol.6
+	title = event_rework_pol.6.title
+	desc = event_rework_pol.6.desc
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_year = 1500
+		owns_core_province = 262
+	}
+	mean_time_to_happen = {
+		months = 126
+	}
+
+	option = {
+		name = event_rework_pol.6.a
+		add_treasury = 150
+		add_stability = -1
+		262 = {
+			add_province_modifier = {
+				name = er_pol_wieliczka_salt
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pol.6.b
+		add_treasury = -50
+		add_stability = 1
+		add_manpower = 3
+		262 = {
+			add_base_production = 1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pol.6.c
+		add_treasury = 100
+		add_mercantilism = 3
+		add_corruption = 2
+		262 = {
+			add_province_modifier = {
+				name = er_pol_wieliczka_salt
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 事件链四 1/2：大洪水之后
+country_event = {
+	id = event_rework_pol.7
+	title = event_rework_pol.7.title
+	desc = event_rework_pol.7.desc
+	picture = BATTLE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_year = 1655
+		NOT = { is_year = 1700 }
+		owns_core_province = 257
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_pol.7.a
+		add_treasury = -150
+		add_army_tradition = 5
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_pol_flood_rebuild
+			duration = 7300
+		}
+		country_event = {
+			id = event_rework_pol.8
+			days = 300
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_pol.7.b
+		add_treasury = -100
+		add_stability = 1
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_pol_flood_rebuild
+			duration = 7300
+		}
+		country_event = {
+			id = event_rework_pol.8
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pol.7.c
+		add_treasury = 100
+		add_dip_power = 50
+		add_corruption = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 事件链四 2/2：自由否决
+country_event = {
+	id = event_rework_pol.8
+	title = event_rework_pol.8.title
+	desc = event_rework_pol.8.desc
+	picture = SEJM_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_pol.8.a
+		add_stability = -1
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_pol_reform_sejm
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pol.8.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_pol_noble_republic
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_pol.8.c
+		add_treasury = -50
+		add_mil_power = 25
+		add_corruption = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 维也纳之围与翼骑兵
+country_event = {
+	id = event_rework_pol.9
+	title = event_rework_pol.9.title
+	desc = event_rework_pol.9.desc
+	picture = HUSSARS_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_year = 1683
+		NOT = { is_year = 1720 }
+		owns_core_province = 262
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_pol.9.a
+		add_treasury = -150
+		add_manpower = -3
+		add_prestige = 20
+		add_army_tradition = 10
+		add_country_modifier = {
+			name = er_pol_hussar_glory
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_pol.9.b
+		add_treasury = 50
+		add_stability = 1
+		add_prestige = -5
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_pol.9.c
+		add_treasury = 100
+		add_dip_power = 50
+		add_prestige = -10
+		add_corruption = 1
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 萨尔马提亚文化风尚
+country_event = {
+	id = event_rework_pol.10
+	title = event_rework_pol.10.title
+	desc = event_rework_pol.10.desc
+	picture = CULTURE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_year = 1700
+		NOT = { is_year = 1790 }
+		owns_core_province = 257
+	}
+	mean_time_to_happen = {
+		months = 96
+	}
+
+	option = {
+		name = event_rework_pol.10.a
+		add_treasury = -50
+		add_prestige = 10
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_pol_sarmatian_manor
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_pol.10.b
+		add_treasury = 50
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_pol_practical_learning
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pol.10.c
+		add_stability = 1
+		add_prestige = 5
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 事件链五 1/2：国民教育委员会
+country_event = {
+	id = event_rework_pol.11
+	title = event_rework_pol.11.title
+	desc = event_rework_pol.11.desc
+	picture = UNIVERSITY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = POL
+		is_year = 1773
+		owns_core_province = 257
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_pol.11.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_pol_education_commission
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_pol.12
+			days = 400
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_pol.11.b
+		add_stability = 1
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		country_event = {
+			id = event_rework_pol.12
+			days = 480
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_pol.11.c
+		add_treasury = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 事件链五 2/2：五月三日宪法
+country_event = {
+	id = event_rework_pol.12
+	title = event_rework_pol.12.title
+	desc = event_rework_pol.12.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_pol.12.a
+		add_treasury = 100
+		add_adm_power = 50
+		add_prestige = 10
+		add_stability = -2
+		add_country_modifier = {
+			name = er_pol_may_constitution
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_pol.12.b
+		add_stability = 1
+		add_prestige = -10
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_pol_noble_republic
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_pol.12.c
+		add_treasury = 50
+		add_dip_power = 50
+		add_prestige = -15
+		ai_chance = {
+			factor = 25
+		}
+	}
+}

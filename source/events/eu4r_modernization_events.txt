@@ -1,0 +1,358 @@
+# EU4 Rework - 国家现代化改革面板事件链
+# 命名空间：eu4r_modernization
+namespace = eu4r_modernization
+
+# ===========================================================================
+# 1. 清丈田亩 · 均平赋役
+# ===========================================================================
+country_event = {
+	id = eu4r_modernization.1
+	title = eu4r_modernization.1.t
+	desc = eu4r_modernization.1.desc
+	picture = FARMING_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.1.a
+		ai_chance = { factor = 45 }
+		add_stability = -1
+		set_country_flag = eu4r_md_census_radical
+		country_event = { id = eu4r_modernization.6 days = 545 }
+	}
+	option = {
+		name = eu4r_modernization.1.b
+		ai_chance = { factor = 55 }
+		add_adm_power = -25
+		set_country_flag = eu4r_md_census_gradual
+		country_event = { id = eu4r_modernization.6 days = 730 }
+	}
+}
+
+country_event = {
+	id = eu4r_modernization.6
+	title = eu4r_modernization.6.t
+	desc = eu4r_modernization.6.desc
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.6.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = { has_country_flag = eu4r_md_census_radical }
+			add_stability = -1
+		}
+		else = {
+			add_corruption = 0.25
+		}
+		clr_country_flag = eu4r_md_census_active
+		clr_country_flag = eu4r_md_census_radical
+		clr_country_flag = eu4r_md_census_gradual
+		set_country_flag = eu4r_md_census_done
+		remove_country_modifier = eu4r_md_census_interim
+		add_country_modifier = {
+			name = eu4r_md_census_legacy
+			duration = -1
+		}
+	}
+	option = {
+		name = eu4r_modernization.6.b
+		ai_chance = { factor = 50 }
+		add_stability = 1
+		clr_country_flag = eu4r_md_census_active
+		clr_country_flag = eu4r_md_census_radical
+		clr_country_flag = eu4r_md_census_gradual
+		set_country_flag = eu4r_md_census_done
+		remove_country_modifier = eu4r_md_census_interim
+		add_country_modifier = {
+			name = eu4r_md_census_compromise
+			duration = -1
+		}
+	}
+}
+
+# ===========================================================================
+# 2. 兴办官学 · 译介实学
+# ===========================================================================
+country_event = {
+	id = eu4r_modernization.2
+	title = eu4r_modernization.2.t
+	desc = eu4r_modernization.2.desc
+	picture = UNIVERSITY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.2.a
+		ai_chance = { factor = 45 }
+		add_treasury = -25
+		set_country_flag = eu4r_md_academy_radical
+		country_event = { id = eu4r_modernization.7 days = 545 }
+	}
+	option = {
+		name = eu4r_modernization.2.b
+		ai_chance = { factor = 55 }
+		add_adm_power = -25
+		set_country_flag = eu4r_md_academy_gradual
+		country_event = { id = eu4r_modernization.7 days = 730 }
+	}
+}
+
+country_event = {
+	id = eu4r_modernization.7
+	title = eu4r_modernization.7.t
+	desc = eu4r_modernization.7.desc
+	picture = UNIVERSITY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.7.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = { has_country_flag = eu4r_md_academy_radical }
+			add_stability = -1
+		}
+		else = {
+			add_corruption = 0.25
+		}
+		clr_country_flag = eu4r_md_academy_active
+		clr_country_flag = eu4r_md_academy_radical
+		clr_country_flag = eu4r_md_academy_gradual
+		set_country_flag = eu4r_md_academy_done
+		remove_country_modifier = eu4r_md_academy_interim
+		add_country_modifier = {
+			name = eu4r_md_academy_legacy
+			duration = -1
+		}
+	}
+	option = {
+		name = eu4r_modernization.7.b
+		ai_chance = { factor = 50 }
+		add_stability = 1
+		clr_country_flag = eu4r_md_academy_active
+		clr_country_flag = eu4r_md_academy_radical
+		clr_country_flag = eu4r_md_academy_gradual
+		set_country_flag = eu4r_md_academy_done
+		remove_country_modifier = eu4r_md_academy_interim
+		add_country_modifier = {
+			name = eu4r_md_academy_compromise
+			duration = -1
+		}
+	}
+}
+
+# ===========================================================================
+# 3. 整顿币制 · 设立官钱局
+# ===========================================================================
+country_event = {
+	id = eu4r_modernization.3
+	title = eu4r_modernization.3.t
+	desc = eu4r_modernization.3.desc
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.3.a
+		ai_chance = { factor = 45 }
+		add_stability = -1
+		set_country_flag = eu4r_md_currency_radical
+		country_event = { id = eu4r_modernization.8 days = 545 }
+	}
+	option = {
+		name = eu4r_modernization.3.b
+		ai_chance = { factor = 55 }
+		add_corruption = 0.25
+		set_country_flag = eu4r_md_currency_gradual
+		country_event = { id = eu4r_modernization.8 days = 730 }
+	}
+}
+
+country_event = {
+	id = eu4r_modernization.8
+	title = eu4r_modernization.8.t
+	desc = eu4r_modernization.8.desc
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.8.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = { has_country_flag = eu4r_md_currency_radical }
+			add_stability = -1
+		}
+		else = {
+			add_corruption = 0.25
+		}
+		clr_country_flag = eu4r_md_currency_active
+		clr_country_flag = eu4r_md_currency_radical
+		clr_country_flag = eu4r_md_currency_gradual
+		set_country_flag = eu4r_md_currency_done
+		remove_country_modifier = eu4r_md_currency_interim
+		add_country_modifier = {
+			name = eu4r_md_currency_legacy
+			duration = -1
+		}
+	}
+	option = {
+		name = eu4r_modernization.8.b
+		ai_chance = { factor = 50 }
+		add_stability = 1
+		clr_country_flag = eu4r_md_currency_active
+		clr_country_flag = eu4r_md_currency_radical
+		clr_country_flag = eu4r_md_currency_gradual
+		set_country_flag = eu4r_md_currency_done
+		remove_country_modifier = eu4r_md_currency_interim
+		add_country_modifier = {
+			name = eu4r_md_currency_compromise
+			duration = -1
+		}
+	}
+}
+
+# ===========================================================================
+# 4. 设立军工局 · 统一制式
+# ===========================================================================
+country_event = {
+	id = eu4r_modernization.4
+	title = eu4r_modernization.4.t
+	desc = eu4r_modernization.4.desc
+	picture = LAND_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.4.a
+		ai_chance = { factor = 45 }
+		add_mil_power = -25
+		set_country_flag = eu4r_md_arsenal_radical
+		country_event = { id = eu4r_modernization.9 days = 545 }
+	}
+	option = {
+		name = eu4r_modernization.4.b
+		ai_chance = { factor = 55 }
+		add_treasury = -25
+		set_country_flag = eu4r_md_arsenal_gradual
+		country_event = { id = eu4r_modernization.9 days = 730 }
+	}
+}
+
+country_event = {
+	id = eu4r_modernization.9
+	title = eu4r_modernization.9.t
+	desc = eu4r_modernization.9.desc
+	picture = LAND_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.9.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = { has_country_flag = eu4r_md_arsenal_radical }
+			add_stability = -1
+		}
+		else = {
+			add_corruption = 0.25
+		}
+		clr_country_flag = eu4r_md_arsenal_active
+		clr_country_flag = eu4r_md_arsenal_radical
+		clr_country_flag = eu4r_md_arsenal_gradual
+		set_country_flag = eu4r_md_arsenal_done
+		remove_country_modifier = eu4r_md_arsenal_interim
+		add_country_modifier = {
+			name = eu4r_md_arsenal_legacy
+			duration = -1
+		}
+	}
+	option = {
+		name = eu4r_modernization.9.b
+		ai_chance = { factor = 50 }
+		add_stability = 1
+		clr_country_flag = eu4r_md_arsenal_active
+		clr_country_flag = eu4r_md_arsenal_radical
+		clr_country_flag = eu4r_md_arsenal_gradual
+		set_country_flag = eu4r_md_arsenal_done
+		remove_country_modifier = eu4r_md_arsenal_interim
+		add_country_modifier = {
+			name = eu4r_md_arsenal_compromise
+			duration = -1
+		}
+	}
+}
+
+# ===========================================================================
+# 5. 整饬吏治 · 考成问责
+# ===========================================================================
+country_event = {
+	id = eu4r_modernization.5
+	title = eu4r_modernization.5.t
+	desc = eu4r_modernization.5.desc
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.5.a
+		ai_chance = { factor = 45 }
+		add_stability = -1
+		set_country_flag = eu4r_md_admin_radical
+		country_event = { id = eu4r_modernization.10 days = 545 }
+	}
+	option = {
+		name = eu4r_modernization.5.b
+		ai_chance = { factor = 55 }
+		add_adm_power = -25
+		set_country_flag = eu4r_md_admin_gradual
+		country_event = { id = eu4r_modernization.10 days = 730 }
+	}
+}
+
+country_event = {
+	id = eu4r_modernization.10
+	title = eu4r_modernization.10.t
+	desc = eu4r_modernization.10.desc
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_modernization.10.a
+		ai_chance = { factor = 50 }
+		if = {
+			limit = { has_country_flag = eu4r_md_admin_radical }
+			add_stability = -1
+		}
+		else = {
+			add_corruption = 0.25
+		}
+		clr_country_flag = eu4r_md_admin_active
+		clr_country_flag = eu4r_md_admin_radical
+		clr_country_flag = eu4r_md_admin_gradual
+		set_country_flag = eu4r_md_admin_done
+		remove_country_modifier = eu4r_md_admin_interim
+		add_country_modifier = {
+			name = eu4r_md_admin_legacy
+			duration = -1
+		}
+	}
+	option = {
+		name = eu4r_modernization.10.b
+		ai_chance = { factor = 50 }
+		add_stability = 1
+		clr_country_flag = eu4r_md_admin_active
+		clr_country_flag = eu4r_md_admin_radical
+		clr_country_flag = eu4r_md_admin_gradual
+		set_country_flag = eu4r_md_admin_done
+		remove_country_modifier = eu4r_md_admin_interim
+		add_country_modifier = {
+			name = eu4r_md_admin_compromise
+			duration = -1
+		}
+	}
+}

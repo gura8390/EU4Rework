@@ -1,0 +1,831 @@
+namespace = event_rework_nap
+
+# EventRework - 那不勒斯/两西西里（NAP/TTS）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 2 组事件链
+# 已核实省份：121 那不勒斯、125 巴勒莫、122 阿普利亚
+
+# ===== 地理大发现时代 1/3：男爵的请愿与叛乱（事件链一 1/2） =====
+country_event = {
+	id = event_rework_nap.1
+	title = event_rework_nap.1.title
+	desc = event_rework_nap.1.desc
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1444
+		NOT = { is_year = 1490 }
+		owns_core_province = 121
+	}
+	mean_time_to_happen = {
+		months = 42
+	}
+
+	option = {
+		name = event_rework_nap.1.a
+		add_mil_power = 50
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_nap_crown_army_asserted
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_nap.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.1.b
+		add_treasury = -75
+		add_dip_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_nap_baronial_accord
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_nap.2
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_nap.1.c
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 15
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_nap_appeasement
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：王权整顿与总督巡查（事件链一 2/2） =====
+country_event = {
+	id = event_rework_nap.2
+	title = event_rework_nap.2.title
+	desc = event_rework_nap.2.desc
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_nap.2.a
+		add_treasury = 150
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_nap_royal_treasury
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.2.b
+		add_mil_power = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_nap_royal_justice
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_nap.2.c
+		add_treasury = 200
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_nap_feudal_contract
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：那不勒斯大学与人文主义法学 =====
+country_event = {
+	id = event_rework_nap.3
+	title = event_rework_nap.3.title
+	desc = event_rework_nap.3.desc
+	picture = UNIVERSITY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1460
+		NOT = { is_year = 1530 }
+		owns_core_province = 121
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_nap.3.a
+		add_treasury = -75
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_nap_humanist_law
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.3.b
+		add_dip_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_nap_humanist_chancery
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_nap.3.c
+		add_treasury = 75
+		add_mil_power = 25
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_nap_scholastic_campus
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：阿马尔菲海法与西西里谷物航运 =====
+country_event = {
+	id = event_rework_nap.4
+	title = event_rework_nap.4.title
+	desc = event_rework_nap.4.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1530
+		NOT = { is_year = 1600 }
+		OR = {
+			owns_core_province = 121
+			owns_core_province = 125
+		}
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_nap.4.a
+		add_treasury = -50
+		add_dip_power = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_nap_amalfi_code
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_nap.4.b
+		add_treasury = -75
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_nap_grain_shipping
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.4.c
+		add_treasury = 100
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_nap_grain_excise
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：反海盗地中海舰队 =====
+country_event = {
+	id = event_rework_nap.5
+	title = event_rework_nap.5.title
+	desc = event_rework_nap.5.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1540
+		NOT = { is_year = 1605 }
+		OR = {
+			owns_core_province = 121
+			owns_core_province = 125
+		}
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_nap.5.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_nap_galley_fleet
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_nap.5.b
+		add_treasury = -50
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_nap_coastal_league
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_nap.5.c
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_nap_privateers
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：南方丝绸工坊与王国工场 =====
+country_event = {
+	id = event_rework_nap.6
+	title = event_rework_nap.6.title
+	desc = event_rework_nap.6.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1540
+		NOT = { is_year = 1605 }
+		OR = {
+			owns_core_province = 121
+			owns_core_province = 122
+		}
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_nap.6.a
+		add_treasury = -75
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_nap_silk_workshops
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.6.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_nap_guild_monopoly
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_nap.6.c
+		add_treasury = 100
+		add_mercantilism = 5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_nap_royal_silk_manufactory
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：马萨尼埃洛起义与渔市税 =====
+country_event = {
+	id = event_rework_nap.7
+	title = event_rework_nap.7.title
+	desc = event_rework_nap.7.desc
+	picture = CIVIL_WAR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1640
+		NOT = { is_year = 1675 }
+		owns_core_province = 121
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_nap.7.a
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_nap_tax_concession
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.7.b
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_stability = -2
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_nap_revolt_crushed
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_nap.7.c
+		add_stability = 1
+		add_mil_power = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_nap_civic_militia
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：维苏威火山与灰烬下的重建 =====
+country_event = {
+	id = event_rework_nap.8
+	title = event_rework_nap.8.title
+	desc = event_rework_nap.8.desc
+	picture = CITY_VIEW_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1631
+		NOT = { is_year = 1675 }
+		owns_core_province = 121
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_nap.8.a
+		add_treasury = -100
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_nap_vesuvius_relief
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.8.b
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_nap_ash_estates
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_nap.8.c
+		add_treasury = -75
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_nap_reconstruction_board
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：那不勒斯乐派与歌剧院 =====
+country_event = {
+	id = event_rework_nap.9
+	title = event_rework_nap.9.title
+	desc = event_rework_nap.9.desc
+	picture = THEATRE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1650
+		NOT = { is_year = 1705 }
+		owns_core_province = 121
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_nap.9.a
+		add_treasury = -75
+		add_prestige = 10
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_nap_conservatories
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.9.b
+		add_treasury = -100
+		add_prestige = 5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_nap_royal_theatre
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_nap.9.c
+		add_treasury = 100
+		add_prestige = -5
+		add_country_modifier = {
+			name = er_nap_plain_budget
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：庞贝古城重见天日（事件链二 1/2） =====
+country_event = {
+	id = event_rework_nap.10
+	title = event_rework_nap.10.title
+	desc = event_rework_nap.10.desc
+	picture = ARTWORK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1740
+		NOT = { is_year = 1780 }
+		owns_core_province = 121
+	}
+	mean_time_to_happen = {
+		months = 42
+	}
+
+	option = {
+		name = event_rework_nap.10.a
+		add_treasury = -100
+		add_prestige = 10
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_nap_royal_antiquities
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_nap.11
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.10.b
+		add_treasury = -50
+		add_dip_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_nap_open_excavations
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_nap.11
+			days = 420
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_nap.10.c
+		add_treasury = 150
+		add_prestige = -5
+		add_country_modifier = {
+			name = er_nap_ruin_trade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：新古典主义热潮（事件链二 2/2） =====
+country_event = {
+	id = event_rework_nap.11
+	title = event_rework_nap.11.title
+	desc = event_rework_nap.11.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_nap.11.a
+		add_treasury = -75
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_nap_porcelain_works
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_nap.11.b
+		add_treasury = -100
+		add_prestige = 10
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_nap_neoclassical_museum
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.11.c
+		add_treasury = 75
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_nap_private_collectors
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：波旁改革与帕特诺佩共和 =====
+country_event = {
+	id = event_rework_nap.12
+	title = event_rework_nap.12.title
+	desc = event_rework_nap.12.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = NAP
+			tag = TTS
+		}
+		is_year = 1770
+		owns_core_province = 121
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_nap.12.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_nap_bourbon_reforms
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_nap.12.b
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 15
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_nap_parthenopean_constitution
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_nap.12.c
+		add_treasury = 100
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_nap_restoration_absolutism
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

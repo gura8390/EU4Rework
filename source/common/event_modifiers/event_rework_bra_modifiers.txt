@@ -1,0 +1,152 @@
+# EventRework - 勃兰登堡（BRA）事件修正
+# 所有修正以 er_bra_ 开头，避免与原版冲突
+
+# 双城合一：废其中隔，市易相通
+er_bra_united_cities = {
+	global_tax_modifier = 0.03
+	build_cost = -0.05
+}
+
+# 直属选帝侯：废两市之议会
+er_bra_direct_rule = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 桥税：以过桥之资偿工费
+er_bra_bridge_toll = {
+	global_tax_modifier = 0.03
+	trade_efficiency = 0.03
+}
+
+# 市民之安：免其杂役，市井无扰
+er_bra_civic_peace = {
+	global_unrest = -1
+	stability_cost_modifier = -0.03
+}
+
+# 分岁而成：工役不迫，费亦渐偿
+er_bra_gradual_works = {
+	build_cost = -0.03
+	development_cost = -0.03
+}
+
+# 新马克赎买：以金归地，编户输赋
+er_bra_neumark_purchase = {
+	local_tax_modifier = 0.1
+	local_production_efficiency = 0.1
+}
+
+# 新马克以兵取之：地归而民未附
+er_bra_neumark_conquest = {
+	local_manpower = 0.15
+	local_unrest = 1
+}
+
+# 容克军役：以特权易其马械
+er_bra_junker_service = {
+	cavalry_cost = -0.05
+	manpower_recovery_speed = 0.05
+}
+
+# 募兵给饷：兵归王有，不假贵族
+er_bra_paid_army = {
+	land_forcelimit_modifier = 0.05
+	land_maintenance_modifier = -0.03
+}
+
+# 军纪与军需：操练有期，仓廪有法
+er_bra_army_reform = {
+	discipline = 0.03
+	land_maintenance_modifier = 0.03
+}
+
+# 以兵镇内：戍卒四出，盗贼屏息
+er_bra_garrison_state = {
+	global_unrest = -1
+	land_morale = 0.03
+}
+
+# 减军额：省其岁饷，边备稍虚
+er_bra_reduced_army = {
+	global_tax_modifier = 0.03
+	land_forcelimit_modifier = -0.03
+}
+
+# 普鲁士之请：以姻亲预其政
+er_bra_prussia_claim = {
+	local_tax_modifier = 0.1
+	local_defensiveness = 0.1
+}
+
+# 共治之官：两国共其政，各得其利
+er_bra_prussia_condominium = {
+	diplomatic_reputation = 1
+	global_tax_modifier = 0.02
+}
+
+# 波茨坦敕令：胡格诺入境，技艺随之
+er_bra_huguenot_edict = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.05
+}
+
+# 择匠而招：取其技，限其数
+er_bra_selective_migration = {
+	production_efficiency = 0.03
+	build_cost = -0.03
+}
+
+# 柏林科学院：格物之学，聚于一院
+er_bra_academy = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 实用之院：制炮、铸钟、修水利
+er_bra_practical_academy = {
+	mil_tech_cost_modifier = -0.05
+	artillery_power = 0.05
+}
+
+# 长人之兵：募之惟高，练之惟严
+er_bra_giant_guard = {
+	infantry_power = 0.05
+	land_forcelimit_modifier = 0.03
+}
+
+# 簿册核饷：冒领者坐，仓廪稍实
+er_bra_bureaucratic_audit = {
+	global_tax_modifier = 0.04
+	state_maintenance_modifier = -0.05
+}
+
+# 普鲁士官僚：分曹考成，政令归一
+er_bra_bureaucracy = {
+	global_tax_modifier = 0.05
+	adm_tech_cost_modifier = -0.03
+}
+
+# 土豆之诏：耐旱耐瘠，亩收数倍
+er_bra_potato_edict = {
+	global_manpower_modifier = 0.05
+	production_efficiency = 0.03
+}
+
+# 垦荒移民：给以牛种，荒田尽辟
+er_bra_land_reclamation = {
+	development_cost = -0.05
+	production_efficiency = 0.03
+}
+
+# 施泰因改革：废农奴、开市政
+er_bra_stein_reform = {
+	global_tax_modifier = 0.03
+	manpower_recovery_speed = 0.1
+}
+
+# 复旧：安容克之族，守田产之制
+er_bra_reaction = {
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}

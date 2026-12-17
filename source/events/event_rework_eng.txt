@@ -1,0 +1,1118 @@
+# EventRework - 英格兰风味事件
+# namespace: event_rework_eng
+namespace = event_rework_eng
+
+# 事件链 1/2：圈地运动与羊毛贸易
+country_event = {
+	id = event_rework_eng.1
+	title = event_rework_eng.1.title
+	desc = event_rework_eng.1.desc
+	picture = FARMING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1490
+		owns_core_province = 236
+	}
+	mean_time_to_happen = {
+		months = 96
+		modifier = {
+			factor = 0.9
+			treasury = 800
+		}
+	}
+
+	option = {
+		name = event_rework_eng.1.a
+		add_treasury = 100
+		add_mercantilism = 2
+		add_stability = -1
+		add_country_modifier = {
+			name = er_eng_enclosure_sheep
+			duration = 7300
+		}
+		country_event = {
+			id = event_rework_eng.2
+			days = 180
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_eng.1.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_eng_enclosure_restraint
+			duration = 7300
+		}
+		country_event = {
+			id = event_rework_eng.2
+			days = 240
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_eng.1.c
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_eng_poor_law
+			duration = 7300
+		}
+		country_event = {
+			id = event_rework_eng.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 事件链 2/2：流民与济贫
+country_event = {
+	id = event_rework_eng.2
+	title = event_rework_eng.2.title
+	desc = event_rework_eng.2.desc
+	picture = FAMINE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_eng.2.a
+		add_stability = 1
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_eng_vagrancy_act
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.2.b
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_eng_house_of_correction
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eng.2.c
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_eng_poor_law
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 伦敦皇家交易所与冒险商人公司
+country_event = {
+	id = event_rework_eng.3
+	title = event_rework_eng.3.title
+	desc = event_rework_eng.3.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1555
+		owns_core_province = 236
+	}
+	mean_time_to_happen = {
+		months = 108
+	}
+
+	option = {
+		name = event_rework_eng.3.a
+		add_treasury = -100
+		add_mercantilism = 3
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_eng_royal_exchange
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_eng.3.b
+		add_treasury = 150
+		add_mercantilism = 5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.3.c
+		add_treasury = 50
+		add_stability = 1
+		add_mercantilism = 2
+		add_dip_power = 50
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 泰晤士河皇家造船厂与炮术革新
+country_event = {
+	id = event_rework_eng.4
+	title = event_rework_eng.4.title
+	desc = event_rework_eng.4.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1510
+		owns_core_province = 236
+	}
+	mean_time_to_happen = {
+		months = 120
+		modifier = {
+			factor = 0.9
+			treasury = 1000
+		}
+	}
+
+	option = {
+		name = event_rework_eng.4.a
+		add_treasury = -150
+		add_navy_tradition = 10
+		add_sailors = 3000
+		add_country_modifier = {
+			name = er_eng_royal_dockyard
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_eng.4.b
+		add_treasury = -100
+		add_navy_tradition = 5
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_eng_ordnance
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.4.c
+		add_treasury = 50
+		add_prestige = 5
+		add_stability = 1
+		add_country_modifier = {
+			name = er_eng_oak_forests
+			duration = -1
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 星室法庭与地方治安官
+country_event = {
+	id = event_rework_eng.5
+	title = event_rework_eng.5.title
+	desc = event_rework_eng.5.desc
+	picture = ACCUSATION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1520
+		owns_core_province = 245
+	}
+	mean_time_to_happen = {
+		months = 114
+	}
+
+	option = {
+		name = event_rework_eng.5.a
+		add_stability = 1
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_eng_star_chamber
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eng.5.b
+		add_stability = 1
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_eng_justice_of_peace
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eng.5.c
+		add_adm_power = 50
+		add_prestige = 5
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 牛津与剑桥人文主义讲席
+country_event = {
+	id = event_rework_eng.6
+	title = event_rework_eng.6.title
+	desc = event_rework_eng.6.desc
+	picture = UNIVERSITY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1510
+		owns_core_province = 237
+	}
+	mean_time_to_happen = {
+		months = 108
+	}
+
+	option = {
+		name = event_rework_eng.6.a
+		add_treasury = -50
+		add_adm_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_eng_humanist_chairs
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_eng.6.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_eng_scholasticism
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_eng.6.c
+		add_treasury = -100
+		add_adm_power = 25
+		add_stability = 1
+		add_prestige = 5
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# 东印度公司特许状
+country_event = {
+	id = event_rework_eng.7
+	title = event_rework_eng.7.title
+	desc = event_rework_eng.7.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1610
+		owns_core_province = 236
+	}
+	mean_time_to_happen = {
+		months = 96
+	}
+
+	option = {
+		name = event_rework_eng.7.a
+		add_treasury = 150
+		add_mercantilism = 5
+		add_country_modifier = {
+			name = er_eng_eic_charter
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_eng.7.b
+		add_treasury = 50
+		add_mercantilism = 2
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_eng_open_trade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_eng.7.c
+		add_treasury = -150
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_eng_naval_escort
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 事件链 1/2：光荣革命
+country_event = {
+	id = event_rework_eng.8
+	title = event_rework_eng.8.title
+	desc = event_rework_eng.8.desc
+	picture = ACCUSATION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1685
+		NOT = { is_year = 1720 }
+		owns_core_province = 236
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_eng.8.a
+		add_stability = -1
+		add_dip_power = 50
+		add_legitimacy = 5
+		add_country_modifier = {
+			name = er_eng_bill_of_rights
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_eng.9
+			days = 180
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = event_rework_eng.8.b
+		add_stability = 1
+		add_legitimacy = 5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_eng.8.c
+		add_adm_power = 50
+		add_stability = -1
+		add_legitimacy = -10
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 事件链 2/2：英格兰银行与国债
+country_event = {
+	id = event_rework_eng.9
+	title = event_rework_eng.9.title
+	desc = event_rework_eng.9.desc
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_eng.9.a
+		add_treasury = 200
+		add_inflation = 2
+		add_country_modifier = {
+			name = er_eng_bank_of_england
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_eng.9.b
+		add_treasury = 100
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_eng_land_bank
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_eng.9.c
+		add_treasury = 150
+		add_stability = -1
+		add_country_modifier = {
+			name = er_eng_war_tax
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 皇家学会与经度奖
+country_event = {
+	id = event_rework_eng.10
+	title = event_rework_eng.10.title
+	desc = event_rework_eng.10.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1660
+		NOT = { is_year = 1760 }
+		owns_core_province = 236
+	}
+	mean_time_to_happen = {
+		months = 90
+	}
+
+	option = {
+		name = event_rework_eng.10.a
+		add_treasury = -100
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_eng_longitude_prize
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eng.10.b
+		add_treasury = -150
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_eng_royal_observatory
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.10.c
+		add_treasury = 50
+		add_stability = 1
+		add_prestige = -5
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 蒸汽机与煤铁工场
+country_event = {
+	id = event_rework_eng.11
+	title = event_rework_eng.11.title
+	desc = event_rework_eng.11.desc
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1700
+		owns_core_province = 245
+	}
+	mean_time_to_happen = {
+		months = 108
+		modifier = {
+			factor = 0.9
+			treasury = 1200
+		}
+	}
+
+	option = {
+		name = event_rework_eng.11.a
+		add_treasury = -150
+		add_country_modifier = {
+			name = er_eng_steam_engine
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_eng.11.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_eng_handloom_act
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+	option = {
+		name = event_rework_eng.11.c
+		add_treasury = 100
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_eng_patent_works
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# 收费公路与运河时代
+country_event = {
+	id = event_rework_eng.12
+	title = event_rework_eng.12.title
+	desc = event_rework_eng.12.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1750
+		owns_core_province = 245
+	}
+	mean_time_to_happen = {
+		months = 96
+	}
+
+	option = {
+		name = event_rework_eng.12.a
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_eng_turnpike_canal
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_eng.12.b
+		add_treasury = 50
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_eng_public_works
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_eng.12.c
+		add_treasury = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链一 1/3：私掠船长与大西洋霸权争夺（1570-1640） =====
+country_event = {
+	id = event_rework_eng.13
+	title = event_rework_eng.13.title
+	desc = event_rework_eng.13.desc
+	picture = EXPLORERS_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1570
+		NOT = { is_year = 1645 }
+		owns_core_province = 236
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_eng.13.a
+		add_treasury = 100
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_eng_privateering_commissions
+			duration = -1
+		}
+		set_country_flag = eng_privateer_commissions
+		country_event = {
+			id = event_rework_eng.14
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eng.13.b
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_sailors = 3000
+		add_country_modifier = {
+			name = er_eng_royal_privateers
+			duration = -1
+		}
+		set_country_flag = eng_privateers_to_navy
+		country_event = {
+			id = event_rework_eng.14
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.13.c
+		add_treasury = 50
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_eng_legal_trade_with_spain
+			duration = -1
+		}
+		set_country_flag = eng_privateer_restrained
+		country_event = {
+			id = event_rework_eng.14
+			days = 360
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链一 2/3：无敌舰队之后的备战 =====
+country_event = {
+	id = event_rework_eng.14
+	title = event_rework_eng.14.title
+	desc = event_rework_eng.14.desc
+	picture = BATTLE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_eng.14.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_eng_galleon_navy
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = eng_privateers_to_navy }
+			add_sailors = 2000
+		}
+		set_country_flag = eng_fleet_galleons
+		country_event = {
+			id = event_rework_eng.15
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eng.14.b
+		add_treasury = -75
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_eng_dutch_alliance
+			duration = -1
+		}
+		set_country_flag = eng_fleet_dutch_alliance
+		country_event = {
+			id = event_rework_eng.15
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.14.c
+		add_treasury = -50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_eng_channel_defense
+			duration = -1
+		}
+		set_country_flag = eng_fleet_home_guard
+		country_event = {
+			id = event_rework_eng.15
+			days = 360
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链一 3/3：海权确立或和谈通商 =====
+country_event = {
+	id = event_rework_eng.15
+	title = event_rework_eng.15.title
+	desc = event_rework_eng.15.desc
+	picture = HARBOUR_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_eng.15.a
+		add_mil_power = 50
+		add_navy_tradition = 10
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_eng_atlantic_hegemony
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = eng_fleet_galleons }
+			add_navy_tradition = 5
+		}
+		if = {
+			limit = { has_country_flag = eng_privateers_to_navy }
+			add_sailors = 2000
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.15.b
+		add_dip_power = 50
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_eng_asiento_trade
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = eng_privateer_restrained }
+			add_treasury = 75
+		}
+		if = {
+			limit = { has_country_flag = eng_privateer_commissions }
+			add_stability = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.15.c
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_eng_mercantile_navy
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = eng_fleet_home_guard }
+			add_treasury = 50
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链二 1/3：南海泡沫与工业运河时代（1720-1810） =====
+country_event = {
+	id = event_rework_eng.16
+	title = event_rework_eng.16.title
+	desc = event_rework_eng.16.desc
+	picture = BANKRUPTCY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ENG
+		is_year = 1720
+		NOT = { is_year = 1815 }
+		owns_core_province = 236
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_eng.16.a
+		add_treasury = 150
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_eng_south_sea_scheme
+			duration = -1
+		}
+		set_country_flag = eng_bubble_south_sea
+		country_event = {
+			id = event_rework_eng.17
+			days = 240
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.16.b
+		add_treasury = 75
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_eng_bubble_oversight
+			duration = -1
+		}
+		set_country_flag = eng_bubble_oversight
+		country_event = {
+			id = event_rework_eng.17
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.16.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_eng_parliamentary_debt
+			duration = -1
+		}
+		set_country_flag = eng_bubble_refused
+		country_event = {
+			id = event_rework_eng.17
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链二 2/3：议会问责与内阁责任制萌芽 =====
+country_event = {
+	id = event_rework_eng.17
+	title = event_rework_eng.17.title
+	desc = event_rework_eng.17.desc
+	picture = SEJM_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_eng.17.a
+		add_treasury = 100
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_eng_parliamentary_accountability
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = eng_bubble_south_sea }
+			add_treasury = 75
+		}
+		set_country_flag = eng_bubble_parliament_inquiry
+		country_event = {
+			id = event_rework_eng.18
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eng.17.b
+		add_treasury = -25
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_eng_sinking_fund
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = eng_bubble_oversight }
+			add_treasury = 50
+		}
+		set_country_flag = eng_bubble_sinking_fund
+		country_event = {
+			id = event_rework_eng.18
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.17.c
+		add_treasury = -100
+		add_stability = 1
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_eng_royal_bailout
+			duration = -1
+		}
+		set_country_flag = eng_bubble_crown_bailout
+		country_event = {
+			id = event_rework_eng.18
+			days = 360
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链二 3/3：工业金融帝国定型 =====
+country_event = {
+	id = event_rework_eng.18
+	title = event_rework_eng.18.title
+	desc = event_rework_eng.18.desc
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_eng.18.a
+		add_treasury = -50
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_eng_free_trade_empire
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = eng_bubble_sinking_fund }
+			add_treasury = 50
+		}
+		if = {
+			limit = { has_country_flag = eng_bubble_parliament_inquiry }
+			add_prestige = 5
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.18.b
+		add_treasury = 100
+		add_mercantilism = 5
+		add_country_modifier = {
+			name = er_eng_mercantile_empire
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = eng_bubble_crown_bailout }
+			add_stability = 1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eng.18.c
+		add_treasury = 50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_eng_financial_empire
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = eng_bubble_oversight }
+			add_dip_power = 25
+		}
+		if = {
+			limit = { has_country_flag = eng_bubble_refused }
+			add_treasury = 50
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

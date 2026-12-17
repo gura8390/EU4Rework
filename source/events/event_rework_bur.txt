@@ -1,0 +1,856 @@
+namespace = event_rework_bur
+
+# EventRework - 勃艮第/洛塔林吉亚（BUR/LOT）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 3 组事件链
+# 已核实省份：192 第戎/勃艮第、92 布拉班特、90 佛兰德斯
+
+# ===== 地理大发现时代 1/3：金羊毛骑士团与第戎宫廷 =====
+country_event = {
+	id = event_rework_bur.1
+	title = event_rework_bur.1.title
+	desc = event_rework_bur.1.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = BUR
+			tag = LOT
+		}
+		is_year = 1444
+		NOT = { is_year = 1500 }
+		owns_core_province = 192
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_bur.1.a
+		add_treasury = -100
+		add_prestige = 10
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_bur_golden_fleece_court
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_bur.1.b
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_bur_order_chancery
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_bur.1.c
+		add_treasury = 150
+		add_prestige = -5
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_bur_austere_court
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：常备军与勃艮第炮兵（事件链一 1/2） =====
+country_event = {
+	id = event_rework_bur.2
+	title = event_rework_bur.2.title
+	desc = event_rework_bur.2.desc
+	picture = LAND_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = BUR
+			tag = LOT
+		}
+		is_year = 1460
+		NOT = { is_year = 1485 }
+		OR = {
+			owns_core_province = 192
+			owns_core_province = 92
+		}
+	}
+	mean_time_to_happen = {
+		months = 36
+		modifier = {
+			factor = 0.8
+			is_at_war = yes
+		}
+	}
+
+	option = {
+		name = event_rework_bur.2.a
+		add_treasury = -100
+		add_manpower = 3
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_bur_standing_companies
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_bur.3
+			days = 300
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_bur.2.b
+		add_treasury = -100
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_bur_great_ordnance
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_bur.3
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_bur.2.c
+		add_treasury = 100
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_bur_feudal_host
+			duration = -1
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：大特权与诸领地宪章（事件链一 2/2） =====
+country_event = {
+	id = event_rework_bur.3
+	title = event_rework_bur.3.title
+	desc = event_rework_bur.3.desc
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_bur.3.a
+		add_stability = 1
+		add_prestige = 5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 15
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_bur_great_privilege
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_bur.3.b
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_bur_ducal_absolutism
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_bur.3.c
+		add_treasury = 250
+		add_inflation = 2
+		add_corruption = 1
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_bur_bankers_credit
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：佛兰德斯呢绒行会与布鲁日商港（事件链二 1/2） =====
+country_event = {
+	id = event_rework_bur.4
+	title = event_rework_bur.4.title
+	desc = event_rework_bur.4.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = BUR
+			tag = LOT
+		}
+		is_year = 1530
+		NOT = { is_year = 1600 }
+		owns_core_province = 90
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_bur.4.a
+		add_treasury = -100
+		add_dip_power = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_bur_bruges_sluice
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_bur.5
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_bur.4.b
+		add_treasury = 50
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_bur_antwerp_fair
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_bur.5
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_bur.4.c
+		add_stability = 1
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_bur_guild_statutes
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：运河、交易所与安特卫普（事件链二 2/2） =====
+country_event = {
+	id = event_rework_bur.5
+	title = event_rework_bur.5.title
+	desc = event_rework_bur.5.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_bur.5.a
+		add_treasury = -150
+		add_adm_power = 50
+		90 = {
+			add_base_production = 1
+		}
+		add_country_modifier = {
+			name = er_bur_bruges_canal
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_bur.5.b
+		add_treasury = 100
+		add_mercantilism = 5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_bur_antwerp_bourse
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_bur.5.c
+		add_treasury = 200
+		add_stability = -1
+		add_country_modifier = {
+			name = er_bur_flemish_tax_farm
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：安特卫普的金融家 =====
+country_event = {
+	id = event_rework_bur.6
+	title = event_rework_bur.6.title
+	desc = event_rework_bur.6.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = BUR
+			tag = LOT
+		}
+		is_year = 1540
+		NOT = { is_year = 1605 }
+		owns_core_province = 92
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_bur.6.a
+		add_treasury = 250
+		add_inflation = 1
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_bur_annuity_office
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_bur.6.b
+		add_treasury = 200
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_bur_financier_farm
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_bur.6.c
+		add_treasury = -50
+		add_dip_power = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_bur_civic_bank
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：洛塔林吉亚之梦（事件链三 1/2） =====
+country_event = {
+	id = event_rework_bur.7
+	title = event_rework_bur.7.title
+	desc = event_rework_bur.7.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = BUR
+			tag = LOT
+		}
+		is_year = 1610
+		NOT = { is_year = 1690 }
+		OR = {
+			owns_core_province = 192
+			owns_core_province = 92
+			owns_core_province = 90
+		}
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_bur.7.a
+		add_adm_power = 50
+		add_prestige = 10
+		add_legitimacy = 5
+		add_country_modifier = {
+			name = er_bur_lotharingian_chancery
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_bur.8
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_bur.7.b
+		add_treasury = -100
+		add_dip_power = 50
+		add_legitimacy = 10
+		add_country_modifier = {
+			name = er_bur_papal_crown_claim
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_bur.8
+			days = 480
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_bur.7.c
+		add_treasury = 100
+		add_mil_power = 25
+		add_prestige = -5
+		add_country_modifier = {
+			name = er_bur_pragmatic_councils
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：洛塔林吉亚的加冕礼（事件链三 2/2） =====
+country_event = {
+	id = event_rework_bur.8
+	title = event_rework_bur.8.title
+	desc = event_rework_bur.8.desc
+	picture = DIPLOMACY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_bur.8.a
+		add_treasury = -150
+		add_prestige = 15
+		add_legitimacy = 10
+		add_stability = -1
+		add_country_modifier = {
+			name = er_bur_crowned_king
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_bur.8.b
+		add_stability = 1
+		add_prestige = 5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_bur_elective_crown
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_bur.8.c
+		add_treasury = 150
+		add_dip_power = 50
+		add_prestige = -5
+		add_country_modifier = {
+			name = er_bur_prudent_duke
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：低地议会与信仰宽容 =====
+country_event = {
+	id = event_rework_bur.9
+	title = event_rework_bur.9.title
+	desc = event_rework_bur.9.desc
+	picture = RELIGION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = BUR
+			tag = LOT
+		}
+		is_year = 1618
+		NOT = { is_year = 1700 }
+		OR = {
+			owns_core_province = 92
+			owns_core_province = 90
+		}
+	}
+	mean_time_to_happen = {
+		months = 84
+	}
+
+	option = {
+		name = event_rework_bur.9.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_bur_edict_of_toleration
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_bur.9.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_bur_catholic_restoration
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_bur.9.c
+		add_legitimacy = -5
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 15
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_bur_lowlands_states
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：第戎学院的启蒙征文 =====
+country_event = {
+	id = event_rework_bur.10
+	title = event_rework_bur.10.title
+	desc = event_rework_bur.10.desc
+	picture = UNIVERSITY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = BUR
+			tag = LOT
+		}
+		is_year = 1740
+		NOT = { is_year = 1795 }
+		owns_core_province = 192
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_bur.10.a
+		add_prestige = 10
+		add_dip_power = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_bur_academy_dijon
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_bur.10.b
+		add_stability = 1
+		add_prestige = -5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_bur_censored_academy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_bur.10.c
+		add_stability = 2
+		add_prestige = -10
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_bur_suppressed_press
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：葡萄园、运河与酒税 =====
+country_event = {
+	id = event_rework_bur.11
+	title = event_rework_bur.11.title
+	desc = event_rework_bur.11.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = BUR
+			tag = LOT
+		}
+		is_year = 1720
+		NOT = { is_year = 1795 }
+		owns_core_province = 192
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_bur.11.a
+		add_treasury = -200
+		add_adm_power = 50
+		192 = {
+			add_base_production = 1
+		}
+		add_country_modifier = {
+			name = er_bur_burgundy_canal
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_bur.11.b
+		add_treasury = 50
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_bur_vineyard_ordnance
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_bur.11.c
+		add_treasury = 200
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_bur_wine_excise
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：大革命浪潮下的公国宪政 =====
+country_event = {
+	id = event_rework_bur.12
+	title = event_rework_bur.12.title
+	desc = event_rework_bur.12.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = BUR
+			tag = LOT
+		}
+		is_year = 1789
+		OR = {
+			owns_core_province = 192
+			owns_core_province = 92
+			owns_core_province = 90
+		}
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_bur.12.a
+		add_stability = 1
+		add_legitimacy = -5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 15
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_bur_constitutional_pact
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_bur.12.b
+		add_absolutism = 5
+		add_treasury = 100
+		add_mil_power = 25
+		add_stability = -2
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_bur_enlightened_despotism
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_bur.12.c
+		add_dip_power = 50
+		add_treasury = 100
+		add_prestige = -10
+		add_country_modifier = {
+			name = er_bur_revolutionary_entente
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}

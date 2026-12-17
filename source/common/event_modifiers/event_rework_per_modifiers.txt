@@ -1,0 +1,247 @@
+# EventRework - 波斯/白羊/黑羊（PER/AQQ/QAR/ARD）事件修正
+# 所有修正以 er_per_ 开头，避免与原版冲突
+
+# 红头先锋：广纳土库曼部众，骑战骁勇而疏于输税
+er_per_qizilbash_vanguard = {
+	cavalry_power = 0.1
+	cavalry_cost = -0.1
+	global_tax_modifier = -0.03
+}
+
+# 节制教团：整肃部曲、号令归一，威仪稍损
+er_per_chastened_order = {
+	discipline = 0.02
+	land_morale = 0.05
+	prestige = -0.25
+}
+
+# 谨守城垒：不务远征，专修守备与税源，骑额稍减
+er_per_cautious_redoubt = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+	land_forcelimit_modifier = -0.05
+}
+
+# 红头封地：裂土封授部族首领，骑兵得增而王畿税减
+er_per_qizilbash_fiefs = {
+	land_forcelimit_modifier = 0.1
+	cavalry_power = 0.05
+	global_tax_modifier = -0.05
+}
+
+# 给饷骑兵：以军饷代封地，骑兵直属于王廷而维护费增
+er_per_salaried_cavalry = {
+	discipline = 0.02
+	land_forcelimit_modifier = 0.05
+	land_maintenance_modifier = 0.05
+}
+
+# 质子卫队：留部众首领于御前，精骑环卫宫禁而部族怨望
+er_per_hostage_guard = {
+	discipline = 0.03
+	cavalry_power = 0.1
+	global_unrest = 1
+}
+
+# 大不里士画院：厚养画师、编绘巨帙，声誉日隆而市税稍减
+er_per_tabriz_kitabkhana = {
+	prestige = 0.5
+	idea_cost = -0.03
+	global_tax_modifier = -0.02
+}
+
+# 大不里士织毯行会：许其自治规约，产量与商利俱增
+er_per_tabriz_carpet_guild = {
+	production_efficiency = 0.08
+	trade_efficiency = 0.05
+}
+
+# 王室官坊：征良匠入官坊，营造省费而民间商贩受抑
+er_per_royal_workshops = {
+	build_cost = -0.05
+	production_efficiency = 0.06
+	trade_efficiency = -0.04
+}
+
+# 皇家广场：伊斯法罕营建蓝釉清真寺与环廊巴扎（省级修正）
+er_per_naqsh_e_jahan = {
+	local_tax_modifier = 0.15
+	local_production_efficiency = 0.1
+	local_unrest = -1
+}
+
+# 扎扬德河园渠：引河水绕城、广植园圃（省级修正）
+er_per_zayandeh_gardens = {
+	local_production_efficiency = 0.1
+	local_manpower = 0.05
+}
+
+# 俭省沙阿：缓兴土木以充实边军，威仪稍损
+er_per_frugal_shah = {
+	state_maintenance_modifier = -0.05
+	prestige = -0.25
+}
+
+# 新聚落商贾：许亚美尼亚等商贾自治聚居、通丝路而宽其教禁
+er_per_new_julfa = {
+	trade_efficiency = 0.08
+	tolerance_heretic = 1
+	global_trade_power = 0.04
+}
+
+# 王商总司：以王室本钱专营外贸，府库骤丰而胥吏因缘为奸
+er_per_royal_monopoly_company = {
+	global_tax_modifier = 0.05
+	trade_efficiency = -0.03
+	yearly_corruption = 0.05
+}
+
+# 行会巴扎：令各行会分掌坊市、官定物价，市面安宁而商利稍滞
+er_per_guilded_bazaar = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+	trade_efficiency = -0.04
+}
+
+# 波斯丝榷：丝货尽归王室专营，岁入大增而商旅受抑
+er_per_silk_monopoly = {
+	global_tax_modifier = 0.05
+	production_efficiency = 0.05
+	trade_efficiency = -0.04
+}
+
+# 开放丝贸：弛民间丝贩之禁，厚课出口关税
+er_per_open_silk_trade = {
+	trade_efficiency = 0.08
+	production_efficiency = 0.04
+	global_tax_modifier = -0.02
+}
+
+# 霍尔木兹舰队：造桨帆战舰与岸防重炮，争波斯湾海口
+er_per_hormuz_fleet = {
+	naval_forcelimit = 0.1
+	naval_morale = 0.1
+	trade_efficiency = 0.03
+}
+
+# 古拉姆新军：征高加索童子为火枪亲兵，兵精而旧族侧目
+er_per_ghulam_corps = {
+	discipline = 0.03
+	infantry_power = 0.08
+	land_forcelimit_modifier = 0.05
+}
+
+# 行省火枪手：留部落骑兵旧制，另募行省壮丁习火器
+er_per_provincial_musketeers = {
+	infantry_power = 0.05
+	manpower_recovery_speed = 0.1
+}
+
+# 部落新军：命部落贵族分领火器之兵，兵额得增而军纪难齐
+er_per_tribal_gunmen = {
+	infantry_power = 0.05
+	land_forcelimit_modifier = 0.05
+	global_unrest = 1
+}
+
+# 坎儿井渠网：官督重修暗渠与竖井，绿洲田畴复沃（省级修正）
+er_per_qanat_network = {
+	local_tax_modifier = 0.1
+	local_production_efficiency = 0.1
+	local_manpower = 0.05
+}
+
+# 村社自管坎儿井：按亩输水费、免其杂役，民力得苏而公帑稍减
+er_per_community_qanat = {
+	manpower_recovery_speed = 0.1
+	global_tax_modifier = -0.03
+}
+
+# 水权归官：收水权于工部，按渠征赋而民怨渐生
+er_per_state_water_rights = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 乌莱玛协约：尊教士为国之支柱，许其征宗教捐税、掌教法
+er_per_ulema_concordat = {
+	tolerance_own = 1
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.04
+}
+
+# 沙阿教长：宗教捐税归国库，教长由沙阿敕命，教士侧目
+er_per_shah_imam = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 王廷教政会：令王廷与教士共议大政，政令得行而君威稍损
+er_per_consistory = {
+	stability_cost_modifier = -0.03
+	adm_tech_cost_modifier = -0.03
+	prestige = -0.25
+}
+
+# 纳迪尔炮队：铸重型攻城炮、募欧洲炮手，炮术与军纪俱精
+er_per_naderi_artillery = {
+	artillery_power = 0.1
+	discipline = 0.02
+	mil_tech_cost_modifier = -0.03
+}
+
+# 骆驼轻炮：架轻铜炮于驼背，随骑兵疾行袭扰，部族怨其费
+er_per_camel_artillery = {
+	cavalry_power = 0.08
+	artillery_power = 0.05
+	land_morale = 0.05
+	global_tax_modifier = -0.02
+}
+
+# 裁军息民：罢炮局、裁冗兵以苏民力，军纪稍弛
+er_per_military_retrenchment = {
+	land_maintenance_modifier = -0.1
+	global_tax_modifier = 0.03
+	discipline = -0.02
+}
+
+# 清丈充饷：清丈王畿与荒废寺产、按亩起科，兵额与岁入俱增
+er_per_army_treasury = {
+	global_tax_modifier = 0.04
+	land_forcelimit_modifier = 0.05
+}
+
+# 大将征粮：许领兵大将就地征粮、岁定贡额，兵柄下移而吏治渐腐
+er_per_general_taxation = {
+	land_forcelimit_modifier = 0.1
+	global_tax_modifier = -0.03
+	yearly_corruption = 0.05
+}
+
+# 部落约兵：出丁供马者免赋，兵额得充而国课稍减
+er_per_tribal_levy = {
+	global_manpower_modifier = 0.1
+	global_tax_modifier = -0.04
+	cavalry_power = 0.05
+}
+
+# 印刷所与翻译局：广译欧西典籍，文教日新
+er_per_qajar_printing = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+	idea_cost = -0.03
+}
+
+# 尼扎姆新军：聘欧人军官按西法操演，军制为之一变
+er_per_nizam_new_army = {
+	discipline = 0.04
+	infantry_power = 0.05
+	mil_tech_cost_modifier = -0.03
+}
+
+# 旧制自守：厚赏教士与部族、缓行西法，人心得安而新学与武备俱迟
+er_per_old_order_guard = {
+	stability_cost_modifier = -0.05
+	adm_tech_cost_modifier = 0.03
+	mil_tech_cost_modifier = 0.03
+}

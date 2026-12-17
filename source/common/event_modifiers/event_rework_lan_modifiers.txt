@@ -1,0 +1,219 @@
+# EventRework - 佛罗伦萨/托斯卡纳（LAN/TUS/ITA）事件修正
+# 所有修正以 er_lan_ 开头，避免与原版冲突
+
+# 美第奇银行：广设分行，以汇票通天下
+er_lan_medici_bank = {
+	trade_efficiency = 0.06
+	interest = -0.5
+}
+
+# 教廷国库代理：代收什一与教产收入，抽其汇费
+er_lan_papal_bank = {
+	trade_efficiency = 0.04
+	yearly_corruption = 0.05
+}
+
+# 稳妥银行：收缩银根、囤积金银，只做稳妥之贷
+er_lan_conservative_bank = {
+	trade_efficiency = -0.03
+	inflation_reduction = 0.03
+}
+
+# 公债基金：富户按产认购，以盐税关税为息
+er_lan_monte = {
+	interest = -0.5
+	global_tax_modifier = 0.03
+}
+
+# 佛罗林本位：定佛罗林成色重量，许外邦以佛罗林结算
+er_lan_florin_standard = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 减息宽贷：减息缓征小商之税，以安市井
+er_lan_easy_credit = {
+	trade_efficiency = 0.04
+	interest = 0.25
+}
+
+# 基督之城：行朴素共和，焚奢侈品、开大议会
+er_lan_fraternal_republic = {
+	global_unrest = -1
+	idea_cost = 0.03
+}
+
+# 美第奇复辟：逐修士，复旧族与绅士议会之政
+er_lan_medici_restoration = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 教皇调停：借教皇之威逼修士服罪，另立温和共和
+er_lan_papal_arbitration = {
+	diplomatic_reputation = 1
+	stability_cost_modifier = -0.03
+}
+
+# 乌菲兹画廊：集三杰与托斯卡纳名家之作，公开展览
+er_lan_uffizi_gallery = {
+	prestige = 0.75
+	global_institution_spread = 0.03
+}
+
+# 艺术学院：厚养当代画师与雕刻家，广招学徒
+er_lan_accademia_disegno = {
+	idea_cost = -0.03
+	prestige = 0.25
+}
+
+# 省艺文之费：罢画廊画院之费，以充军库城防
+er_lan_art_austerity = {
+	land_forcelimit_modifier = 0.05
+	prestige = -0.25
+}
+
+# 君主之术：集权于公爵，立常备军与文书官署
+er_lan_princecraft = {
+	land_forcelimit_modifier = 0.05
+	discipline = 0.02
+}
+
+# 市民民兵：征乡农操练，以市民兵代雇佣兵
+er_lan_citizen_militia = {
+	global_manpower_modifier = 0.1
+	land_maintenance_modifier = -0.05
+}
+
+# 雇佣兵旧制：仍倚教廷之援与雇佣兵之勇
+er_lan_condottieri_legacy = {
+	land_forcelimit_modifier = 0.05
+	discipline = -0.01
+}
+
+# 里窝那自由港：免入口之税，许各教商贾居留通商
+er_lan_livorno_free_port = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.06
+}
+
+# 比萨运河：疏浚比萨运河与阿尔诺河口
+er_lan_pisan_canals = {
+	trade_efficiency = 0.05
+	build_cost = -0.05
+}
+
+# 外邦居留税：课外邦商贾居留市易之税，护旧行会
+er_lan_foreigner_tax = {
+	global_tax_modifier = 0.04
+	trade_efficiency = -0.03
+}
+
+# 伽利略恩俸：授大公首席哲士，许其自由讲学刊书
+er_lan_galileo_patronage = {
+	global_institution_spread = 0.05
+	idea_cost = -0.03
+}
+
+# 实用天文学：令观测算学服务航海、历法与炮术
+er_lan_practical_astronomy = {
+	adm_tech_cost_modifier = -0.03
+	naval_morale = 0.05
+}
+
+# 默许审查：听教会谴责新说，以安旧派教士
+er_lan_galileo_silenced = {
+	tolerance_own = 1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 王家学院：扩林琴学会为王家学院，立观星台植物园
+er_lan_lyncean_academy = {
+	global_institution_spread = 0.05
+	idea_cost = -0.03
+}
+
+# 实验工坊：专攻冶金、光学与水利之器
+er_lan_experimental_workshop = {
+	mil_tech_cost_modifier = -0.03
+	production_efficiency = 0.04
+}
+
+# 谨慎新学：删改新说、只刊实用之书，以避教廷之怒
+er_lan_guarded_science = {
+	adm_tech_cost_modifier = -0.02
+	stability_cost_modifier = -0.03
+}
+
+# 牧场山银行：以公地租赋为质，贷金修渠垦荒
+er_lan_monti_bank = {
+	interest = -0.5
+	global_tax_modifier = 0.03
+}
+
+# 马雷马垦殖：开渠排水，浚沼泽为田，招农领种
+er_lan_maremma_reclamation = {
+	development_cost = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 地主自垦：许地主自筹工本垦殖，官收什一
+er_lan_reclamation_leases = {
+	global_tax_modifier = 0.03
+	development_cost = 0.03
+}
+
+# 莱奥波尔多刑法典：废死刑酷刑，采罪刑法定
+er_lan_leopoldine_code = {
+	stability_cost_modifier = -0.05
+	adm_tech_cost_modifier = -0.03
+	prestige = 0.25
+}
+
+# 渐进刑改：先废酷刑与秘密审判，缓废死刑
+er_lan_gradual_penal_reform = {
+	stability_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+# 严刑旧律：仍循旧律，严刑峻法以靖盗匪
+er_lan_ancien_code = {
+	stability_cost_modifier = -0.05
+	adm_tech_cost_modifier = 0.03
+}
+
+# 自由谷市：废境内粮税卡与囤积之禁，听商转输
+er_lan_free_grain_trade = {
+	trade_efficiency = 0.06
+	global_tax_modifier = 0.02
+}
+
+# 分益佃农新约：兴水利、改良葡萄橄榄，推广新约
+er_lan_mezzadria_reform = {
+	production_efficiency = 0.05
+	development_cost = -0.03
+}
+
+# 谷市旧规：仍循旧规，以安市价而护小民
+er_lan_grain_controls = {
+	stability_cost_modifier = -0.05
+	trade_efficiency = -0.03
+}
+
+# 意大利关税同盟：与北意诸邦缔关税同盟，设联邦议会
+er_lan_italian_league = {
+	diplomatic_reputation = 1
+	trade_efficiency = 0.05
+}
+
+# 复旧托斯卡纳：倚奥地利之兵，抑革命结社与统一之论
+er_lan_restoration_tuscany = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 自由托斯卡纳：行宪政、兴学校民兵，以待统一之机
+er_lan_liberal_tuscany = {
+	idea_cost = -0.03
+	stability_cost_modifier = -0.05
+}

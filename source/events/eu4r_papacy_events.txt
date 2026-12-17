@@ -1,0 +1,316 @@
+# EU4 Rework - 天主教教廷系统事件
+# 命名空间：eu4r_papacy
+namespace = eu4r_papacy
+
+# ---------------------------------------------------------------------------
+# 结算事件（隐藏技术事件）：由 on_monarch_death 在 PAP 君主逝世时触发
+# ---------------------------------------------------------------------------
+country_event = {
+	id = eu4r_papacy.1
+	title = eu4r_papacy.1.t
+	desc = eu4r_papacy.1.desc
+	picture = RELIGION_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		tag = PAP
+	}
+
+	option = {
+		name = eu4r_papacy.1.a
+		eu4r_hold_papal_conclave_effect = yes
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# ---------------------------------------------------------------------------
+# 胜出通知：向新任教监弹出得分明细
+# ---------------------------------------------------------------------------
+country_event = {
+	id = eu4r_papacy.2
+	title = eu4r_papacy.2.t
+	desc = eu4r_papacy.2.desc
+	picture = RELIGION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_papacy.2.a
+		add_papal_influence = 10
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# ---------------------------------------------------------------------------
+# 常驻信息面板：枢机团支持度评估
+# ---------------------------------------------------------------------------
+country_event = {
+	id = eu4r_papacy.10
+	title = eu4r_papacy.10.t
+	desc = eu4r_papacy.10.desc
+	picture = RELIGION_eventPicture
+
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { exists = PAP }
+				set_variable = { which = eu4r_papal_leader_score which = PAP }
+			}
+			else = {
+				set_variable = { which = eu4r_papal_leader_score value = 0 }
+			}
+			set_variable = { which = eu4r_display_gap which = eu4r_papal_leader_score }
+			subtract_variable = { which = eu4r_display_gap which = eu4r_papal_score_total }
+		}
+	}
+
+	option = {
+		name = eu4r_papacy.10.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# ---------------------------------------------------------------------------
+# 武力摄政：全欧震动风味事件
+# ---------------------------------------------------------------------------
+country_event = {
+	id = eu4r_papacy.11
+	title = eu4r_papacy.11.t
+	desc = eu4r_papacy.11.desc
+	picture = CORRUPTION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_papacy.11.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# ---------------------------------------------------------------------------
+# 调度教廷金库：四选一 + 保底暂不调度
+# ---------------------------------------------------------------------------
+country_event = {
+	id = eu4r_papacy.20
+	title = eu4r_papacy.20.t
+	desc = eu4r_papacy.20.desc
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	# 1. 拨款资助圣战（需 500 金库）
+	option = {
+		name = eu4r_papacy.20.a
+		trigger = {
+			curia_treasury_size = 500
+		}
+		custom_tooltip = eu4r_papacy.20.a.tooltip
+		add_curia_treasury = -500
+		add_papal_influence = 25
+		add_country_modifier = {
+			name = eu4r_papal_crusade_patron
+			duration = 1095
+		}
+		hidden_effect = {
+			# 默认回退目标：本国
+			save_global_event_target_as = eu4r_crusade_target
+			set_variable = { which = eu4r_crusade_compare value = -9999 }
+
+			# 找出正在与非基督教徒交战、对我方好感最高的天主教国家
+			every_country = {
+				limit = {
+					religion = catholic
+					NOT = { tag = ROOT }
+					is_at_war = yes
+					at_war_with_religious_enemy = yes
+				}
+				eu4r_crusade_calc_opinion_effect = yes
+				set_variable = { which = eu4r_crusade_compare which = eu4r_crusade_opinion_value }
+				if = {
+					limit = {
+						check_variable = { which = eu4r_crusade_compare which = ROOT }
+					}
+					save_global_event_target_as = eu4r_crusade_target
+					ROOT = {
+						set_variable = { which = eu4r_crusade_compare which = PREV }
+					}
+				}
+			}
+
+			# 所有天主教国家对教廷金库调度者好感 +20
+			every_country = {
+				limit = {
+					religion = catholic
+					NOT = { tag = ROOT }
+				}
+				add_opinion = {
+					who = ROOT
+					modifier = eu4r_papal_gratitude_opinion
+				}
+			}
+		}
+		event_target:eu4r_crusade_target = {
+			add_treasury = 500
+			add_country_modifier = {
+				name = eu4r_crusade_fervor
+				duration = 730
+			}
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+
+	# 2. 兴建宗座大教堂（需 400 金库）
+	option = {
+		name = eu4r_papacy.20.b
+		trigger = {
+			curia_treasury_size = 400
+		}
+		custom_tooltip = eu4r_papacy.20.b.tooltip
+		add_curia_treasury = -400
+		hidden_effect = {
+			eu4r_pick_cathedral_province_effect = yes
+		}
+		event_target:eu4r_cathedral_province = {
+			if = {
+				limit = {
+					NOT = { has_building = temple }
+				}
+				add_building = temple
+			}
+			else_if = {
+				limit = {
+					NOT = { has_building = cathedral }
+				}
+				add_building = cathedral
+			}
+			else = {
+				add_base_tax = 1
+				add_base_production = 1
+			}
+			# 永久 +1 基础税收
+			add_base_tax = 1
+			add_province_modifier = {
+				name = eu4r_papal_cathedral_province
+				duration = -1
+			}
+		}
+		add_country_modifier = {
+			name = eu4r_papal_cathedral_patron
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+
+	# 3. 派遣宗座特使团（需 300 金库）
+	option = {
+		name = eu4r_papacy.20.c
+		trigger = {
+			curia_treasury_size = 300
+		}
+		add_curia_treasury = -300
+		every_country = {
+			limit = {
+				religion = catholic
+				capital_scope = {
+					continent = europe
+				}
+				NOT = { tag = ROOT }
+			}
+			add_aggressive_expansion = {
+				who = ROOT
+				value = -10
+				apply_calc = no
+			}
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+
+	# 4. 秘密截留公款（需 500 金库，35% 走漏风声）
+	option = {
+		name = eu4r_papacy.20.d
+		trigger = {
+			curia_treasury_size = 500
+		}
+		custom_tooltip = eu4r_papacy.20.d.tooltip
+		add_curia_treasury = -500
+		add_treasury = 500
+		add_corruption = 1.5
+		add_reform_desire = 0.025
+		random = {
+			chance = 35
+			every_country = {
+				limit = {
+					religion = catholic
+					NOT = { tag = ROOT }
+					is_rival = ROOT
+				}
+				add_casus_belli = {
+					target = ROOT
+					type = cb_insult
+					months = 120
+				}
+				add_opinion = {
+					who = ROOT
+					modifier = eu4r_curia_scandal_opinion
+					years = 10
+				}
+			}
+			country_event = {
+				id = eu4r_papacy.21
+			}
+		}
+		ai_chance = {
+			factor = 10
+		}
+	}
+
+	# 5. 保底：暂不调度
+	option = {
+		name = eu4r_papacy.20.e
+		ai_chance = {
+			factor = 5
+			modifier = {
+				factor = 0
+				curia_treasury_size = 300
+			}
+		}
+	}
+}
+
+# ---------------------------------------------------------------------------
+# 丑闻败露
+# ---------------------------------------------------------------------------
+country_event = {
+	id = eu4r_papacy.21
+	title = eu4r_papacy.21.t
+	desc = eu4r_papacy.21.desc
+	picture = CORRUPTION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_papacy.21.a
+		add_stability = -1
+		ai_chance = {
+			factor = 100
+		}
+	}
+}

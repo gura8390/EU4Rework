@@ -1,0 +1,225 @@
+# EventRework - 勃艮第/洛塔林吉亚（BUR/LOT）事件修正
+# 所有修正以 er_bur_ 开头，避免与原版冲突
+
+# 金羊毛宫廷：盛典与勋章，威服诸邦
+er_bur_golden_fleece_court = {
+	prestige = 0.5
+	diplomatic_reputation = 1
+}
+
+# 骑士团枢机：以勋贵兼理财赋军役
+er_bur_order_chancery = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 俭省宫廷：罢盛典、省赏赉以充军实
+er_bur_austere_court = {
+	land_maintenance_modifier = -0.05
+	build_cost = -0.05
+	prestige = -0.25
+}
+
+# 常备连队：领饷之兵，号令如一
+er_bur_standing_companies = {
+	discipline = 0.03
+	land_forcelimit_modifier = 0.05
+}
+
+# 勃艮第重炮：青铜炮队，攻坚摧垒
+er_bur_great_ordnance = {
+	artillery_power = 0.1
+	mil_tech_cost_modifier = -0.03
+}
+
+# 封建骑士征召：旧日军役，费省而制杂
+er_bur_feudal_host = {
+	cavalry_power = 0.1
+	land_maintenance_modifier = -0.05
+	discipline = -0.01
+}
+
+# 大特权：与诸领地共治，赋税出于众议
+er_bur_great_privilege = {
+	global_unrest = -1
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.03
+}
+
+# 公爵集权：收诸城之权，以常备军镇之
+er_bur_ducal_absolutism = {
+	discipline = 0.02
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 银行家信贷：以关税为质，举债募兵
+er_bur_bankers_credit = {
+	interest = 0.5
+}
+
+# 布鲁日疏浚：浚其海口，护行会旧市
+er_bur_bruges_sluice = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 安特卫普开埠：召天下商贾，立呢绒大市
+er_bur_antwerp_fair = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.06
+}
+
+# 行会旧规：严限外呢，护持本邦织户
+er_bur_guild_statutes = {
+	production_efficiency = 0.05
+	global_trade_power = -0.05
+}
+
+# 布鲁日运河：凿通船闸，使旧港复通海运
+er_bur_bruges_canal = {
+	trade_efficiency = 0.08
+	build_cost = -0.05
+}
+
+# 安特卫普交易所：万商云集，货单汇票流转
+er_bur_antwerp_bourse = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.05
+}
+
+# 佛兰德斯包税：以两市关税归公，行会包征
+er_bur_flemish_tax_farm = {
+	global_tax_modifier = 0.05
+	production_efficiency = -0.03
+}
+
+# 公债局：以城市税收为质，低息借金
+er_bur_annuity_office = {
+	interest = -0.5
+	global_tax_modifier = -0.03
+}
+
+# 银行家包征：许其包税铸币，以宽国库
+er_bur_financier_farm = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 市民银行：集股立号，自掌汇兑之利
+er_bur_civic_bank = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 洛塔林吉亚学士院：考订古史，重颁王统
+er_bur_lotharingian_chancery = {
+	adm_tech_cost_modifier = -0.03
+	prestige = 0.5
+}
+
+# 教皇加冕之请：持旧谱赴罗马，求正名分
+er_bur_papal_crown_claim = {
+	diplomatic_reputation = 1
+	prestige = 0.25
+}
+
+# 务实御前会议：不慕虚名，专修边备商约
+er_bur_pragmatic_councils = {
+	land_maintenance_modifier = -0.05
+	trade_efficiency = 0.03
+}
+
+# 洛塔林吉亚加冕：循古礼于旧都，昭告诸邦
+er_bur_crowned_king = {
+	prestige = 1
+	legitimacy = 0.5
+}
+
+# 等级议会拥戴：以宪章为约，共举王冠
+er_bur_elective_crown = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+	prestige = 0.25
+}
+
+# 谨慎大公：不称王号，仍握商路之实
+er_bur_prudent_duke = {
+	diplomatic_reputation = 1
+	trade_efficiency = 0.05
+}
+
+# 信仰宽令：诸教并存，唯禁聚众械斗
+er_bur_edict_of_toleration = {
+	tolerance_heretic = 1
+	tolerance_own = 1
+	global_unrest = -1
+}
+
+# 公教复振：尊天主教为正统，限异端之礼
+er_bur_catholic_restoration = {
+	tolerance_own = 1
+	tolerance_heretic = -2
+}
+
+# 低地自治议会：诸城自定教仪与税则
+er_bur_lowlands_states = {
+	global_tax_modifier = 0.04
+	stability_cost_modifier = -0.05
+}
+
+# 第戎学院征文：悬赏问学，纵其议论流布
+er_bur_academy_dijon = {
+	adm_tech_cost_modifier = -0.03
+	prestige = 0.5
+}
+
+# 审定刊本：令教会删改，抑其讥讽时政
+er_bur_censored_academy = {
+	stability_cost_modifier = -0.05
+	idea_cost = 0.03
+}
+
+# 禁毁征文：罢其讲席，以靖人心
+er_bur_suppressed_press = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 勃艮第运河：联索恩与塞纳，酒桶直下巴黎
+er_bur_burgundy_canal = {
+	trade_efficiency = 0.08
+	build_cost = -0.05
+}
+
+# 酒业行会：定园等与酿法，专其厚利
+er_bur_vineyard_ordnance = {
+	production_efficiency = 0.05
+	global_tax_modifier = 0.02
+}
+
+# 酒税与过闸费：加征于酒商，以充府库
+er_bur_wine_excise = {
+	global_tax_modifier = 0.05
+	trade_efficiency = -0.03
+}
+
+# 立宪约章：开全领地三级会议，与民共治
+er_bur_constitutional_pact = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+	prestige = -0.25
+}
+
+# 开明专制：借革命之乱，收诸城特权
+er_bur_enlightened_despotism = {
+	global_tax_modifier = 0.05
+	global_unrest = 2
+}
+
+# 革命协约：与革命法兰西结盟通商以固边圉
+er_bur_revolutionary_entente = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = -1
+	global_unrest = 1
+}

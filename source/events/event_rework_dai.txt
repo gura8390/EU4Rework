@@ -1,0 +1,817 @@
+namespace = event_rework_dai
+
+# EventRework - 大越（DAI）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 4 组事件链
+# 已核实省份：613 东京/升龙（Dong Kinh）、610 清化（Thanh Hoa）、607 毗阇耶/占婆（Vijaya）
+
+# ===== 地理大发现时代 1/3：《洪德律》的编纂（事件链一 1/2） =====
+country_event = {
+	id = event_rework_dai.1
+	title = event_rework_dai.1.title
+	desc = event_rework_dai.1.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = DAI
+		is_year = 1444
+		NOT = { is_year = 1500 }
+		owns_core_province = 613
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_dai.1.a
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_dai_hong_duc_code
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.1.b
+		add_treasury = 75
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_dai_land_registers
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.2
+			days = 330
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.1.c
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_dai_confucian_exams
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.2
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：进士题名与国子监（事件链一 2/2） =====
+country_event = {
+	id = event_rework_dai.2
+	title = event_rework_dai.2.title
+	desc = event_rework_dai.2.desc
+	picture = UNIVERSITY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_dai.2.a
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_dai_exam_quota
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.2.b
+		add_treasury = -50
+		add_prestige = 5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_dai_scholar_endowment
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.2.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_dai_noble_quota
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：升龙三十六行坊 =====
+country_event = {
+	id = event_rework_dai.3
+	title = event_rework_dai.3.title
+	desc = event_rework_dai.3.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = DAI
+		is_year = 1450
+		NOT = { is_year = 1530 }
+		owns_core_province = 613
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_dai.3.a
+		add_treasury = 50
+		add_mercantilism = 2
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_dai_guild_streets
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.3.b
+		add_treasury = -75
+		add_prestige = 5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_dai_state_ceramics
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.3.c
+		add_treasury = -50
+		add_dip_power = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_dai_hanoi_riverport
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：红河三角洲的堤防 =====
+country_event = {
+	id = event_rework_dai.4
+	title = event_rework_dai.4.title
+	desc = event_rework_dai.4.desc
+	picture = FARMING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = DAI
+		is_year = 1530
+		NOT = { is_year = 1610 }
+		OR = {
+			owns_core_province = 613
+			owns_core_province = 610
+		}
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_dai.4.a
+		add_treasury = -75
+		add_stability = 1
+		add_country_modifier = {
+			name = er_dai_royal_dykes
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.4.b
+		add_treasury = 75
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_dai_village_dykes
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.4.c
+		add_treasury = -50
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_dai_double_crop
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：南进屯垦与占婆故地（事件链二 1/2） =====
+country_event = {
+	id = event_rework_dai.5
+	title = event_rework_dai.5.title
+	desc = event_rework_dai.5.desc
+	picture = CONQUEST_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = DAI
+		is_year = 1530
+		NOT = { is_year = 1610 }
+		owns_core_province = 607
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_dai.5.a
+		add_treasury = -50
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_dai_don_dien
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.6
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.5.b
+		add_treasury = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_dai_cham_accord
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.6
+			days = 330
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.5.c
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_dai_sinicize_vijaya
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.6
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：毗阇耶的新县（事件链二 2/2） =====
+country_event = {
+	id = event_rework_dai.6
+	title = event_rework_dai.6.title
+	desc = event_rework_dai.6.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_dai.6.a
+		add_treasury = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_dai_tolerant_vijaya
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.6.b
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_dai_vijaya_fortress
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.6.c
+		add_treasury = -75
+		add_manpower = 4
+		add_country_modifier = {
+			name = er_dai_viet_settlers
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：权臣与藩镇（事件链三 1/2） =====
+country_event = {
+	id = event_rework_dai.7
+	title = event_rework_dai.7.title
+	desc = event_rework_dai.7.desc
+	picture = CIVIL_WAR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = DAI
+		is_year = 1610
+		NOT = { is_year = 1680 }
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_dai.7.a
+		add_treasury = 75
+		add_mil_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_dai_crown_army
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.8
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.7.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_dai_hereditary_lords
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.8
+			days = 330
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.7.c
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_dai_tax_relief
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.8
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：会安的火器与商船（事件链三 2/2） =====
+country_event = {
+	id = event_rework_dai.8
+	title = event_rework_dai.8.title
+	desc = event_rework_dai.8.desc
+	picture = HARBOUR_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_dai.8.a
+		add_treasury = 100
+		add_mercantilism = 2
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_dai_hoi_an_port
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.8.b
+		add_treasury = -75
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_dai_hoi_an_foundry
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.8.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_dai_controlled_trade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：士绅、乡约与村社 =====
+country_event = {
+	id = event_rework_dai.9
+	title = event_rework_dai.9.title
+	desc = event_rework_dai.9.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = DAI
+		is_year = 1640
+		NOT = { is_year = 1712 }
+		owns_core_province = 613
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_dai.9.a
+		add_stability = 1
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_dai_village_compacts
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.9.b
+		add_treasury = 100
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_dai_communal_land_audit
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.9.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_dai_local_notables
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：西山烽火与农民军潮（事件链四 1/2） =====
+country_event = {
+	id = event_rework_dai.10
+	title = event_rework_dai.10.title
+	desc = event_rework_dai.10.desc
+	picture = CIVIL_WAR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = DAI
+		is_year = 1740
+		NOT = { is_year = 1800 }
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_dai.10.a
+		add_treasury = -100
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_dai_relief_land_reform
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.11
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.10.b
+		add_treasury = 50
+		add_manpower = 4
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_dai_amnesty_militia
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.11
+			days = 330
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.10.c
+		add_treasury = -50
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_dai_royal_counterattack
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_dai.11
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：中兴之治与北城徭役（事件链四 2/2） =====
+country_event = {
+	id = event_rework_dai.11
+	title = event_rework_dai.11.title
+	desc = event_rework_dai.11.desc
+	picture = REFORM_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_dai.11.a
+		add_treasury = -75
+		add_stability = 1
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_dai_bac_thanh_recovery
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.11.b
+		add_treasury = -125
+		add_prestige = 10
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_dai_restoration_works
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_dai.11.c
+		add_treasury = 50
+		add_mil_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_dai_garrison_registers
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：近代海防与中南半岛外交 =====
+country_event = {
+	id = event_rework_dai.12
+	title = event_rework_dai.12.title
+	desc = event_rework_dai.12.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = DAI
+		is_year = 1790
+		NOT = { is_year = 1821 }
+		owns_core_province = 613
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_dai.12.a
+		add_treasury = -100
+		add_mil_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_dai_french_advisors
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.12.b
+		add_treasury = -25
+		add_dip_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_dai_indochina_diplomacy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_dai.12.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_dai_restrictive_seas
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

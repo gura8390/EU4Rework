@@ -1,0 +1,1134 @@
+namespace = event_rework_mos
+
+# EventRework - 莫斯科/俄罗斯（MOS）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 3 组事件链
+# 已核实省份：295 莫斯科、310 诺夫哥罗德、33 涅瓦
+# 兼容俄罗斯（RUS），成立俄罗斯后仍可触发
+
+# ===== 地理大发现时代 1/3：第三罗马 =====
+country_event = {
+	id = event_rework_mos.1
+	title = event_rework_mos.1.title
+	desc = event_rework_mos.1.desc
+	picture = RELIGION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1444
+		NOT = { is_year = 1520 }
+		owns_core_province = 295
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_mos.1.a
+		add_treasury = -100
+		add_prestige = 15
+		add_country_modifier = {
+			name = er_mos_third_rome
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.1.b
+		add_dip_power = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_byzantine_marriage
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mos.1.c
+		add_treasury = 100
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_mos_pragmatic_rule
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：诺夫哥罗德的商团（事件链一 1/2） =====
+country_event = {
+	id = event_rework_mos.2
+	title = event_rework_mos.2.title
+	desc = event_rework_mos.2.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1471
+		NOT = { is_year = 1530 }
+		owns_core_province = 310
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_mos.2.a
+		add_mil_power = 50
+		add_stability = -1
+		310 = {
+			add_province_modifier = {
+				name = er_mos_novgorod_annex
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_mos.3
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.2.b
+		add_treasury = 150
+		add_dip_power = 25
+		310 = {
+			add_province_modifier = {
+				name = er_mos_novgorod_tribute
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_mos.3
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mos.2.c
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_mos_hanse_treaty
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：商团的安置（事件链一 2/2） =====
+country_event = {
+	id = event_rework_mos.3
+	title = event_rework_mos.3.title
+	desc = event_rework_mos.3.desc
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mos.3.a
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_mos_resettled_merchants
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.3.b
+		add_treasury = 100
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_mos_novgorod_port
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mos.3.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_merchant_privilege
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：特辖制（事件链二 1/2） =====
+country_event = {
+	id = event_rework_mos.4
+	title = event_rework_mos.4.title
+	desc = event_rework_mos.4.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1565
+		NOT = { is_year = 1610 }
+		owns_core_province = 295
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_mos.4.a
+		add_absolutism = 5
+		add_stability = -2
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_mos_oprichnina
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_mos.5
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mos.4.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_mos_limited_terror
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_mos.5
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.4.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_mos_noble_council
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：恐怖之后（事件链二 2/2） =====
+country_event = {
+	id = event_rework_mos.5
+	title = event_rework_mos.5.title
+	desc = event_rework_mos.5.desc
+	picture = CIVIL_WAR_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mos.5.a
+		add_stability = 2
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_mos_restore_old_families
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mos.5.b
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mos_continue_purge
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.5.c
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_mos_zemsky_sobor
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：西伯利亚的毛皮 =====
+country_event = {
+	id = event_rework_mos.6
+	title = event_rework_mos.6.title
+	desc = event_rework_mos.6.desc
+	picture = TRADE_GOODS_FURS_FISH_AND_SALT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1580
+		NOT = { is_year = 1650 }
+		owns_core_province = 295
+	}
+	mean_time_to_happen = {
+		months = 84
+	}
+
+	option = {
+		name = event_rework_mos.6.a
+		add_mil_power = 50
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_mos_siberian_fur
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.6.b
+		add_treasury = 200
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_mos_fur_monopoly
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mos.6.c
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_mos_siberian_trade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：罗曼诺夫的新朝 =====
+country_event = {
+	id = event_rework_mos.7
+	title = event_rework_mos.7.title
+	desc = event_rework_mos.7.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1613
+		NOT = { is_year = 1680 }
+		owns_core_province = 295
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_mos.7.a
+		add_stability = 2
+		add_country_modifier = {
+			name = er_mos_romanov_sobor
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.7.b
+		add_mil_power = 50
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_mos_service_nobility
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mos.7.c
+		add_dip_power = 50
+		add_prestige = -5
+		add_country_modifier = {
+			name = er_mos_polish_peace
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：彼得西游（事件链三 1/2） =====
+country_event = {
+	id = event_rework_mos.8
+	title = event_rework_mos.8.title
+	desc = event_rework_mos.8.desc
+	picture = EXPLORERS_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1697
+		NOT = { is_year = 1725 }
+		owns_core_province = 295
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_mos.8.a
+		add_treasury = -150
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_mos_grand_embassy
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_mos.9
+			days = 360
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mos.8.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_mos_foreign_study
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_mos.9
+			days = 420
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.8.c
+		add_treasury = 100
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_cancel_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：涅瓦河口的城（事件链三 2/2） =====
+country_event = {
+	id = event_rework_mos.9
+	title = event_rework_mos.9.title
+	desc = event_rework_mos.9.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mos.9.a
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mos_st_petersburg
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.9.b
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_mos_peter_paul_fort
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mos.9.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_mos_gradual_construction
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：官秩表与海军部 =====
+country_event = {
+	id = event_rework_mos.10
+	title = event_rework_mos.10.title
+	desc = event_rework_mos.10.desc
+	picture = ADVISOR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1722
+		owns_core_province = 33
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_mos.10.a
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_mos_table_of_ranks
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mos.10.b
+		add_treasury = -150
+		add_navy_tradition = 10
+		33 = {
+			add_province_modifier = {
+				name = er_mos_admiralty_yards
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.10.c
+		add_treasury = 150
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_old_ways
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：法典委员会 =====
+country_event = {
+	id = event_rework_mos.11
+	title = event_rework_mos.11.title
+	desc = event_rework_mos.11.desc
+	picture = SEJM_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1767
+		owns_core_province = 295
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_mos.11.a
+		add_adm_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mos_nakaz
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mos.11.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_consultative_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.11.c
+		add_absolutism = 5
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_mos_absolutist_rule
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：十二月党前夜 =====
+country_event = {
+	id = event_rework_mos.12
+	title = event_rework_mos.12.title
+	desc = event_rework_mos.12.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1815
+		owns_core_province = 295
+	}
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	option = {
+		name = event_rework_mos.12.a
+		add_stability = -2
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_mos_liberal_societies
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.12.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_strict_censorship
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.12.c
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_mos_limited_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链一 1/3：混乱时代前夜与波雅尔大贵族博弈（1550-1620） =====
+country_event = {
+	id = event_rework_mos.13
+	title = event_rework_mos.13.title
+	desc = event_rework_mos.13.desc
+	picture = FAMINE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1550
+		NOT = { is_year = 1625 }
+		owns_core_province = 295
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_mos.13.a
+		add_treasury = -100
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_famine_relief
+			duration = -1
+		}
+		set_country_flag = mos_famine_relief
+		country_event = {
+			id = event_rework_mos.14
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.13.b
+		add_treasury = 25
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_mos_cossack_enlistment
+			duration = -1
+		}
+		set_country_flag = mos_cossack_enlistment
+		country_event = {
+			id = event_rework_mos.14
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.13.c
+		add_treasury = 50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_mos_boyar_levies
+			duration = -1
+		}
+		set_country_flag = mos_boyar_levies
+		country_event = {
+			id = event_rework_mos.14
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链一 2/3：杜马与哥萨克各自拥立 =====
+country_event = {
+	id = event_rework_mos.14
+	title = event_rework_mos.14.title
+	desc = event_rework_mos.14.desc
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mos.14.a
+		add_dip_power = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_zemsky_election
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_famine_relief }
+			add_dip_power = 50
+		}
+		set_country_flag = mos_zemsky_election
+		country_event = {
+			id = event_rework_mos.15
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.14.b
+		add_treasury = 50
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_mos_boyar_duma_coup
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_boyar_levies }
+			add_treasury = 50
+		}
+		set_country_flag = mos_boyar_duma_coup
+		country_event = {
+			id = event_rework_mos.15
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.14.c
+		add_mil_power = 50
+		add_stability = -2
+		add_country_modifier = {
+			name = er_mos_cossack_tsar
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_cossack_enlistment }
+			add_mil_power = 50
+		}
+		set_country_flag = mos_cossack_tsar
+		country_event = {
+			id = event_rework_mos.15
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链一 3/3：全俄缙绅会议定鼎 =====
+country_event = {
+	id = event_rework_mos.15
+	title = event_rework_mos.15.title
+	desc = event_rework_mos.15.desc
+	picture = SEJM_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mos.15.a
+		add_dip_power = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_charter_of_estates
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_zemsky_election }
+			add_dip_power = 50
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.15.b
+		add_treasury = 100
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_serfdom_settlement
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_boyar_duma_coup }
+			add_treasury = 50
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.15.c
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mos_third_rome_autocracy
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_cossack_tsar }
+			add_mil_power = 25
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链二 1/3：北方窗口与欧化官僚帝国（1700-1805） =====
+country_event = {
+	id = event_rework_mos.16
+	title = event_rework_mos.16.title
+	desc = event_rework_mos.16.desc
+	picture = REFORM_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = MOS
+			tag = RUS
+		}
+		is_year = 1700
+		NOT = { is_year = 1805 }
+		owns_core_province = 295
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_mos.16.a
+		add_treasury = 75
+		add_adm_power = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mos_beard_tax_and_schools
+			duration = -1
+		}
+		set_country_flag = mos_beard_edict
+		country_event = {
+			id = event_rework_mos.17
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.16.b
+		add_treasury = -50
+		add_mil_power = 25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_mos_rank_table_reform
+			duration = -1
+		}
+		set_country_flag = mos_service_rank
+		country_event = {
+			id = event_rework_mos.17
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mos.16.c
+		add_treasury = -25
+		add_mil_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mos_gradual_westernization
+			duration = -1
+		}
+		set_country_flag = mos_gradual_westernization
+		country_event = {
+			id = event_rework_mos.17
+			days = 360
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链二 2/3：守旧派与新贵冲突 =====
+country_event = {
+	id = event_rework_mos.17
+	title = event_rework_mos.17.title
+	desc = event_rework_mos.17.desc
+	picture = ACCUSATION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mos.17.a
+		add_treasury = 100
+		add_adm_power = 50
+		add_stability = -2
+		add_country_modifier = {
+			name = er_mos_senate_and_ministries
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_service_rank }
+			add_adm_power = 25
+		}
+		set_country_flag = mos_radical_eurasian_reform
+		country_event = {
+			id = event_rework_mos.18
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.17.b
+		add_stability = 1
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_mos_noble_compromise
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_gradual_westernization }
+			add_stability = 1
+		}
+		set_country_flag = mos_noble_compromise
+		country_event = {
+			id = event_rework_mos.18
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.17.c
+		add_treasury = 50
+		add_adm_power = 25
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_mos_service_bureaucracy
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_beard_edict }
+			add_adm_power = 25
+		}
+		set_country_flag = mos_service_bureaucracy
+		country_event = {
+			id = event_rework_mos.18
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链二 3/3：欧化专制帝国定型 =====
+country_event = {
+	id = event_rework_mos.18
+	title = event_rework_mos.18.title
+	desc = event_rework_mos.18.desc
+	picture = BIG_BOOK_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mos.18.a
+		add_treasury = -50
+		add_adm_power = 50
+		add_mil_power = 25
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_mos_europeanized_autocracy
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_radical_eurasian_reform }
+			add_mil_power = 25
+		}
+		if = {
+			limit = { has_country_flag = mos_service_bureaucracy }
+			add_treasury = 50
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mos.18.b
+		add_stability = 1
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_mos_dual_russia
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_noble_compromise }
+			add_stability = 1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mos.18.c
+		add_stability = 1
+		add_treasury = 75
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_mos_old_russia_reaction
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mos_gradual_westernization }
+			add_stability = 1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

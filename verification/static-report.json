@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "stats": {
+    "txt_files": 264,
+    "gfx_files": 1,
+    "event_files": 217,
+    "decision_files": 2,
+    "great_project_files": 2,
+    "modifier_files": 40,
+    "localisation_keys": 6754
+  },
+  "error_count": 0,
+  "errors": []
+}

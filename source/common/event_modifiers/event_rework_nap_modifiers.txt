@@ -1,0 +1,219 @@
+# EventRework - 那不勒斯/两西西里（NAP/TTS）事件修正
+# 所有修正以 er_nap_ 开头，避免与原版冲突
+
+# 王军讨逆：亲率王军收男爵城堡，废其私战之权
+er_nap_crown_army_asserted = {
+	land_forcelimit_modifier = 0.05
+	discipline = 0.02
+}
+
+# 男爵之约：召男爵入朝，以年金联姻换其效忠
+er_nap_baronial_accord = {
+	diplomatic_reputation = 1
+	stability_cost_modifier = -0.03
+}
+
+# 厚赂息兵：以官爵商利安抚叛党首领
+er_nap_appeasement = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = -0.02
+}
+
+# 王室财政署：清丈男爵封地，按亩征税编册
+er_nap_royal_treasury = {
+	global_tax_modifier = 0.04
+	adm_tech_cost_modifier = -0.03
+}
+
+# 王室法官与常备民兵：废男爵司法私权
+er_nap_royal_justice = {
+	stability_cost_modifier = -0.05
+	land_forcelimit_modifier = 0.05
+}
+
+# 封建契约：许男爵输金助饷而留自治之权
+er_nap_feudal_contract = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 人文法学：厚给大学，广聘人文法学家重订法典
+er_nap_humanist_law = {
+	adm_tech_cost_modifier = -0.03
+	global_institution_spread = 0.03
+}
+
+# 人文文书院：召人文主义者掌文书外交，以典雅拉丁文草诏
+er_nap_humanist_chancery = {
+	diplomatic_reputation = 1
+	idea_cost = -0.03
+}
+
+# 经院旧学：省大学之资以充军费，仍以经院旧学为教
+er_nap_scholastic_campus = {
+	state_maintenance_modifier = -0.05
+	adm_tech_cost_modifier = 0.03
+}
+
+# 阿马尔菲海法：重颁古海法，设海事法庭护本国船主
+er_nap_amalfi_code = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.04
+}
+
+# 谷物航运：扩建仓栈码头，许外邦商船载运西西里谷物
+er_nap_grain_shipping = {
+	trade_efficiency = 0.05
+	global_tax_modifier = 0.02
+}
+
+# 谷物出口重税：禁外邦船直运，厚课出口以充王库
+er_nap_grain_excise = {
+	global_tax_modifier = 0.04
+	trade_efficiency = -0.03
+}
+
+# 联合桨帆舰队：造桨帆船巡弋第勒尼安海
+er_nap_galley_fleet = {
+	naval_forcelimit = 0.1
+	naval_morale = 0.05
+}
+
+# 沿岸协防：与西班牙及医院骑士团协防，岁纳协饷
+er_nap_coastal_league = {
+	diplomatic_reputation = 1
+	trade_efficiency = 0.04
+}
+
+# 私掠船：许沿岸市镇自募私掠，以掳获之利代饷
+er_nap_privateers = {
+	global_trade_power = 0.05
+	naval_morale = -0.05
+}
+
+# 丝绸工坊：弛新机之禁，招北意与法兰西匠师
+er_nap_silk_workshops = {
+	production_efficiency = 0.06
+	trade_efficiency = 0.03
+}
+
+# 行会旧业：严禁外机，定丝绸之价以安工匠
+er_nap_guild_monopoly = {
+	production_efficiency = 0.04
+	trade_efficiency = -0.04
+}
+
+# 官营丝织工场：募工织造，尽收其利归王室
+er_nap_royal_silk_manufactory = {
+	global_tax_modifier = 0.04
+	production_efficiency = -0.02
+}
+
+# 罢渔市新税：罢新加之渔市果品税，与市民谈判
+er_nap_tax_concession = {
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}
+
+# 弹压起义：调西班牙驻军夜袭，尽诛首领以复秩序
+er_nap_revolt_crushed = {
+	global_tax_modifier = 0.03
+	global_unrest = 2
+}
+
+# 市民民兵：招抚起义民众为市民民兵，许其参与市政
+er_nap_civic_militia = {
+	manpower_recovery_speed = 0.1
+	global_unrest = -1
+	diplomatic_reputation = -1
+}
+
+# 火山赈济：拨帑赈灾、重建村镇，豁免灾区赋税
+er_nap_vesuvius_relief = {
+	stability_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+# 火山灰沃土：招商开垦灰壤，许移民免赋领种
+er_nap_ash_estates = {
+	global_tax_modifier = 0.03
+	production_efficiency = 0.03
+}
+
+# 王室工程局：借重建筑渠修路、清丈田界
+er_nap_reconstruction_board = {
+	build_cost = -0.05
+	development_cost = -0.03
+}
+
+# 音乐学院：厚养四所音乐学院，广招各地天才
+er_nap_conservatories = {
+	prestige = 0.5
+	idea_cost = -0.03
+}
+
+# 王室歌剧院：重修大剧院，厚聘名伶与乐师
+er_nap_royal_theatre = {
+	prestige = 0.5
+	global_tax_modifier = 0.02
+}
+
+# 罢乐府之费：省艺文之费以充军需赈济
+er_nap_plain_budget = {
+	state_maintenance_modifier = -0.05
+	prestige = -0.25
+}
+
+# 王室古物局：系统发掘庞贝与赫库兰尼姆，藏于王宫
+er_nap_royal_antiquities = {
+	prestige = 0.5
+	global_institution_spread = 0.03
+}
+
+# 开放遗址：广邀各国学者画师摹拓，刊行图录
+er_nap_open_excavations = {
+	idea_cost = -0.03
+	diplomatic_reputation = 1
+}
+
+# 鬻卖古物：变卖出土古物以充府库，禁民间私掘
+er_nap_ruin_trade = {
+	global_tax_modifier = 0.03
+	adm_tech_cost_modifier = 0.03
+}
+
+# 仿古瓷窑：设王室瓷器工场，仿古陶瓶行销诸国
+er_nap_porcelain_works = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.04
+}
+
+# 新古典博物馆：立公共博物馆，编印庞贝图录
+er_nap_neoclassical_museum = {
+	global_institution_spread = 0.03
+	idea_cost = -0.03
+}
+
+# 私家收藏：听贵族私藏古物，官征交易之税
+er_nap_private_collectors = {
+	global_tax_modifier = 0.03
+	prestige = 0.25
+}
+
+# 波旁开明改革：废封建捐税、裁并修院、推广丝坊学校
+er_nap_bourbon_reforms = {
+	global_tax_modifier = 0.04
+	development_cost = -0.03
+}
+
+# 帕特诺佩共和：颁宪法、废封建特权，与共和派共组共和
+er_nap_parthenopean_constitution = {
+	stability_cost_modifier = -0.05
+	trade_efficiency = 0.04
+}
+
+# 波旁复辟：倚奥地利与教皇之兵，恢复波旁旧制
+er_nap_restoration_absolutism = {
+	global_tax_modifier = 0.03
+	global_unrest = 2
+}

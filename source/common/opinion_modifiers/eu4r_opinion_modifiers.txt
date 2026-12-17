@@ -1,0 +1,15 @@
+# EU4 Rework - 教廷系统好感修正
+# 被武力夺取教廷者：所有其他天主教国家对其好感 -50，持续 20 年（add_opinion 使用 years = 20）。
+eu4r_usurped_papacy_opinion = {
+	opinion = -50
+}
+
+# 资助圣战：所有天主教国家对教廷金库调度者好感 +20。
+eu4r_papal_gratitude_opinion = {
+	opinion = 20
+}
+
+# 秘密截留公款走漏风声：天主教宿敌对截留者好感 -30。
+eu4r_curia_scandal_opinion = {
+	opinion = -30
+}

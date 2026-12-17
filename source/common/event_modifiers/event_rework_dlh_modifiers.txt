@@ -1,0 +1,218 @@
+# EventRework - 德里/印度斯坦（DLH）事件修正
+# 所有修正以 er_dlh_ 开头，避免与原版冲突
+
+# 清丈采邑：核其军额，虚籍尽汰
+er_dlh_iqta_survey = {
+	global_tax_modifier = 0.04
+	state_maintenance_modifier = -0.03
+}
+
+# 以现金代役：埃米尔受俸于库，兵则募之于市
+er_dlh_cash_salary = {
+	manpower_recovery_speed = 0.05
+	global_tax_modifier = 0.02
+}
+
+# 仍循旧例：旧族得安，而军籍渐虚
+er_dlh_old_iqta = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.02
+}
+
+# 削其世袭：采邑还于苏丹，另授有功
+er_dlh_abolish_jagir = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 许其世袭：旧族得安，而王命难行
+er_dlh_hereditary_jagir = {
+	cavalry_cost = -0.05
+	yearly_corruption = 0.1
+}
+
+# 分其采邑于新军：兵得田则战，将失田则怨
+er_dlh_new_army_lands = {
+	local_manpower = 0.15
+	global_unrest = -1
+}
+
+# 大干道：自德里至喀布尔，驿舍相望
+er_dlh_grand_trunk = {
+	trade_efficiency = 0.05
+	build_cost = -0.05
+}
+
+# 银卢比：一其轻重，四方之货皆准此
+er_dlh_rupee = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.05
+}
+
+# 仍用旧钱：听其自便，而市价不一
+er_dlh_old_coinage = {
+	global_tax_modifier = 0.03
+	trade_efficiency = -0.03
+}
+
+# 拉合尔官坊：机杼之声，昼夜不绝
+er_dlh_lahore_karkhana = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 商人包织：预付其本，收其成布
+er_dlh_merchant_weavers = {
+	production_efficiency = 0.05
+	trade_efficiency = 0.04
+}
+
+# 织工行会：定其价、限其额
+er_dlh_weaver_guild = {
+	global_unrest = -1
+	production_efficiency = -0.02
+}
+
+# 容其教：免其人税，许其自聚
+er_dlh_tolerant_sikh = {
+	tolerance_heretic = 1
+	global_unrest = -1
+}
+
+# 抑其教：禁其聚众，收其经典
+er_dlh_suppress_sikh = {
+	tolerance_own = 1
+	global_missionary_strength = 0.02
+}
+
+# 两存而调停：不偏一教，事缓而人心平
+er_dlh_balanced_faith = {
+	stability_cost_modifier = -0.05
+	tolerance_heretic = 0.5
+}
+
+# 河间灌渠：引恒河之水，田得两熟
+er_dlh_doab_canals = {
+	local_manpower = 0.15
+	local_tax_modifier = 0.15
+}
+
+# 募工修渠：以钱雇夫，工速而费重
+er_dlh_hired_labor = {
+	build_cost = -0.05
+	development_cost = -0.03
+}
+
+# 许地主自修：官不与闻，田亦稍治
+er_dlh_landlord_canals = {
+	production_efficiency = 0.04
+	global_tax_modifier = -0.02
+}
+
+# 波斯官话：文移往还，皆用此体
+er_dlh_persian_court = {
+	adm_tech_cost_modifier = -0.04
+	prestige = 0.5
+}
+
+# 乌尔都语并用：军中市井，皆通其语
+er_dlh_urdu_chancery = {
+	global_institution_spread = 0.05
+	dip_tech_cost_modifier = -0.04
+}
+
+# 仍用地方语：吏民称便，而政令不一
+er_dlh_vernacular = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 立商馆、定关税：舶至则验，货则征之
+er_dlh_customs_house = {
+	global_tax_modifier = 0.04
+	trade_efficiency = 0.04
+}
+
+# 禁其入港：拒于门外，而利归他国
+er_dlh_closed_ports = {
+	global_unrest = -1
+	trade_efficiency = -0.04
+}
+
+# 取其税：许其通商，岁收其额
+er_dlh_tariff_income = {
+	global_tax_modifier = 0.05
+	trade_efficiency = 0.03
+}
+
+# 设海关：置吏于口，籍其货数
+er_dlh_customs_board = {
+	global_tax_modifier = 0.04
+	global_trade_power = 0.05
+}
+
+# 许东印度公司居留：岁得租金，而主权渐移
+er_dlh_eic_factory = {
+	trade_efficiency = 0.06
+	prestige = -0.25
+}
+
+# 禁其私贩：严其巡缉，而商旅苦之
+er_dlh_anti_smuggling = {
+	global_tax_modifier = 0.03
+	global_unrest = 1
+}
+
+# 讨其邦国：以兵威削其城，而四方皆叛
+er_dlh_curb_confederacy = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 与之结盟：许其自治，岁输其贡
+er_dlh_league_pact = {
+	diplomatic_reputation = 1
+	global_tax_modifier = -0.02
+}
+
+# 许其自治：地方得安，而中央之令不行
+er_dlh_provincial_autonomy = {
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}
+
+# 练火枪兵：列队齐射，进退有法
+er_dlh_sepoy_drill = {
+	discipline = 0.03
+	infantry_power = 0.05
+}
+
+# 清丈田亩：按亩起科，隐田尽出
+er_dlh_land_revenue = {
+	global_tax_modifier = 0.05
+	state_maintenance_modifier = -0.02
+}
+
+# 借兵于欧商：以关税为质，得钱而失利
+er_dlh_foreign_loans = {
+	interest = -1
+	trade_efficiency = -0.03
+}
+
+# 募欧教习：授以阵法、炮术
+er_dlh_european_instructors = {
+	discipline = 0.02
+	land_morale = 0.03
+}
+
+# 自铸火枪：立炉于都，不假于外
+er_dlh_local_arsenal = {
+	infantry_power = 0.05
+	build_cost = -0.04
+}
+
+# 仍恃骑兵与战象：马力之雄，而火器之利未得
+er_dlh_cavalry_elephants = {
+	cavalry_cost = -0.05
+	land_morale = 0.03
+}

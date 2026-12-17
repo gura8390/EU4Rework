@@ -1,0 +1,218 @@
+# EventRework - 阿育陀耶/暹罗（AYU/SIA）事件修正
+# 所有修正以 er_ayu_ 开头，避免与原版冲突
+
+# 萨迪纳品级：按爵秩授田食禄，定朝仪与徭役之等
+er_ayu_sakdina_ranks = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = 0.03
+}
+
+# 白象之瑞：厚养白象与宫廷仪仗，铸白象徽记以彰王德
+er_ayu_white_elephant = {
+	legitimacy = 0.5
+	prestige = 0.25
+}
+
+# 王室直辖田：收无主田与隐户为王室直辖，按丁授田
+er_ayu_crown_lands = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 素可泰法灯：厚修古寺，延请高僧讲经，敕译巴利文三藏
+er_ayu_sukhothai_dhamma = {
+	prestige = 0.5
+	stability_cost_modifier = -0.03
+}
+
+# 僧官品秩：令僧团隶属王廷，清查寺田僧籍
+er_ayu_sangha_admin = {
+	global_tax_modifier = 0.03
+	legitimacy = 0.25
+}
+
+# 锡兰求法：遣使赴锡兰求法，迎佛牙舍利，广建戒堂
+er_ayu_lanka_ordination = {
+	diplomatic_reputation = 1
+	prestige = 0.25
+}
+
+# 吉兰丹宗主权：遣象兵战船南下，责其贡赋
+er_ayu_kelantan_suzerainty = {
+	land_forcelimit_modifier = 0.05
+	prestige = 0.25
+}
+
+# 马来互市：厚赐金帛、开港互市，以商利羁縻马来诸邦
+er_ayu_malay_trade = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.04
+}
+
+# 吉兰丹关税：承认其自治，立商馆收关税
+er_ayu_kelantan_toll = {
+	global_tax_modifier = 0.04
+	global_trade_power = 0.03
+}
+
+# 湄南河商港：开阿育陀耶为国际商港，设港务官抽税
+er_ayu_river_port = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 王室帆船：以王室帆船垄断苏木、象牙与锡之出口
+er_ayu_royal_junks = {
+	global_tax_modifier = 0.04
+	trade_efficiency = -0.03
+}
+
+# 限制口岸：只许指定商馆入港，课以重税
+er_ayu_restricted_ports = {
+	global_tax_modifier = 0.04
+	trade_efficiency = -0.04
+}
+
+# 华商港务官：委华商包征商税与船钞，岁纳定额
+er_ayu_chinese_tax_farmers = {
+	trade_efficiency = 0.05
+	yearly_corruption = 0.05
+}
+
+# 皇家商馆：以王室帆船与华商合股，共分其利
+er_ayu_royal_trading_house = {
+	trade_efficiency = 0.07
+	global_trade_power = 0.04
+}
+
+# 诸商分利：限华商船数，另招马来与印度商贾以分其势
+er_ayu_divided_trade = {
+	stability_cost_modifier = -0.03
+	trade_efficiency = 0.03
+}
+
+# 战象方阵：厚养战象与象奴，编为中军，配以火铳手
+er_ayu_war_elephants = {
+	cavalry_power = 0.1
+	land_forcelimit_modifier = 0.05
+}
+
+# 边府民兵：北境筑栅设戍，编边民为府兵
+er_ayu_frontier_militia = {
+	global_manpower_modifier = 0.15
+	manpower_recovery_speed = 0.1
+}
+
+# 西洋炮手：募葡萄牙与马来炮手，教习火铳与城防
+er_ayu_portuguese_gunners = {
+	artillery_power = 0.1
+	mil_tech_cost_modifier = -0.03
+}
+
+# 法暹使节：厚待法国使节，聘西洋匠师铸炮筑堡
+er_ayu_french_embassy = {
+	diplomatic_reputation = 1
+	artillery_power = 0.05
+}
+
+# 择取西艺：只取火器匠艺，不许传教割地，限外邦人居内地
+er_ayu_selective_westerners = {
+	artillery_power = 0.1
+	mil_tech_cost_modifier = -0.03
+}
+
+# 闭关自守：逐西洋传教士与商人，仍循旧法
+er_ayu_closed_port = {
+	stability_cost_modifier = -0.05
+	trade_efficiency = -0.03
+}
+
+# 新王旧制：清算那莱旧臣与法籍宠臣，逐法军，另立新王
+er_ayu_phra_phetracha_order = {
+	stability_cost_modifier = -0.05
+	diplomatic_reputation = -1
+}
+
+# 续守那莱之政：与法国修好，留用西洋匠师与炮手
+er_ayu_continue_narai_policy = {
+	diplomatic_reputation = 1
+	artillery_power = 0.05
+}
+
+# 华商与僧团：倚华商与僧团拥立新君，重开海上贸易
+er_ayu_chinese_sangha_alliance = {
+	trade_efficiency = 0.05
+	global_tax_modifier = 0.03
+}
+
+# 皇家垄断：官收官卖锡、苏木与象牙，禁私商擅贩
+er_ayu_royal_monopoly = {
+	global_tax_modifier = 0.05
+	trade_efficiency = -0.03
+}
+
+# 锡矿包税：许华商与马来土邦自由开采、设卡抽税
+er_ayu_tin_tax_farm = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.04
+}
+
+# 锡利养兵：以锡矿之利厚养象兵与水师，固马来属邦
+er_ayu_tin_for_fleet = {
+	naval_forcelimit = 0.1
+	global_trade_power = 0.03
+}
+
+# 吞武里中兴：定都吞武里，招抚流民、清查粮仓，通商养军
+er_ayu_thonburi_restoration = {
+	trade_efficiency = 0.06
+	global_tax_modifier = 0.03
+}
+
+# 修复旧都：仍以阿育陀耶为都，征夫修复旧城佛寺
+er_ayu_ayutthaya_rebuild = {
+	prestige = 0.5
+	stability_cost_modifier = -0.03
+}
+
+# 复国新军：募华人与马来兵，北拒缅军以固边疆
+er_ayu_thonburi_army = {
+	land_forcelimit_modifier = 0.05
+	discipline = 0.02
+}
+
+# 新都运河：开凿新都至阿育陀耶运河，设粮仓官船通漕运
+er_ayu_bangkok_canals = {
+	trade_efficiency = 0.06
+	development_cost = -0.03
+}
+
+# 新都宫寺：先修王宫佛寺与城防，定新都之制
+er_ayu_new_capital_palace = {
+	prestige = 0.5
+	stability_cost_modifier = -0.05
+}
+
+# 清丈田亩：轻徭薄赋，定萨迪纳品级之赋，以苏民困
+er_ayu_land_survey = {
+	global_tax_modifier = 0.04
+	stability_cost_modifier = -0.03
+}
+
+# 大米出口：弛大米出口之禁，许华商与诸国商船贩运
+er_ayu_rice_export = {
+	trade_efficiency = 0.07
+	global_trade_power = 0.05
+}
+
+# 锡矿之课：增锡矿之课，招华商与马来矿主开采
+er_ayu_tin_royalty = {
+	global_tax_modifier = 0.04
+	naval_forcelimit = 0.1
+}
+
+# 官仓平粜：仍以官仓与皇家商馆为主，指定口岸通商
+er_ayu_state_granaries = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+}

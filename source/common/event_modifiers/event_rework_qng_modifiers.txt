@@ -1,0 +1,219 @@
+# EventRework - 建州/满洲/大清（MJZ/MCH/QNG/MHX/MYR）事件修正
+# 所有修正以 er_qng_ 开头，避免与原版冲突
+
+# 抚顺马市：官署统一收售参貂，换取铁器布帛
+er_qng_fushun_market = {
+	trade_efficiency = 0.05
+	production_efficiency = 0.04
+}
+
+# 自由互市：纵诸部自由互市，官设卡抽税
+er_qng_free_border_trade = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.04
+	yearly_corruption = 0.05
+}
+
+# 参貂充贡：禁铁器出口，专以参貂充贡受赏
+er_qng_tribute_trade = {
+	diplomatic_reputation = 1
+	global_tax_modifier = 0.03
+}
+
+# 建州敕书：入京朝贡求袭卫职，广积敕书以号令诸部
+er_qng_ming_commissions = {
+	diplomatic_reputation = 1
+	global_tax_modifier = 0.03
+}
+
+# 女真诸部联盟：联姻海西与野人诸部，互市通婚
+er_qng_jurchen_league = {
+	land_forcelimit_modifier = 0.05
+	global_trade_power = 0.03
+}
+
+# 自号汗王：不待明廷敕书，聚诸部精壮以骑兵自雄
+er_qng_self_proclaimed_khan = {
+	cavalry_power = 0.1
+	diplomatic_reputation = -1
+}
+
+# 牛录编户：每三百丁为一牛录，寓兵于农
+er_qng_early_niru = {
+	land_forcelimit_modifier = 0.05
+	global_manpower_modifier = 0.1
+}
+
+# 血缘村社：仍循旧俗，各村寨自治而岁纳贡物
+er_qng_clan_villages = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.03
+}
+
+# 强徙山民：编入大寨以便征发，差役易集而民怨渐生
+er_qng_resettled_clans = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 八旗制度：牛录额真由汗亲授，兵民合一
+er_qng_eight_banners = {
+	land_forcelimit_modifier = 0.1
+	discipline = 0.02
+}
+
+# 分旗别营：女真旧部为八旗，蒙古汉人另营各从旧俗
+er_qng_separate_banners = {
+	cavalry_power = 0.1
+	land_forcelimit_modifier = 0.05
+}
+
+# 部落旧制：暂循旧法，缓行旗制以安诸部贵族
+er_qng_clan_army = {
+	cavalry_power = 0.05
+	stability_cost_modifier = -0.03
+}
+
+# 满文创制：颁行新满文，设文馆翻译经史兵书
+er_qng_manchu_script = {
+	global_institution_spread = 0.03
+	adm_tech_cost_modifier = -0.03
+}
+
+# 三语文书：兼采蒙古文与汉文，军中档册各从其便
+er_qng_trilingual_chancery = {
+	diplomatic_reputation = 1
+	idea_cost = -0.03
+}
+
+# 骑射为先：文字之事姑缓，惟令旗丁习读军令
+er_qng_martial_letters = {
+	cavalry_power = 0.1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 东海貂皮：征抚野人女真，编户为旗民以专貂皮之利
+er_qng_eastern_furs = {
+	production_efficiency = 0.06
+	trade_efficiency = 0.03
+}
+
+# 盐布和市：以盐布铁器与野人诸部换貂皮参茸
+er_qng_fur_barter = {
+	trade_efficiency = 0.06
+	diplomatic_reputation = 1
+}
+
+# 貂皮设卡：听商贾自往收买，官设卡抽税
+er_qng_fur_toll = {
+	global_tax_modifier = 0.04
+	yearly_corruption = 0.05
+}
+
+# 盛京宫阙：营建都城宫室与八旗衙门，定都城之制
+er_qng_shengjing_capital = {
+	prestige = 0.5
+	stability_cost_modifier = -0.03
+}
+
+# 汉军红衣炮：设炮场铸红衣大炮，以汉将统炮营
+er_qng_red_coat_cannons = {
+	artillery_power = 0.1
+	mil_tech_cost_modifier = -0.03
+}
+
+# 辽东招抚：轻徭薄赋、招抚汉民，给田种牛
+er_qng_liaodong_yeomen = {
+	development_cost = -0.05
+	global_manpower_modifier = 0.1
+}
+
+# 满蒙联姻：广结姻亲，封蒙古台吉以爵秩
+er_qng_mongol_marriages = {
+	diplomatic_reputation = 1
+	land_forcelimit_modifier = 0.05
+}
+
+# 理藩院：定朝贡盟会之制，尊崇喇嘛教以安蒙古
+er_qng_lifan_yuan = {
+	stability_cost_modifier = -0.03
+	diplomatic_reputation = 1
+}
+
+# 蒙古边禁：严边禁、限蒙古入边，只许指定关口互市
+er_qng_mongol_garrisons = {
+	land_forcelimit_modifier = 0.05
+	diplomatic_reputation = -1
+}
+
+# 八旗养育：清查旗地、增养育兵额，以赡旗丁
+er_qng_banner_welfare = {
+	global_unrest = -1
+	land_forcelimit_modifier = 0.05
+}
+
+# 旗丁屯垦：遣闲散旗丁回盛京与黑龙江垦荒习射
+er_qng_banner_farms = {
+	global_manpower_modifier = 0.1
+	development_cost = -0.03
+}
+
+# 骑射考成：严行骑射校阅，汰老弱以节旗饷
+er_qng_banner_drill = {
+	discipline = 0.02
+	cavalry_power = 0.1
+}
+
+# 摊丁入亩：丁银悉摊入田亩，地多者多纳，无地者免丁
+er_qng_ding_tanru_mu = {
+	global_tax_modifier = 0.04
+	development_cost = -0.03
+}
+
+# 渐次推行：听各省督抚量地酌办，先行试验
+er_qng_gradual_tax_reform = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = 0.02
+}
+
+# 仍循丁银：只清编审、查隐漏，按丁征银以安勋贵
+er_qng_old_ding_tax = {
+	global_tax_modifier = 0.03
+	development_cost = 0.03
+}
+
+# 养廉银：耗羡归公入藩库，以所入定养廉银之额
+er_qng_yanglian_silver = {
+	yearly_corruption = -0.05
+	global_tax_modifier = 0.03
+}
+
+# 耗羡分成：许州县留半充公费，余解藩库
+er_qng_huohao_share = {
+	global_tax_modifier = 0.03
+	stability_cost_modifier = -0.03
+}
+
+# 清查亏空：重惩贪墨、追赃补库，而不给养廉之银
+er_qng_anti_corruption_drive = {
+	yearly_corruption = -0.1
+	global_unrest = 1
+}
+
+# 军机处：选亲信大臣入值，收督抚六部之权于御前
+er_qng_grand_council = {
+	adm_tech_cost_modifier = -0.03
+	global_tax_modifier = 0.03
+}
+
+# 四库全书：开馆征书，命纪昀等校勘编纂经史子集
+er_qng_siku_quanshu = {
+	prestige = 0.75
+	global_institution_spread = 0.03
+}
+
+# 文字之禁：借修书之名删改禁毁违碍之书，以靖人心
+er_qng_literary_inquisition = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}

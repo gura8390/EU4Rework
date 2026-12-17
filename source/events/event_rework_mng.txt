@@ -1,0 +1,1136 @@
+# EventRework - 大明风味事件
+# namespace: event_rework_mng
+namespace = event_rework_mng
+
+# 事件链 1/2：运河淤塞与漕运改制
+country_event = {
+	id = event_rework_mng.1
+	title = event_rework_mng.1.title
+	desc = event_rework_mng.1.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1490
+		owns_core_province = 1816
+	}
+	mean_time_to_happen = {
+		months = 96
+		modifier = {
+			factor = 0.85
+			is_at_war = yes
+		}
+		modifier = {
+			factor = 0.9
+			treasury = 1000
+		}
+	}
+
+	option = {
+		name = event_rework_mng.1.a
+		add_treasury = -150
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_mng_canal_dredging
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 55
+		}
+	}
+	option = {
+		name = event_rework_mng.1.b
+		add_treasury = -50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_mng_sea_transport_trial
+			duration = 7300
+		}
+		country_event = {
+			id = event_rework_mng.2
+			days = 160
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mng.1.c
+		add_adm_power = 50
+		add_corruption = 3
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mng_silver_remittance
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 15
+		}
+	}
+}
+
+# 事件链 2/2：海漕首航
+country_event = {
+	id = event_rework_mng.2
+	title = event_rework_mng.2.title
+	desc = event_rework_mng.2.desc
+	picture = HARBOUR_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mng.2.a
+		add_treasury = 100
+		add_mercantilism = 3
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_mng_sea_transport_trial
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mng.2.b
+		add_stability = 1
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_mng_canal_dredging
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.2.c
+		add_adm_power = 50
+		add_manpower = 3
+		add_corruption = 2
+		add_country_modifier = {
+			name = er_mng_silver_remittance
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 景德镇官窑与民窑之争
+country_event = {
+	id = event_rework_mng.3
+	title = event_rework_mng.3.title
+	desc = event_rework_mng.3.desc
+	picture = ARTWORK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1500
+		owns_core_province = 683
+	}
+	mean_time_to_happen = {
+		months = 120
+		modifier = {
+			factor = 0.9
+			treasury = 800
+		}
+	}
+
+	option = {
+		name = event_rework_mng.3.a
+		add_treasury = -50
+		add_prestige = 10
+		683 = {
+			add_province_modifier = {
+				name = er_mng_imperial_kiln
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 50
+		}
+	}
+	option = {
+		name = event_rework_mng.3.b
+		add_treasury = 100
+		add_corruption = 1
+		683 = {
+			add_base_production = 1
+			add_province_modifier = {
+				name = er_mng_private_kiln
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.3.c
+		add_treasury = 200
+		add_mercantilism = 3
+		add_corruption = 3
+		add_stability = -1
+		683 = {
+			add_province_modifier = {
+				name = er_mng_private_kiln
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 15
+		}
+	}
+}
+
+# 东南海禁与月港互市
+country_event = {
+	id = event_rework_mng.4
+	title = event_rework_mng.4.title
+	desc = event_rework_mng.4.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1510
+		owns_core_province = 1822
+	}
+	mean_time_to_happen = {
+		months = 108
+		modifier = {
+			factor = 1.1
+			is_at_war = yes
+		}
+	}
+
+	option = {
+		name = event_rework_mng.4.a
+		add_stability = 1
+		add_navy_tradition = 5
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_mng_haijin_policy
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.4.b
+		add_treasury = 100
+		add_mercantilism = 5
+		add_corruption = 2
+		add_country_modifier = {
+			name = er_mng_yuegang_market
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mng.4.c
+		add_navy_tradition = 10
+		add_sailors = 5000
+		add_corruption = 1
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 阳明心学与科举论辩
+country_event = {
+	id = event_rework_mng.5
+	title = event_rework_mng.5.title
+	desc = event_rework_mng.5.desc
+	picture = UNIVERSITY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1515
+		owns_core_province = 684
+		stability = 1
+	}
+	mean_time_to_happen = {
+		months = 110
+	}
+
+	option = {
+		name = event_rework_mng.5.a
+		add_stability = 1
+		add_legitimacy = 5
+		add_adm_power = -25
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.5.b
+		add_adm_power = 50
+		add_prestige = 5
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mng_yangming_lectures
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.5.c
+		add_adm_power = 100
+		add_legitimacy = -5
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_mng_yangming_lectures
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 九边军屯与茶马互市
+country_event = {
+	id = event_rework_mng.6
+	title = event_rework_mng.6.title
+	desc = event_rework_mng.6.desc
+	picture = LAND_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1500
+		owns_core_province = 1816
+	}
+	mean_time_to_happen = {
+		months = 132
+		modifier = {
+			factor = 0.8
+			is_at_war = yes
+		}
+	}
+
+	option = {
+		name = event_rework_mng.6.a
+		add_manpower = 8
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_mng_juntun_reform
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.6.b
+		add_treasury = 100
+		add_mercantilism = 3
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_mng_tea_horse_trade
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.6.c
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_inflation = 2
+		add_treasury = -50
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 内阁票拟与司礼监批红
+country_event = {
+	id = event_rework_mng.7
+	title = event_rework_mng.7.title
+	desc = event_rework_mng.7.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1610
+		NOT = { is_year = 1700 }
+		owns_core_province = 1816
+	}
+	mean_time_to_happen = {
+		months = 96
+		modifier = {
+			factor = 0.9
+			stability = 2
+		}
+	}
+
+	option = {
+		name = event_rework_mng.7.a
+		add_stability = 1
+		add_treasury = 50
+		add_corruption = 2
+		add_country_modifier = {
+			name = er_mng_eunuch_dominance
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.7.b
+		add_adm_power = 50
+		add_legitimacy = 5
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_mng_grand_secretariat
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.7.c
+		add_dip_power = 50
+		add_prestige = 5
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mng_donglin_forum
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 事件链 1/2：红夷大炮与登莱铸炮
+country_event = {
+	id = event_rework_mng.8
+	title = event_rework_mng.8.title
+	desc = event_rework_mng.8.desc
+	picture = MILITARY_CAMP_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1620
+		NOT = { is_year = 1700 }
+		owns_core_province = 1816
+	}
+	mean_time_to_happen = {
+		months = 84
+		modifier = {
+			factor = 0.8
+			is_at_war = yes
+		}
+	}
+
+	option = {
+		name = event_rework_mng.8.a
+		add_treasury = -150
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_mng_red_barbarian_cannon
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_mng.9
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mng.8.b
+		add_treasury = -100
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_mng_west_learning
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_mng.9
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mng.8.c
+		add_treasury = 50
+		add_stability = 1
+		add_army_tradition = 5
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 事件链 2/2：登莱炮局之变
+country_event = {
+	id = event_rework_mng.9
+	title = event_rework_mng.9.title
+	desc = event_rework_mng.9.desc
+	picture = SIEGE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mng.9.a
+		add_treasury = -100
+		add_manpower = 5
+		add_country_modifier = {
+			name = er_mng_cannon_corps
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.9.b
+		add_stability = 1
+		add_manpower = -3
+		add_treasury = -50
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.9.c
+		add_treasury = 100
+		add_stability = -1
+		add_corruption = 1
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# 江南织造与市镇行会
+country_event = {
+	id = event_rework_mng.10
+	title = event_rework_mng.10.title
+	desc = event_rework_mng.10.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1610
+		owns_core_province = 1822
+	}
+	mean_time_to_happen = {
+		months = 108
+		modifier = {
+			factor = 0.9
+			treasury = 1000
+		}
+	}
+
+	option = {
+		name = event_rework_mng.10.a
+		add_treasury = 100
+		add_stability = -1
+		add_corruption = 2
+		1822 = {
+			add_province_modifier = {
+				name = er_mng_suzhou_weaving
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.10.b
+		add_treasury = -50
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_mng_merchant_weaving
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mng.10.c
+		add_stability = 1
+		add_adm_power = 25
+		add_treasury = -50
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 十三行与远洋商船
+country_event = {
+	id = event_rework_mng.11
+	title = event_rework_mng.11.title
+	desc = event_rework_mng.11.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1680
+		owns_core_province = 1821
+	}
+	mean_time_to_happen = {
+		months = 96
+	}
+
+	option = {
+		name = event_rework_mng.11.a
+		add_treasury = 150
+		add_mercantilism = 5
+		add_corruption = 2
+		add_country_modifier = {
+			name = er_mng_cohong
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mng.11.b
+		add_treasury = 50
+		add_mercantilism = 2
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mng_free_ports
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.11.c
+		add_treasury = 100
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mng_silver_control
+			duration = 7300
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# 西南土司与改土归流
+country_event = {
+	id = event_rework_mng.12
+	title = event_rework_mng.12.title
+	desc = event_rework_mng.12.desc
+	picture = BORDER_TENSION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1610
+		NOT = { is_year = 1750 }
+		owns_core_province = 1816
+	}
+	mean_time_to_happen = {
+		months = 120
+	}
+
+	option = {
+		name = event_rework_mng.12.a
+		add_treasury = 100
+		add_stability = -1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_mng_gaitu
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.12.b
+		add_stability = 1
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_mng_tusi_policy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mng.12.c
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_manpower = 3
+		add_treasury = -100
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链一 1/3：一条鞭法与清丈田亩（1520-1590） =====
+country_event = {
+	id = event_rework_mng.13
+	title = event_rework_mng.13.title
+	desc = event_rework_mng.13.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1520
+		NOT = { is_year = 1590 }
+		owns_core_province = 1822
+	}
+	mean_time_to_happen = {
+		months = 42
+		modifier = {
+			factor = 0.9
+			treasury = 800
+		}
+	}
+
+	option = {
+		name = event_rework_mng.13.a
+		add_treasury = 75
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_mng_single_whip_pilot
+			duration = -1
+		}
+		set_country_flag = mng_whip_pilot_suzhou
+		country_event = {
+			id = event_rework_mng.14
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mng.13.b
+		add_treasury = -50
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_mng_land_survey_south
+			duration = -1
+		}
+		set_country_flag = mng_whip_land_survey
+		country_event = {
+			id = event_rework_mng.14
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.13.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mng_old_tax_compromise
+			duration = -1
+		}
+		set_country_flag = mng_whip_cautious
+		country_event = {
+			id = event_rework_mng.14
+			days = 360
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# ===== 深度链一 2/3：豪强阻挠与阁臣博弈 =====
+country_event = {
+	id = event_rework_mng.14
+	title = event_rework_mng.14.title
+	desc = event_rework_mng.14.desc
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mng.14.a
+		add_adm_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_mng_strict_land_survey
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_whip_land_survey }
+			add_adm_power = 25
+		}
+		set_country_flag = mng_whip_strict_push
+		country_event = {
+			id = event_rework_mng.15
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.14.b
+		add_treasury = 100
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mng_self_report_land
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_whip_cautious }
+			add_treasury = 50
+		}
+		set_country_flag = mng_whip_gentry_deal
+		country_event = {
+			id = event_rework_mng.15
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.14.c
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_mng_southern_inspection
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_whip_pilot_suzhou }
+			add_adm_power = 25
+		}
+		set_country_flag = mng_whip_imperial_inspect
+		country_event = {
+			id = event_rework_mng.15
+			days = 420
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链一 3/3：一条鞭法落定 =====
+country_event = {
+	id = event_rework_mng.15
+	title = event_rework_mng.15.title
+	desc = event_rework_mng.15.desc
+	picture = BIG_BOOK_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mng.15.a
+		add_adm_power = 50
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_mng_single_whip_nationwide
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_whip_strict_push }
+			add_stability = 1
+		}
+		if = {
+			limit = { has_country_flag = mng_whip_imperial_inspect }
+			add_adm_power = 25
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_mng.15.b
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_mng_regional_tax_reform
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_whip_cautious }
+			add_stability = 1
+		}
+		if = {
+			limit = { has_country_flag = mng_whip_pilot_suzhou }
+			add_treasury = 50
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_mng.15.c
+		add_treasury = 75
+		add_country_modifier = {
+			name = er_mng_partial_tax_reform
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_whip_imperial_inspect }
+			add_stability = 1
+		}
+		if = {
+			limit = { has_country_flag = mng_whip_gentry_deal }
+			add_treasury = 50
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链二 1/3：格致西学与南洋舟师（1640-1780） =====
+country_event = {
+	id = event_rework_mng.16
+	title = event_rework_mng.16.title
+	desc = event_rework_mng.16.desc
+	picture = EXPLORERS_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = MNG
+		is_year = 1640
+		NOT = { is_year = 1780 }
+		OR = {
+			owns_core_province = 1816
+			owns_core_province = 1821
+		}
+	}
+	mean_time_to_happen = {
+		months = 42
+	}
+
+	option = {
+		name = event_rework_mng.16.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_mng_gewu_academy
+			duration = -1
+		}
+		set_country_flag = mng_west_gewu_academy
+		country_event = {
+			id = event_rework_mng.17
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.16.b
+		add_treasury = -100
+		add_dip_power = 25
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_mng_nanyang_fleet
+			duration = -1
+		}
+		set_country_flag = mng_west_nanyang_fleet
+		country_event = {
+			id = event_rework_mng.17
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.16.c
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_mng_practical_borrowing
+			duration = -1
+		}
+		set_country_flag = mng_west_practical_only
+		country_event = {
+			id = event_rework_mng.17
+			days = 420
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链二 2/3：言官弹劾与新军试演 =====
+country_event = {
+	id = event_rework_mng.17
+	title = event_rework_mng.17.title
+	desc = event_rework_mng.17.desc
+	picture = ACCUSATION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mng.17.a
+		add_treasury = -75
+		add_adm_power = 25
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_mng_reformed_artillery
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_west_gewu_academy }
+			add_adm_power = 25
+		}
+		set_country_flag = mng_west_reform_persist
+		country_event = {
+			id = event_rework_mng.18
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.17.b
+		add_stability = 1
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_mng_army_only_reform
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_west_practical_only }
+			add_mil_power = 25
+		}
+		set_country_flag = mng_west_army_only
+		country_event = {
+			id = event_rework_mng.18
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.17.c
+		add_stability = 1
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_mng_old_ways_restored
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_west_practical_only }
+			add_treasury = 25
+		}
+		set_country_flag = mng_west_conservative_turn
+		country_event = {
+			id = event_rework_mng.18
+			days = 420
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 深度链二 3/3：近代海防与实学定局 =====
+country_event = {
+	id = event_rework_mng.18
+	title = event_rework_mng.18.title
+	desc = event_rework_mng.18.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_mng.18.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_mng_shixue_education
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_west_reform_persist }
+			add_adm_power = 25
+		}
+		if = {
+			limit = { has_country_flag = mng_west_gewu_academy }
+			add_prestige = 5
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_mng.18.b
+		add_treasury = -75
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_mng_maritime_guard
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_west_nanyang_fleet }
+			add_treasury = 50
+		}
+		if = {
+			limit = { has_country_flag = mng_west_conservative_turn }
+			add_stability = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_mng.18.c
+		add_stability = 1
+		add_treasury = 75
+		add_country_modifier = {
+			name = er_mng_haijin_restored
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = mng_west_conservative_turn }
+			add_stability = 1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}

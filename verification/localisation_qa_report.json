@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "localisation_files": 42,
+  "localisation_keys": 6754,
+  "new_keys": 6723,
+  "overrides_vanilla_keys": 31,
+  "overrides_52hanhua_keys": 0,
+  "whitelist_keys": 150,
+  "glossary_present": true,
+  "glossary_preferred_terms_missing": [],
+  "glossary_banned_terms_found": [],
+  "unexpected_collisions": [],
+  "missing_referenced_keys": [],
+  "vanilla_key_count": 136579,
+  "hanhua_52_sources": [
+    [
+      "<local-path>",
+      17758
+    ]
+  ],
+  "hanhua_52_key_count": 17758,
+  "errors": [],
+  "warnings": []
+}

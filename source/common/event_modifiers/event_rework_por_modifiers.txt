@@ -1,0 +1,217 @@
+# EventRework - 葡萄牙（POR）事件修正
+# 所有修正以 er_por_ 开头，避免与原版冲突
+
+# 萨格里什之学：图籍、星盘与舵手
+er_por_henry_school = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 大西洋诸岛：垦荒植蔗，以为跳板
+er_por_island_settlement = {
+	global_sailors_modifier = 0.1
+	trade_efficiency = 0.03
+}
+
+# 借外邦之舵手：其术可学，其心难测
+er_por_foreign_pilots = {
+	trade_efficiency = 0.05
+	global_ship_cost = -0.05
+}
+
+# 商站之制：立堡、设官、收税
+er_por_feitorias = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 王室专营：胡椒之利尽归王库
+er_por_crown_monopoly = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 结本地王公：以盟取利，以货易地
+er_por_local_alliance = {
+	diplomatic_reputation = 1
+	trade_efficiency = 0.03
+}
+
+# 印度之家：东方之货，皆聚于斯
+er_por_casa_india = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.05
+}
+
+# 许可证贸易：许商自往，岁收其证
+er_por_license_trade = {
+	trade_efficiency = 0.05
+	global_ship_cost = -0.03
+}
+
+# 借奥格斯堡之金：以未来之胡椒为质
+er_por_augsburg_loan = {
+	interest = -1
+	global_tax_modifier = 0.03
+}
+
+# 筑堡之商站：炮台临海，商货有护
+er_por_fortified_feitoria = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 馈赠结盟：以金帛结地方之欢
+er_por_gift_alliance = {
+	diplomatic_reputation = 1
+	trade_efficiency = 0.03
+}
+
+# 私商自营：官不与闻，货自流通
+er_por_private_traders = {
+	trade_efficiency = 0.05
+	global_unrest = 1
+}
+
+# 护航之制：商舶结队，战舰随之
+er_por_convoy_system = {
+	naval_morale = 0.05
+	trade_efficiency = 0.03
+}
+
+# 转向巴西：弃东而西，植蔗开矿
+er_por_brazil_pivot = {
+	production_efficiency = 0.05
+}
+
+# 与荷兰议和：以商易安，海路复通
+er_por_dutch_peace = {
+	trade_efficiency = 0.05
+	prestige = -0.25
+}
+
+# 英商之惠：酒入英伦，税轻于他国
+er_por_english_priviledge = {
+	trade_efficiency = 0.06
+	production_efficiency = -0.02
+}
+
+# 杜罗河之葡萄园：梯田层叠，酒窖相连
+er_por_douro_vineyards = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 百谷并植：不专于酒，以厚其食
+er_por_diversified_farming = {
+	development_cost = -0.05
+	production_efficiency = 0.03
+}
+
+# 巴西蔗园：沃土千里，蔗林如海
+er_por_sugar_plantations = {
+	production_efficiency = 0.06
+	global_unrest = 1
+}
+
+# 贝拉之羊毛：山间牧群，毛织成呢
+er_por_beira_wool = {
+	local_production_efficiency = 0.15
+	local_tax_modifier = 0.1
+}
+
+# 蔗糖归王：尽收其利，而园主怨
+er_por_crown_sugar = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 黄金铸币：金砂入炉，铸为金币
+er_por_gold_mint = {
+	inflation_reduction = 0.03
+	global_tax_modifier = 0.04
+}
+
+# 听矿主自营：五分之一之税，余皆归己
+er_por_free_mining = {
+	production_efficiency = 0.05
+	yearly_corruption = 0.1
+}
+
+# 存金于库：以备兵事，不轻动用
+er_por_gold_reserve = {
+	interest = -1
+	global_tax_modifier = 0.02
+}
+
+# 大兴宫室：石柱连云，金饰满堂
+er_por_magisterial_building = {
+	prestige = 1
+	global_tax_modifier = -0.02
+}
+
+# 科学院与图书馆：聚书万卷，延士讲学
+er_por_academy_library = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 备战之库：金帛充牣，兵甲具备
+er_por_war_chest = {
+	land_forcelimit_modifier = 0.05
+	global_tax_modifier = 0.02
+}
+
+# 即日重建：废墟之上，重立街市
+er_por_immediate_rebuild = {
+	build_cost = -0.1
+	global_tax_modifier = -0.03
+}
+
+# 教会赈济：粥棚四设，人心稍安
+er_por_church_relief = {
+	global_unrest = -1
+	tolerance_own = 1
+}
+
+# 迁都内陆：避海之险，而商舶渐稀
+er_por_relocate_capital = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = -0.02
+}
+
+# 庞巴尔式新城：直街抗震，砖木有法
+er_por_pombaline_style = {
+	build_cost = -0.1
+	development_cost = -0.05
+}
+
+# 特许贸易公司：专其利，通其货
+er_por_trading_companies = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 严惩投机：囤积者籍没，物价稍平
+er_por_anti_speculation = {
+	global_unrest = -1
+	inflation_reduction = 0.03
+}
+
+# 开放港口：万舶可入，税则画一
+er_por_open_ports = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.08
+}
+
+# 里约之廷：王居海外，政令犹行
+er_por_rio_court = {
+	legitimacy = 0.5
+	stability_cost_modifier = -0.05
+}
+
+# 大陆封锁：闭港绝市，物资日乏
+er_por_continental_blockade = {
+	global_tax_modifier = -0.05
+	global_unrest = 1
+}

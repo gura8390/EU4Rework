@@ -1,0 +1,240 @@
+# EventRework - 毗奢耶那伽罗/婆罗多（VIJ/BHA）事件修正
+# 所有修正以 er_vij_ 开头，避免与原版冲突
+
+# 亨比水库：凿池蓄水、修渠堰闸，绿洲田畴得灌（省级修正）
+er_vij_hampi_tanks = {
+	local_tax_modifier = 0.1
+	local_production_efficiency = 0.1
+	local_manpower = 0.05
+}
+
+# 亨比石庙：扩建维鲁帕克沙神庙与百柱大厅，王权与教望俱隆（省级修正）
+er_vij_hampi_temples = {
+	local_tax_modifier = 0.05
+	local_unrest = -1
+	local_production_efficiency = 0.05
+}
+
+# 王室象兵：厚养战象与骑兵，边备得修而营造暂缓
+er_vij_royal_elephants = {
+	cavalry_power = 0.05
+	cavalry_cost = -0.05
+	prestige = -0.25
+}
+
+# 胜利之城扩建：筑环城石墙、望楼与新市，王都气象一新（省级修正）
+er_vij_hampi_metropolis = {
+	local_tax_modifier = 0.1
+	local_defensiveness = 0.25
+	local_unrest = -1
+}
+
+# 新城渠井：开新渠凿井、广植椰林，招农垦殖
+er_vij_tank_irrigation = {
+	global_manpower_modifier = 0.1
+	production_efficiency = 0.05
+}
+
+# 王室铸币与商栈：开市抽税、设官铸钱，府库日实
+er_vij_royal_mint = {
+	global_tax_modifier = 0.04
+	trade_efficiency = 0.03
+}
+
+# 泰卢固黄金时代：厚养宫廷诗人、敕编治国诗篇，文运昌隆
+er_vij_telugu_golden_age = {
+	prestige = 0.5
+	idea_cost = -0.03
+}
+
+# 神庙赐产：广赐寺田金帛、资助梵文注疏与诗社，教望归心而国课稍减
+er_vij_temple_patronage = {
+	tolerance_own = 1
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}
+
+# 军资充库：省文教赏赐以实军资，增募象兵与战马，文名稍损
+er_vij_war_chest = {
+	land_forcelimit_modifier = 0.05
+	state_maintenance_modifier = -0.05
+	prestige = -0.25
+}
+
+# 果阿火器教习：购葡萄牙火绳枪与炮手，编练火器营
+er_vij_goa_gunners = {
+	infantry_power = 0.08
+	discipline = 0.02
+	mil_tech_cost_modifier = -0.03
+}
+
+# 石砌棱堡：铸本土巨炮、增筑棱堡城垣
+er_vij_stone_bastions = {
+	build_cost = -0.05
+	artillery_power = 0.06
+}
+
+# 德干离间之计：以金币与婚盟拆散德干诸侯之盟
+er_vij_deccan_intrigue = {
+	diplomatic_reputation = 2
+	prestige = 0.25
+}
+
+# 倾国动员：象兵、骑兵与火枪并出，兵额与士气大增而府库告急
+er_vij_total_mobilization = {
+	land_forcelimit_modifier = 0.1
+	land_morale = 0.1
+	global_tax_modifier = -0.03
+}
+
+# 坚壁清野：弃守外堡、固守王城与海港，守备得修而商路稍阻
+er_vij_fortress_retreat = {
+	land_morale = 0.05
+	build_cost = -0.05
+	trade_efficiency = -0.03
+}
+
+# 南迁泰米尔：迁王廷于南方商港，保科罗曼德尔贸易与水师，陆上兵额稍减
+er_vij_southern_redoubt = {
+	trade_efficiency = 0.08
+	naval_forcelimit = 0.05
+	land_forcelimit_modifier = -0.05
+}
+
+# 阿拉伯马市：遣船往亚丁与马斯喀特购良马，骑兵精锐而费巨
+er_vij_arabian_horse_market = {
+	cavalry_power = 0.1
+	cavalry_cost = -0.1
+	trade_efficiency = 0.03
+}
+
+# 科罗曼德尔马税：许港商自贩阿拉伯马，官设关卡抽税
+er_vij_coromandel_horse_tolls = {
+	trade_efficiency = 0.07
+	global_trade_power = 0.04
+}
+
+# 王室马场：辟场育马、招波斯马夫，减外购之费而岁耗草料
+er_vij_native_studs = {
+	cavalry_cost = -0.1
+	cavalry_power = 0.05
+	global_tax_modifier = -0.02
+}
+
+# 纳亚卡清丈：按军功重授封邑、不许私相世袭，岁入与兵额俱增
+er_vij_nayaka_audit = {
+	global_tax_modifier = 0.04
+	land_forcelimit_modifier = 0.05
+}
+
+# 世袭纳亚卡：许军事领主世袭其地，兵额得增而王畿税减
+er_vij_hereditary_nayakas = {
+	land_forcelimit_modifier = 0.1
+	global_tax_modifier = -0.04
+}
+
+# 领饷常备军：募阿亚加尔精骑与领饷之兵，军纪严整而维护费增
+er_vij_ayagar_standing_army = {
+	discipline = 0.03
+	land_forcelimit_modifier = 0.05
+	land_maintenance_modifier = 0.05
+}
+
+# 欧商商馆：许欧商设馆居留、厚课出口之税，商利日增而地方不宁
+er_vij_foreign_factories = {
+	trade_efficiency = 0.1
+	global_trade_power = 0.05
+	global_unrest = 1
+}
+
+# 限港通商：拒欧人筑垒、只准指定港邑通商，主权得保而商利稍减
+er_vij_limited_ports = {
+	stability_cost_modifier = -0.05
+	trade_efficiency = 0.04
+	global_trade_power = -0.03
+}
+
+# 商站换艺：以通商之利换取欧人火炮、造船术与教习
+er_vij_factory_bargain = {
+	naval_forcelimit = 0.1
+	mil_tech_cost_modifier = -0.03
+}
+
+# 寺院赐产：赐寺田与港市股份，令香火钱助造商船，教望归心而税减
+er_vij_temple_endowments = {
+	tolerance_own = 1
+	global_unrest = -1
+	global_tax_modifier = -0.03
+}
+
+# 清丈寺田：清丈寺田商栈、课香料棉布出口，国用骤增而僧俗怨望
+er_vij_temple_audit = {
+	global_tax_modifier = 0.05
+	trade_efficiency = 0.04
+	global_unrest = 1
+}
+
+# 寺院商行：立官民合股商行，以寺库本钱通货殖
+er_vij_temple_merchants = {
+	trade_efficiency = 0.08
+	production_efficiency = 0.05
+}
+
+# 科罗曼德尔铸炮局：延欧人炮匠设官办铸炮局，炮术日精
+er_vij_coromandel_foundry = {
+	artillery_power = 0.1
+	mil_tech_cost_modifier = -0.04
+}
+
+# 私家军械工场：许商人与寺院合办工场、官给特许按件收买
+er_vij_private_armories = {
+	production_efficiency = 0.08
+	build_cost = -0.05
+	artillery_power = 0.05
+}
+
+# 外购军械：重金购置欧舰炮与火枪，仿其操法而不设自造之局
+er_vij_imported_arms = {
+	infantry_power = 0.08
+	discipline = 0.02
+	mil_tech_cost_modifier = 0.03
+}
+
+# 科罗曼德尔水师：造大帆船与炮舰，设水师营巡弋近海
+er_vij_coromandel_squadron = {
+	naval_forcelimit = 0.15
+	naval_morale = 0.1
+	global_ship_cost = -0.05
+}
+
+# 商船护航队：商船编队护航、官给私掠特许，海商归心
+er_vij_merchant_convoys = {
+	trade_efficiency = 0.08
+	naval_forcelimit = 0.05
+}
+
+# 外洋海图与舵师：结好荷兰与英国公司，购旧舰、海图并延其舵师
+er_vij_european_charts = {
+	naval_morale = 0.1
+	trade_efficiency = 0.05
+}
+
+# 南印联盟：与南印诸王公及马拉塔结盟，共立御侮之约
+er_vij_southern_confederacy = {
+	diplomatic_reputation = 2
+	land_forcelimit_modifier = 0.05
+}
+
+# 要塞国家：固守内城堡垒、坚壁清野，守备省费而商路渐绝
+er_vij_deccan_fortress_state = {
+	build_cost = -0.1
+	land_morale = 0.05
+	trade_efficiency = -0.05
+}
+
+# 海权复兴：整练水师、开商馆通商，以海权护陆权
+er_vij_maritime_revival = {
+	naval_forcelimit = 0.1
+	trade_efficiency = 0.08
+	naval_morale = 0.05
+}

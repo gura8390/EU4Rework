@@ -1,0 +1,144 @@
+# EU4 Rework - 国家现代化改革面板（决议入口）
+# 五个改革决议构成常驻“现代化改革面板”，每个决议花费资源后触发一条
+# “启动抉择 → 两年后成效结算”的两步事件链，最终在“永制/折中”修正间取舍。
+
+country_decisions = {
+
+	# 1. 清丈田亩 · 均平赋役
+	eu4r_md_census = {
+		potential = {
+			is_year = 1450
+			NOT = { has_country_flag = eu4r_md_census_done }
+			NOT = { has_country_flag = eu4r_md_census_active }
+		}
+		allow = {
+			adm_power = 50
+			treasury = 50
+		}
+		effect = {
+			custom_tooltip = eu4r_md_census_tt
+			add_adm_power = -50
+			add_treasury = -50
+			set_country_flag = eu4r_md_census_active
+			add_country_modifier = {
+				name = eu4r_md_census_interim
+				duration = 730
+			}
+			country_event = { id = eu4r_modernization.1 }
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		ai_importance = 50
+	}
+
+	# 2. 兴办官学 · 译介实学
+	eu4r_md_academy = {
+		potential = {
+			is_year = 1450
+			NOT = { has_country_flag = eu4r_md_academy_done }
+			NOT = { has_country_flag = eu4r_md_academy_active }
+		}
+		allow = {
+			adm_power = 50
+			treasury = 50
+		}
+		effect = {
+			custom_tooltip = eu4r_md_academy_tt
+			add_adm_power = -50
+			add_treasury = -50
+			set_country_flag = eu4r_md_academy_active
+			add_country_modifier = {
+				name = eu4r_md_academy_interim
+				duration = 730
+			}
+			country_event = { id = eu4r_modernization.2 }
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		ai_importance = 50
+	}
+
+	# 3. 整顿币制 · 设立官钱局
+	eu4r_md_currency = {
+		potential = {
+			is_year = 1450
+			NOT = { has_country_flag = eu4r_md_currency_done }
+			NOT = { has_country_flag = eu4r_md_currency_active }
+		}
+		allow = {
+			treasury = 75
+		}
+		effect = {
+			custom_tooltip = eu4r_md_currency_tt
+			add_treasury = -75
+			add_inflation = -1
+			set_country_flag = eu4r_md_currency_active
+			add_country_modifier = {
+				name = eu4r_md_currency_interim
+				duration = 730
+			}
+			country_event = { id = eu4r_modernization.3 }
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		ai_importance = 50
+	}
+
+	# 4. 设立军工局 · 统一制式
+	eu4r_md_arsenal = {
+		potential = {
+			is_year = 1450
+			NOT = { has_country_flag = eu4r_md_arsenal_done }
+			NOT = { has_country_flag = eu4r_md_arsenal_active }
+		}
+		allow = {
+			mil_power = 50
+			treasury = 50
+		}
+		effect = {
+			custom_tooltip = eu4r_md_arsenal_tt
+			add_mil_power = -50
+			add_treasury = -50
+			set_country_flag = eu4r_md_arsenal_active
+			add_country_modifier = {
+				name = eu4r_md_arsenal_interim
+				duration = 730
+			}
+			country_event = { id = eu4r_modernization.4 }
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		ai_importance = 50
+	}
+
+	# 5. 整饬吏治 · 考成问责
+	eu4r_md_admin = {
+		potential = {
+			is_year = 1450
+			NOT = { has_country_flag = eu4r_md_admin_done }
+			NOT = { has_country_flag = eu4r_md_admin_active }
+		}
+		allow = {
+			adm_power = 50
+		}
+		effect = {
+			custom_tooltip = eu4r_md_admin_tt
+			add_adm_power = -50
+			add_corruption = -0.25
+			set_country_flag = eu4r_md_admin_active
+			add_country_modifier = {
+				name = eu4r_md_admin_interim
+				duration = 730
+			}
+			country_event = { id = eu4r_modernization.5 }
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		ai_importance = 50
+	}
+}

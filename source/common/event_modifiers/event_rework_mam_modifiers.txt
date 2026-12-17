@@ -1,0 +1,218 @@
+# EventRework - 马穆鲁克（MAM）事件修正
+# 所有修正以 er_mam_ 开头，避免与原版冲突
+
+# 亚历山大码头：香料卸于栈桥，仓廪相连
+er_mam_alexandria_quay = {
+	local_tax_modifier = 0.15
+	local_production_efficiency = 0.1
+}
+
+# 红海商路：吉达、苏伊士，舟车相接
+er_mam_red_sea_route = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.05
+}
+
+# 许意大利商人居留：威尼斯之舟岁至
+er_mam_italian_merchants = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 苏伊士之卡：过者输税，货皆登记
+er_mam_caravan_tolls = {
+	global_tax_modifier = 0.04
+	trade_efficiency = 0.03
+}
+
+# 印度洋之舰：巡于红海，护其商舶
+er_mam_indian_ocean_fleet = {
+	naval_forcelimit = 0.1
+	global_sailors_modifier = 0.1
+}
+
+# 遣驼队护商：沙路得安，货不至失
+er_mam_desert_escort = {
+	trade_efficiency = 0.04
+	global_unrest = -1
+}
+
+# 爱资哈尔：四方学者，聚于其席
+er_mam_azhar = {
+	adm_tech_cost_modifier = -0.04
+	prestige = 0.5
+}
+
+# 学田养学：田租所入，尽给讲席
+er_mam_madrasa_endowments = {
+	global_institution_spread = 0.05
+	global_tax_modifier = -0.02
+}
+
+# 抑其议论：学者不得预政
+er_mam_orthodox_ulema = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 大马士革之钢：锻为刀剑，其纹如水
+er_mam_damascus_steel = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 织锦之坊：金线交错，输于西欧
+er_mam_silk_workshops = {
+	production_efficiency = 0.05
+	build_cost = -0.03
+}
+
+# 行会之约：定其价、限其额
+er_mam_guild_charter = {
+	global_unrest = -1
+	production_efficiency = -0.02
+}
+
+# 开罗之渠：堤堰相连，田得灌溉
+er_mam_nile_canals = {
+	local_manpower = 0.15
+	local_tax_modifier = 0.15
+}
+
+# 征夫修渠：以力代金，民疲而功速
+er_mam_corvee = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 许地主自修：官不与闻，田亦稍治
+er_mam_private_irrigation = {
+	production_efficiency = 0.04
+	global_tax_modifier = -0.02
+}
+
+# 咖啡馆：学者论道，商人议价
+er_mam_coffee_houses = {
+	trade_efficiency = 0.04
+	global_unrest = 1
+}
+
+# 禁其聚：以防讥议，而市井萧然
+er_mam_ban_coffee = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 课咖啡之税：杯盏之间，取其什一
+er_mam_tax_coffee = {
+	global_tax_modifier = 0.03
+	yearly_corruption = 0.1
+}
+
+# 火铳之队：列阵而发，破甲于百步
+er_mam_musket_corps = {
+	discipline = 0.03
+	manpower_recovery_speed = 0.03
+}
+
+# 仍练骑兵：马力取胜，弓矢相续
+er_mam_mamluk_cavalry = {
+	cavalry_cost = -0.05
+	land_morale = 0.03
+}
+
+# 募欧西炮手：教习新法，授以测距
+er_mam_foreign_gunners = {
+	artillery_power = 0.1
+	discipline = 0.02
+}
+
+# 新军直属苏丹：兵柄归一，饷给自库
+er_mam_new_army = {
+	discipline = 0.02
+	manpower_recovery_speed = 0.05
+}
+
+# 与埃米尔立约：分其兵柄，各守其境
+er_mam_emir_compromise = {
+	stability_cost_modifier = -0.05
+	global_unrest = -1
+}
+
+# 募近卫之军：如奥斯曼之制，而弊亦随之
+er_mam_janissary_copy = {
+	global_tax_modifier = 0.03
+	yearly_corruption = 0.1
+}
+
+# 浚其古渠：自尼罗河通红海
+er_mam_suez_route = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.05
+}
+
+# 红海巡舟：盗舶不敢近，商路得安
+er_mam_red_sea_patrol = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 闭关禁海：禁其外航，而利归他人
+er_mam_close_route = {
+	global_tax_modifier = 0.03
+	prestige = -0.25
+}
+
+# 印度洋之舰队：大战船巡于远洋
+er_mam_indian_fleet = {
+	naval_forcelimit = 0.1
+	naval_morale = 0.05
+}
+
+# 商船护航：以商船兼兵，取其货利
+er_mam_merchant_convoy = {
+	trade_efficiency = 0.05
+	global_ship_cost = -0.05
+}
+
+# 专意于陆：不事远洋，而步骑得备
+er_mam_land_focus = {
+	land_forcelimit_modifier = 0.05
+	naval_forcelimit = -0.05
+}
+
+# 续投舰队：以固海权，而岁费不赀
+er_mam_continue_fleet = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 售其舟：以省岁费，而海权遂失
+er_mam_sell_ships = {
+	global_tax_modifier = 0.04
+	naval_morale = -0.05
+}
+
+# 商船兼护航：取其税，以养舟师
+er_mam_merchant_marine = {
+	trade_efficiency = 0.05
+	global_ship_cost = -0.05
+}
+
+# 埃及纺织：植棉、纺纱、织布，厂坊相连
+er_mam_egypt_textiles = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 征兵之制：村出一丁，练为新军
+er_mam_conscript_army = {
+	manpower_recovery_speed = 0.05
+	discipline = 0.02
+}
+
+# 开渠筑坝：广种棉花，以输于外
+er_mam_canal_works = {
+	build_cost = -0.05
+	development_cost = -0.03
+}

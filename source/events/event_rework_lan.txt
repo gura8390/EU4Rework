@@ -1,0 +1,841 @@
+namespace = event_rework_lan
+
+# EventRework - 佛罗伦萨/托斯卡纳（LAN/TUS/ITA）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 2 组事件链
+# 已核实省份：116 佛罗伦萨、115 比萨、117 锡耶纳
+
+# ===== 地理大发现时代 1/3：美第奇银行与佛罗林信用（事件链一 1/2） =====
+country_event = {
+	id = event_rework_lan.1
+	title = event_rework_lan.1.title
+	desc = event_rework_lan.1.desc
+	picture = ECONOMY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1444
+		NOT = { is_year = 1495 }
+		owns_core_province = 116
+	}
+	mean_time_to_happen = {
+		months = 42
+	}
+
+	option = {
+		name = event_rework_lan.1.a
+		add_treasury = -50
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_lan_medici_bank
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_lan.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_lan.1.b
+		add_treasury = 100
+		add_corruption = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_lan_papal_bank
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_lan.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.1.c
+		add_treasury = 75
+		add_stability = 1
+		add_country_modifier = {
+			name = er_lan_conservative_bank
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：佛罗林金币与公债信用（事件链一 2/2） =====
+country_event = {
+	id = event_rework_lan.2
+	title = event_rework_lan.2.title
+	desc = event_rework_lan.2.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_lan.2.a
+		add_treasury = 150
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_lan_monte
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.2.b
+		add_treasury = -50
+		add_mercantilism = 3
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_lan_florin_standard
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_lan.2.c
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_lan_easy_credit
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：萨伏纳罗拉虚荣之火与共和危机 =====
+country_event = {
+	id = event_rework_lan.3
+	title = event_rework_lan.3.title
+	desc = event_rework_lan.3.desc
+	picture = RELIGION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1490
+		NOT = { is_year = 1515 }
+		owns_core_province = 116
+	}
+	mean_time_to_happen = {
+		months = 30
+	}
+
+	option = {
+		name = event_rework_lan.3.a
+		add_treasury = -100
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_lan_fraternal_republic
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.3.b
+		add_treasury = 150
+		add_mil_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_lan_medici_restoration
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.3.c
+		add_treasury = -50
+		add_dip_power = 25
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_lan_papal_arbitration
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：乌菲兹画廊与文艺复兴三杰赞助 =====
+country_event = {
+	id = event_rework_lan.4
+	title = event_rework_lan.4.title
+	desc = event_rework_lan.4.desc
+	picture = ARTWORK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1540
+		NOT = { is_year = 1600 }
+		owns_core_province = 116
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_lan.4.a
+		add_treasury = -100
+		add_prestige = 10
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_lan_uffizi_gallery
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_lan.4.b
+		add_treasury = -75
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_lan_accademia_disegno
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.4.c
+		add_treasury = 100
+		add_mil_power = 25
+		add_prestige = -5
+		add_country_modifier = {
+			name = er_lan_art_austerity
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：马基雅维利《君主论》与佛罗伦萨民兵 =====
+country_event = {
+	id = event_rework_lan.5
+	title = event_rework_lan.5.title
+	desc = event_rework_lan.5.desc
+	picture = ADVISOR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1530
+		NOT = { is_year = 1590 }
+		owns_core_province = 116
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_lan.5.a
+		add_absolutism = 5
+		add_mil_power = 50
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_lan_princecraft
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.5.b
+		add_treasury = -50
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_lan_citizen_militia
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_lan.5.c
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_lan_condottieri_legacy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：里窝那自由港与比萨运河 =====
+country_event = {
+	id = event_rework_lan.6
+	title = event_rework_lan.6.title
+	desc = event_rework_lan.6.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1580
+		NOT = { is_year = 1615 }
+		OR = {
+			owns_core_province = 115
+			owns_core_province = 116
+		}
+	}
+	mean_time_to_happen = {
+		months = 42
+	}
+
+	option = {
+		name = event_rework_lan.6.a
+		add_treasury = -75
+		add_mercantilism = 5
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_lan_livorno_free_port
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_lan.6.b
+		add_treasury = -100
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_lan_pisan_canals
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_lan.6.c
+		add_treasury = 75
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_lan_foreigner_tax
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：伽利略天文观测与林琴学会（事件链二 1/2） =====
+country_event = {
+	id = event_rework_lan.7
+	title = event_rework_lan.7.title
+	desc = event_rework_lan.7.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1610
+		NOT = { is_year = 1650 }
+		owns_core_province = 116
+	}
+	mean_time_to_happen = {
+		months = 30
+	}
+
+	option = {
+		name = event_rework_lan.7.a
+		add_treasury = -75
+		add_prestige = 10
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_lan_galileo_patronage
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_lan.8
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_lan.7.b
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_lan_practical_astronomy
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_lan.8
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.7.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_prestige = -5
+		add_country_modifier = {
+			name = er_lan_galileo_silenced
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：林琴学会与《两门新科学》（事件链二 2/2） =====
+country_event = {
+	id = event_rework_lan.8
+	title = event_rework_lan.8.title
+	desc = event_rework_lan.8.desc
+	picture = UNIVERSITY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_lan.8.a
+		add_treasury = -100
+		add_adm_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_lan_lyncean_academy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_lan.8.b
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_lan_experimental_workshop
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.8.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_lan_guarded_science
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：锡耶纳银行与托斯卡纳水利垦殖 =====
+country_event = {
+	id = event_rework_lan.9
+	title = event_rework_lan.9.title
+	desc = event_rework_lan.9.desc
+	picture = FARMING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1620
+		NOT = { is_year = 1705 }
+		owns_core_province = 117
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_lan.9.a
+		add_treasury = -75
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_lan_monti_bank
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_lan.9.b
+		add_treasury = -100
+		add_adm_power = 25
+		117 = {
+			add_base_production = 1
+		}
+		add_country_modifier = {
+			name = er_lan_maremma_reclamation
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.9.c
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_lan_reclamation_leases
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：莱奥波尔多废除死刑与启蒙刑法典 =====
+country_event = {
+	id = event_rework_lan.10
+	title = event_rework_lan.10.title
+	desc = event_rework_lan.10.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1760
+		NOT = { is_year = 1800 }
+		owns_core_province = 116
+	}
+	mean_time_to_happen = {
+		months = 42
+	}
+
+	option = {
+		name = event_rework_lan.10.a
+		add_prestige = 10
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_lan_leopoldine_code
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_lan.10.b
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_lan_gradual_penal_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_lan.10.c
+		add_stability = 1
+		add_mil_power = 25
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_lan_ancien_code
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：乔治菲利农学会与自由谷市 =====
+country_event = {
+	id = event_rework_lan.11
+	title = event_rework_lan.11.title
+	desc = event_rework_lan.11.desc
+	picture = FARMING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1750
+		NOT = { is_year = 1800 }
+		OR = {
+			owns_core_province = 116
+			owns_core_province = 117
+		}
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_lan.11.a
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_lan_free_grain_trade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_lan.11.b
+		add_treasury = -75
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_lan_mezzadria_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.11.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_lan_grain_controls
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：拿破仑之后的托斯卡纳与意大利前途 =====
+country_event = {
+	id = event_rework_lan.12
+	title = event_rework_lan.12.title
+	desc = event_rework_lan.12.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = LAN
+			tag = TUS
+			tag = ITA
+		}
+		is_year = 1796
+		OR = {
+			owns_core_province = 116
+			owns_core_province = 117
+		}
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_lan.12.a
+		add_treasury = -50
+		add_dip_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_lan_italian_league
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.12.b
+		add_treasury = 50
+		add_mil_power = 50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_lan_restoration_tuscany
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_lan.12.c
+		add_treasury = -75
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_lan_liberal_tuscany
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

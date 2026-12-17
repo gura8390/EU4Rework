@@ -1,0 +1,1070 @@
+namespace = event_rework_tur
+
+# EventRework - 奥斯曼（TUR）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 3 组事件链
+# 已核实省份：151 君士坦丁堡、149 埃迪尔内、317 许达文迪加尔
+
+# ===== 地理大发现时代 1/3：君士坦丁堡的重建（事件链一 1/2） =====
+country_event = {
+	id = event_rework_tur.1
+	title = event_rework_tur.1.title
+	desc = event_rework_tur.1.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1453
+		NOT = { is_year = 1490 }
+		owns_core_province = 151
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_tur.1.a
+		add_treasury = -100
+		add_mercantilism = 3
+		151 = {
+			add_province_modifier = {
+				name = er_tur_grand_bazaar
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_tur.2
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_tur.1.b
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_tur_kulliye_complex
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_tur.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_tur.1.c
+		add_treasury = 100
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_edirne_capital
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：大营造的抉择（事件链一 2/2） =====
+country_event = {
+	id = event_rework_tur.2
+	title = event_rework_tur.2.title
+	desc = event_rework_tur.2.desc
+	picture = RELIGION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_tur.2.a
+		add_prestige = 15
+		add_country_modifier = {
+			name = er_tur_hagia_sophia
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.2.b
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_tur_aqueducts
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.2.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_tur_harbor_works
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：蒂马尔采邑与西帕希 =====
+country_event = {
+	id = event_rework_tur.3
+	title = event_rework_tur.3.title
+	desc = event_rework_tur.3.desc
+	picture = LAND_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1460
+		NOT = { is_year = 1520 }
+		owns_core_province = 149
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_tur.3.a
+		add_treasury = 100
+		149 = {
+			add_province_modifier = {
+				name = er_tur_timar_levies
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.3.b
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_tur_central_timar
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.3.c
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_tur_sipahi_cavalry
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：苏莱曼法典 =====
+country_event = {
+	id = event_rework_tur.4
+	title = event_rework_tur.4.title
+	desc = event_rework_tur.4.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1530
+		NOT = { is_year = 1566 }
+		owns_core_province = 151
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_tur.4.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_tur_kanun
+			duration = -1
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_tur.4.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_ulema_alliance
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_tur.4.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_tur_old_customs
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：希南与帝国清真寺 =====
+country_event = {
+	id = event_rework_tur.5
+	title = event_rework_tur.5.title
+	desc = event_rework_tur.5.desc
+	picture = RELIGION_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1550
+		NOT = { is_year = 1588 }
+		owns_core_province = 151
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_tur.5.a
+		add_treasury = -150
+		add_prestige = 15
+		151 = {
+			add_province_modifier = {
+				name = er_tur_suleymaniye
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.5.b
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_tur_imperial_architects
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.5.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_waqf
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：德夫希尔梅与耶尼切里 =====
+country_event = {
+	id = event_rework_tur.6
+	title = event_rework_tur.6.title
+	desc = event_rework_tur.6.desc
+	picture = LAND_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1560
+		NOT = { is_year = 1610 }
+		owns_core_province = 149
+	}
+	mean_time_to_happen = {
+		months = 72
+	}
+
+	option = {
+		name = event_rework_tur.6.a
+		add_manpower = 4
+		add_country_modifier = {
+			name = er_tur_devshirme
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.6.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_tur_volunteer_levy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_tur.6.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_janissary_privilege
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：近卫军的膨胀 =====
+country_event = {
+	id = event_rework_tur.7
+	title = event_rework_tur.7.title
+	desc = event_rework_tur.7.desc
+	picture = CIVIL_WAR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1610
+		NOT = { is_year = 1655 }
+		owns_core_province = 151
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_tur.7.a
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_tur_janissary_purge
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.7.b
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_tur_janissary_payoff
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.7.c
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_tur_janissary_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：科帕鲁家族的铁腕（事件链二 1/2） =====
+country_event = {
+	id = event_rework_tur.8
+	title = event_rework_tur.8.title
+	desc = event_rework_tur.8.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1656
+		NOT = { is_year = 1676 }
+		owns_core_province = 151
+	}
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	option = {
+		name = event_rework_tur.8.a
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_tur_koprulu
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_tur.9
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.8.b
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_tur_fiscal_central
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_tur.9
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.8.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_provincial_pact
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：铁腕之后（事件链二 2/2） =====
+country_event = {
+	id = event_rework_tur.9
+	title = event_rework_tur.9.title
+	desc = event_rework_tur.9.desc
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_tur.9.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_tur_continue_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.9.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_conciliation
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.9.c
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_tur_palace_household
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：郁金香时代与印刷所 =====
+country_event = {
+	id = event_rework_tur.10
+	title = event_rework_tur.10.title
+	desc = event_rework_tur.10.desc
+	picture = THEATRE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1718
+		NOT = { is_year = 1730 }
+		owns_core_province = 151
+	}
+	mean_time_to_happen = {
+		months = 24
+	}
+
+	option = {
+		name = event_rework_tur.10.a
+		add_treasury = -100
+		add_prestige = 10
+		add_country_modifier = {
+			name = er_tur_tulip_age
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.10.b
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_tur_printing_press
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.10.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_clergy_censure
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：塞利姆三世的新军（事件链三 1/2） =====
+country_event = {
+	id = event_rework_tur.11
+	title = event_rework_tur.11.title
+	desc = event_rework_tur.11.desc
+	picture = LAND_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1789
+		NOT = { is_year = 1807 }
+		owns_core_province = 151
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_tur.11.a
+		add_treasury = -150
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_tur_nizam_jedid
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_tur.12
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.11.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_tur_european_officers
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_tur.12
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_tur.11.c
+		add_treasury = 100
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_keep_janissaries
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：近卫军的叛乱（事件链三 2/2） =====
+country_event = {
+	id = event_rework_tur.12
+	title = event_rework_tur.12.title
+	desc = event_rework_tur.12.desc
+	picture = SIEGE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_tur.12.a
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_tur_suppress_revolt
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.12.b
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_tur_abolish_janissaries
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.12.c
+		add_stability = 1
+		add_treasury = -50
+		add_country_modifier = {
+			name = er_tur_compromise_janissaries
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链一 1/3：苏莱曼海上霸权与地中海私掠舰队（1530-1610） =====
+country_event = {
+	id = event_rework_tur.13
+	title = event_rework_tur.13.title
+	desc = event_rework_tur.13.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1530
+		NOT = { is_year = 1615 }
+		owns_core_province = 151
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_tur.13.a
+		add_treasury = -50
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_tur_barbarossa_admiral
+			duration = -1
+		}
+		set_country_flag = tur_corsair_admiral
+		country_event = {
+			id = event_rework_tur.14
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_tur.13.b
+		add_treasury = 50
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_tur_corsair_commissions
+			duration = -1
+		}
+		set_country_flag = tur_corsair_commissions
+		country_event = {
+			id = event_rework_tur.14
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.13.c
+		add_dip_power = 50
+		add_treasury = -25
+		add_country_modifier = {
+			name = er_tur_imperial_navy_discipline
+			duration = -1
+		}
+		set_country_flag = tur_navy_regular
+		country_event = {
+			id = event_rework_tur.14
+			days = 360
+		}
+		ai_chance = {
+			factor = 20
+		}
+	}
+}
+
+# ===== 深度链一 2/3：帝国造船厂与军饷之争 =====
+country_event = {
+	id = event_rework_tur.14
+	title = event_rework_tur.14.title
+	desc = event_rework_tur.14.desc
+	picture = HARBOUR_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_tur.14.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_country_modifier = {
+			name = er_tur_tersane_expansion
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_corsair_admiral }
+			add_navy_tradition = 5
+		}
+		set_country_flag = tur_tersane_expanded
+		country_event = {
+			id = event_rework_tur.15
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.14.b
+		add_treasury = 100
+		add_stability = -1
+		add_country_modifier = {
+			name = er_tur_coastal_levy
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_corsair_commissions }
+			add_treasury = 50
+		}
+		set_country_flag = tur_coastal_tax
+		country_event = {
+			id = event_rework_tur.15
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_tur.14.c
+		add_treasury = -50
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_tur_private_shipyards
+			duration = -1
+		}
+		set_country_flag = tur_private_dockyards
+		country_event = {
+			id = event_rework_tur.15
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链一 3/3：地中海制海权定局 =====
+country_event = {
+	id = event_rework_tur.15
+	title = event_rework_tur.15.title
+	desc = event_rework_tur.15.desc
+	picture = BATTLE_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_tur.15.a
+		add_treasury = -100
+		add_navy_tradition = 10
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_tur_mediterranean_hegemony
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_tersane_expanded }
+			add_navy_tradition = 5
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.15.b
+		add_dip_power = 50
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_tur_maritime_truce
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_navy_regular }
+			add_dip_power = 50
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.15.c
+		add_treasury = 75
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_tur_barbary_privateers
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_corsair_commissions }
+			add_treasury = 50
+		}
+		if = {
+			limit = { has_country_flag = tur_corsair_admiral }
+			add_treasury = 25
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链二 1/3：近卫军营的哗变前兆（1680-1800） =====
+country_event = {
+	id = event_rework_tur.16
+	title = event_rework_tur.16.title
+	desc = event_rework_tur.16.desc
+	picture = MILITARY_CAMP_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = TUR
+		is_year = 1680
+		NOT = { is_year = 1805 }
+		owns_core_province = 151
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_tur.16.a
+		add_treasury = -100
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_tur_nizam_cadre
+			duration = -1
+		}
+		set_country_flag = tur_nizam_cadre
+		country_event = {
+			id = event_rework_tur.17
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_tur.16.b
+		add_treasury = 75
+		add_stability = -1
+		add_country_modifier = {
+			name = er_tur_janissary_muster
+			duration = -1
+		}
+		set_country_flag = tur_janissary_muster
+		country_event = {
+			id = event_rework_tur.17
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_tur.16.c
+		add_mil_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_provincial_army
+			duration = -1
+		}
+		set_country_flag = tur_provincial_army
+		country_event = {
+			id = event_rework_tur.17
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 深度链二 2/3：宫廷守旧派与改革派摊牌 =====
+country_event = {
+	id = event_rework_tur.17
+	title = event_rework_tur.17.title
+	desc = event_rework_tur.17.desc
+	picture = ACCUSATION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_tur.17.a
+		add_treasury = -75
+		add_mil_power = 50
+		add_stability = -2
+		add_country_modifier = {
+			name = er_tur_dissolve_janissary_corps
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_nizam_cadre }
+			add_mil_power = 50
+		}
+		set_country_flag = tur_dissolve_janissaries
+		country_event = {
+			id = event_rework_tur.18
+			days = 300
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.17.b
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_tur_janissary_compromise
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_janissary_muster }
+			add_treasury = 50
+		}
+		set_country_flag = tur_janissary_compromise
+		country_event = {
+			id = event_rework_tur.18
+			days = 360
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_tur.17.c
+		add_dip_power = 50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_tur_dual_army_system
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_provincial_army }
+			add_mil_power = 25
+		}
+		set_country_flag = tur_dual_army
+		country_event = {
+			id = event_rework_tur.18
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 深度链二 3/3：铁血解散旧军或妥协分权 =====
+country_event = {
+	id = event_rework_tur.18
+	title = event_rework_tur.18.title
+	desc = event_rework_tur.18.desc
+	picture = CIVIL_WAR_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_tur.18.a
+		add_treasury = -100
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_tur_new_model_army
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_dissolve_janissaries }
+			add_mil_power = 50
+		}
+		if = {
+			limit = { has_country_flag = tur_nizam_cadre }
+			add_army_tradition = 5
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.18.b
+		add_stability = 1
+		add_treasury = 50
+		add_country_modifier = {
+			name = er_tur_dual_army_settlement
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_dual_army }
+			add_stability = 1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_tur.18.c
+		add_treasury = 75
+		add_stability = 1
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_tur_old_army_restored
+			duration = -1
+		}
+		if = {
+			limit = { has_country_flag = tur_janissary_compromise }
+			add_stability = 1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

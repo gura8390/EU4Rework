@@ -1,0 +1,221 @@
+# EventRework - 教皇国（PAP）事件修正
+# 所有修正以 er_pap_ 开头，避免与原版冲突
+
+# 重建圣彼得：采用新图，以希腊十字与巨穹为制
+er_pap_st_peters_rebuild = {
+	prestige = 0.5
+	global_institution_spread = 0.03
+}
+
+# 修葺旧堂：加固旧殿、补绘壁画，量力而行
+er_pap_old_basilica_repair = {
+	stability_cost_modifier = -0.03
+	prestige = 0.25
+}
+
+# 赎罪券筹款：广售赦罪之券以充十字军与济贫
+er_pap_indulgence_coffers = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 米开朗基罗总监：独任穹顶与壁画，不吝工费
+er_pap_michelangelo_works = {
+	prestige = 0.75
+	global_institution_spread = 0.03
+}
+
+# 拉斐尔厅堂：以典雅壁画教谕来客
+er_pap_raphael_rooms = {
+	prestige = 0.5
+	stability_cost_modifier = -0.03
+}
+
+# 赎罪券包售：委银行家包售包兑以筹工费
+er_pap_indulgence_finance = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 梵蒂冈图书馆：厚购古本，广召抄手与书商
+er_pap_vatican_library = {
+	adm_tech_cost_modifier = -0.03
+	global_institution_spread = 0.03
+}
+
+# 搜求希腊抄本：遣使赴东方诸城访书结士
+er_pap_greek_manuscripts = {
+	idea_cost = -0.03
+	prestige = 0.25
+}
+
+# 剑重于书：以教产充军资、修城防，藏书姑缓
+er_pap_sword_over_books = {
+	land_forcelimit_modifier = 0.05
+	adm_tech_cost_modifier = 0.03
+}
+
+# 瑞士近卫队：重建并扩编山民亲兵，厚给饷械
+er_pap_swiss_guard = {
+	discipline = 0.02
+	land_forcelimit_modifier = 0.05
+}
+
+# 常驻使节：广遣驻外大使，以文书情报代刀剑
+er_pap_nuncios = {
+	diplomatic_reputation = 2
+	prestige = 0.25
+}
+
+# 省费宫廷：以市民义兵守梵蒂冈，余资济贫
+er_pap_frugal_court = {
+	state_maintenance_modifier = -0.05
+	diplomatic_reputation = -1
+}
+
+# 特兰托改革：明定教义、整顿神职、广立神学院
+er_pap_tridentine_reform = {
+	tolerance_own = 1
+	global_missionary_strength = 0.02
+	tolerance_heretic = -1
+}
+
+# 各国自任主教：许天主教诸侯自主任职与教产
+er_pap_national_churches = {
+	diplomatic_reputation = 1
+	global_tax_modifier = 0.02
+}
+
+# 宗教裁判：严行异端审判，焚书禁邪说
+er_pap_inquisition = {
+	tolerance_heretic = -2
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 耶稣会学院：广遣会士入新教诸邦，设学院夺回人心
+er_pap_jesuit_colleges = {
+	global_missionary_strength = 0.01
+	idea_cost = -0.03
+}
+
+# 东方传教区：遣会士随商船远赴印度、日本与美洲
+er_pap_oriental_missions = {
+	prestige = 0.5
+	global_trade_power = 0.03
+}
+
+# 罗马学院：令耶稣会专掌文教，不涉列国政争
+er_pap_roman_college = {
+	adm_tech_cost_modifier = -0.03
+	global_institution_spread = 0.03
+}
+
+# 格里高利新历：改置闰法，通令天主教诸邦遵行
+er_pap_gregorian_calendar = {
+	global_institution_spread = 0.03
+	adm_tech_cost_modifier = -0.03
+}
+
+# 历法持重：仅于天主教领地颁行，不强求外邦
+er_pap_calendar_prudence = {
+	stability_cost_modifier = -0.03
+	global_tax_modifier = 0.02
+}
+
+# 儒略旧历：仍循旧历以安农时，惟命学者精研历算
+er_pap_julian_conservatism = {
+	stability_cost_modifier = -0.05
+	adm_tech_cost_modifier = 0.03
+}
+
+# 罗马涅平定：遣教廷军清剿豪族盗匪，收堡归县
+er_pap_romagna_pacified = {
+	global_tax_modifier = 0.03
+	global_unrest = -1
+}
+
+# 安科纳自由港：浚港弛税，招徕外邦商舶
+er_pap_ancona_free_port = {
+	trade_efficiency = 0.08
+	global_trade_power = 0.05
+}
+
+# 教使加征：加征罗马涅与安科纳杂税以充教库
+er_pap_legate_taxes = {
+	global_tax_modifier = 0.05
+	global_unrest = 1
+}
+
+# 巴洛克罗马：续修广场、喷泉与教堂，壮圣城之观
+er_pap_baroque_rome = {
+	prestige = 0.75
+	global_tax_modifier = 0.02
+}
+
+# 整肃教廷：裁亲族与冗费，以所省赈济贫民
+er_pap_curia_reform = {
+	stability_cost_modifier = -0.05
+	state_maintenance_modifier = -0.05
+}
+
+# 亲族理财：倚亲族与银行家置产放贷，收其厚息
+er_pap_nepotist_finance = {
+	global_tax_modifier = 0.04
+	yearly_corruption = 0.1
+}
+
+# 开明教廷：准世俗学校书坊，简化宗教裁判
+er_pap_enlightened_curia = {
+	idea_cost = -0.03
+	global_institution_spread = 0.03
+}
+
+# 抵制启蒙：禁毁启蒙诸书，重申宗教裁判特权
+er_pap_anti_enlightenment = {
+	tolerance_heretic = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 外柔内刚：遣使修好列强，许各国教会自主
+er_pap_diplomatic_defense = {
+	diplomatic_reputation = 1
+	global_unrest = -1
+}
+
+# 解散耶稣会：下诏解散修会，以安天主教列邦
+er_pap_suppress_jesuits = {
+	diplomatic_reputation = 1
+	global_missionary_strength = -0.01
+}
+
+# 保全耶稣会：力抗列强压力，许其继续办学传教
+er_pap_jesuit_defense = {
+	global_missionary_strength = 0.01
+	idea_cost = -0.03
+	diplomatic_reputation = -1
+}
+
+# 改组修会：收海外产业归传信部，限会长之权
+er_pap_reformed_order = {
+	global_institution_spread = 0.03
+	global_tax_modifier = 0.02
+}
+
+# 复辟旧制：倚列强之兵保教廷领土，恢复教产旧制
+er_pap_restoration_regime = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.02
+}
+
+# 立宪敕令：设咨政院，废封建贡赋，许犹太人平等
+er_pap_constitutional_charter = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.03
+}
+
+# 宗教协定：与列强订约，裁并冗院、清丈教产
+er_pap_concordat_settlement = {
+	global_tax_modifier = 0.04
+	state_maintenance_modifier = -0.05
+}

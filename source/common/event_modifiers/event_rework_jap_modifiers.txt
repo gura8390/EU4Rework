@@ -1,0 +1,218 @@
+# EventRework - 日本/足利（JAP）事件修正
+# 所有修正以 er_jap_ 开头，避免与原版冲突
+
+# 勘合贸易：持符入宁波，铜硫刀剑易丝绸
+er_jap_kango_trade = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.05
+}
+
+# 石见银山：掘砂取银，岁得数千斤
+er_jap_iwami_silver = {
+	global_tax_modifier = 0.04
+	inflation_reduction = 0.05
+}
+
+# 罢其费：勘合之船暂止，府库稍实
+er_jap_retrench = {
+	global_tax_modifier = 0.03
+	state_maintenance_modifier = -0.03
+}
+
+# 铸银币：一其轻重，诸国之货皆准此
+er_jap_silver_coin = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 座之特权：许其专营，收其税
+er_jap_guild_monopoly = {
+	global_tax_modifier = 0.04
+	production_efficiency = -0.02
+}
+
+# 商人特许：许其自便，取其赢
+er_jap_merchant_charter = {
+	trade_efficiency = 0.05
+	global_unrest = -1
+}
+
+# 京都町众：以钱自守，市肆不闭
+er_jap_kyoto_machishu = {
+	local_tax_modifier = 0.12
+	local_production_efficiency = 0.05
+}
+
+# 与守护立约：各守其境，岁输其贡
+er_jap_shugo_pact = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.02
+}
+
+# 削守护之权：收其兵柄，而归幕府
+er_jap_central_shugo = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 堺之铁炮工坊：锻铁为筒，岁出数百
+er_jap_sakai_gunsmiths = {
+	local_production_efficiency = 0.2
+	local_tax_modifier = 0.1
+}
+
+# 南蛮贸易：商船载枪炮、时钟、望远镜
+er_jap_nanban_trade = {
+	trade_efficiency = 0.05
+	global_institution_spread = 0.05
+}
+
+# 守旧法：弓马之技，不可废
+er_jap_old_ways = {
+	land_morale = 0.02
+	adm_tech_cost_modifier = 0.03
+}
+
+# 足轻铁炮队：三段而发，骑不能近
+er_jap_ashigaru_teppo = {
+	infantry_power = 0.1
+	discipline = 0.02
+}
+
+# 洋炮铸造：攻其城垒，声震数里
+er_jap_foreign_cannons = {
+	artillery_power = 0.1
+	build_cost = -0.04
+}
+
+# 骑马武者：一骑当千，冲阵如风
+er_jap_samurai_charge = {
+	cavalry_cost = -0.05
+	land_morale = 0.03
+}
+
+# 大阪米市：诸国之米皆集，以银为价
+er_jap_osaka_rice_market = {
+	local_tax_modifier = 0.15
+	local_production_efficiency = 0.1
+}
+
+# 藏屋敷：沿河而建，米货得转输
+er_jap_osaka_warehouse = {
+	trade_efficiency = 0.05
+	build_cost = -0.04
+}
+
+# 太阁检地：按村定石，削隐田
+er_jap_taiko_survey = {
+	global_tax_modifier = 0.05
+	state_maintenance_modifier = -0.02
+}
+
+# 参勤交代：岁一朝觐，妻孥留于江户
+er_jap_sankin_kotai = {
+	global_tax_modifier = 0.04
+	global_unrest = -1
+}
+
+# 武家诸法度：正名分，禁私斗
+er_jap_buke_shohatto = {
+	stability_cost_modifier = -0.05
+	discipline = 0.02
+}
+
+# 江户城下町：町屋相连，渠水通舟
+er_jap_edo_castle_town = {
+	local_tax_modifier = 0.12
+	local_production_efficiency = 0.1
+}
+
+# 町人文化：浮世绘、歌舞伎、俳谐
+er_jap_chonin_culture = {
+	trade_efficiency = 0.05
+	prestige = 0.25
+}
+
+# 浮世绘之版：一版既成，售于诸国
+er_jap_ukiyo_e = {
+	prestige = 0.5
+	global_trade_power = 0.04
+}
+
+# 寺子屋：教童蒙以读写算
+er_jap_terakoya = {
+	global_institution_spread = 0.05
+	adm_tech_cost_modifier = -0.03
+}
+
+# 锁国：禁外教，限外船
+er_jap_kaikin = {
+	global_unrest = -1
+	tolerance_own = 1
+}
+
+# 荷兰商馆：移于出岛，岁通其货
+er_jap_dutch_factory = {
+	trade_efficiency = 0.05
+	dip_tech_cost_modifier = -0.04
+}
+
+# 长崎贸易：唐船、兰船皆集于此
+er_jap_nagasaki_trade = {
+	global_tax_modifier = 0.04
+	trade_efficiency = 0.05
+}
+
+# 兰学：译其书，习天文、地理、兵学
+er_jap_rangaku = {
+	adm_tech_cost_modifier = -0.05
+	global_institution_spread = 0.05
+}
+
+# 解体新书：参以剖验之实，明脏腑之形
+er_jap_kaitai_shinsho = {
+	prestige = 0.5
+	adm_tech_cost_modifier = -0.04
+}
+
+# 禁其异学：以正国体，而新学稍滞
+er_jap_rangaku_ban = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 医学所：传兰方之术，教其徒
+er_jap_medical_school = {
+	global_institution_spread = 0.05
+	manpower_recovery_speed = 0.03
+}
+
+# 兰学之塾：广其学，译其书
+er_jap_rangaku_academy = {
+	dip_tech_cost_modifier = -0.04
+	idea_cost = -0.03
+}
+
+# 限其医书：独存医术，禁其议论
+er_jap_medical_ban = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.02
+}
+
+# 宽政改革：禁异学、整纲纪
+er_jap_kansei_reform = {
+	global_tax_modifier = 0.04
+	stability_cost_modifier = -0.04
+}
+
+# 海防炮台：筑于要口，以备外船
+er_jap_coastal_batteries = {
+	land_forcelimit_modifier = 0.05
+	naval_forcelimit = 0.05
+}
+
+# 俭约令：罢浮费，实府库
+er_jap_frugality = {
+	state_maintenance_modifier = -0.05
+	global_tax_modifier = 0.02
+}

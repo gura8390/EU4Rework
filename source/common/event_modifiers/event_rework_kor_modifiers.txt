@@ -1,0 +1,218 @@
+# EventRework - 朝鲜（KOR）事件修正
+# 所有修正以 er_kor_ 开头，避免与原版冲突
+
+# 训民正音：二十八字母，拼朝鲜之语
+er_kor_hangul = {
+	adm_tech_cost_modifier = -0.04
+	global_institution_spread = 0.05
+}
+
+# 集贤殿：聚文学之士，编纂典籍
+er_kor_jiphyeonjeon = {
+	adm_tech_cost_modifier = -0.04
+	idea_cost = -0.03
+}
+
+# 仍用汉字：存华制，而庶民难通
+er_kor_chinese_classics = {
+	prestige = 0.5
+	adm_tech_cost_modifier = 0.02
+}
+
+# 谚文刊印所：活字排版，其书易得
+er_kor_hangul_print = {
+	local_tax_modifier = 0.1
+	local_production_efficiency = 0.05
+}
+
+# 乡校教谚文：化民俗于州县
+er_kor_hyanggyo = {
+	global_institution_spread = 0.04
+	global_tax_modifier = 0.02
+}
+
+# 限其用于妇孺：不列于科举
+er_kor_hangul_restrict = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.02
+}
+
+# 四郡六镇：筑城置戍，以扼女真
+er_kor_yukjin = {
+	land_forcelimit_modifier = 0.05
+	manpower_recovery_speed = 0.05
+}
+
+# 女真羁縻：授其酋长以职，岁给其赏
+er_kor_jurchen_tribute = {
+	diplomatic_reputation = 1
+	global_unrest = -1
+}
+
+# 屯田戍边：兵耕其田，以省转输
+er_kor_fortress_farm = {
+	manpower_recovery_speed = 0.05
+	global_tax_modifier = 0.02
+}
+
+# 书院：讲学明道，清议持正
+er_kor_seowon = {
+	adm_tech_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+# 书院之田：免其赋役，以养其徒
+er_kor_seowon_estate = {
+	local_tax_modifier = 0.12
+	local_production_efficiency = 0.05
+}
+
+# 倚勋旧：功臣之族据要职
+er_kor_hungu = {
+	global_tax_modifier = 0.04
+	yearly_corruption = 0.1
+}
+
+# 龟船：覆铁板，首置龙口，发炮而撞
+er_kor_turtle_ship = {
+	naval_morale = 0.05
+	naval_forcelimit = 0.1
+}
+
+# 水师火炮：列于舷侧，破其船板
+er_kor_naval_guns = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 义兵：乡里自起，以卫其土
+er_kor_righteous_army = {
+	manpower_recovery_speed = 0.05
+	land_morale = 0.02
+}
+
+# 训练都监：募兵给饷，练以阵法
+er_kor_training_office = {
+	discipline = 0.03
+	infantry_power = 0.05
+}
+
+# 沿海炮台：筑于要口，以备再犯
+er_kor_coastal_defense = {
+	naval_forcelimit = 0.05
+	land_forcelimit_modifier = 0.05
+}
+
+# 巡海舟师：缉其私贩，护其商舶
+er_kor_patrol_fleet = {
+	naval_morale = 0.05
+	global_ship_cost = -0.05
+}
+
+# 大同法：按田征米，官自市物
+er_kor_daedong = {
+	global_tax_modifier = 0.04
+	global_unrest = -1
+}
+
+# 量田：打量田亩，以定其税
+er_kor_land_survey = {
+	local_tax_modifier = 0.15
+	local_manpower = 0.1
+}
+
+# 仍征军布：取之于民，以充军费
+er_kor_military_tax = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 常平通宝：一其轻重，通于诸道
+er_kor_sangpyeong = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.04
+}
+
+# 常平仓：谷贱则籴，谷贵则粜
+er_kor_granary = {
+	stability_cost_modifier = -0.03
+	global_unrest = -1
+}
+
+# 禁私铸：严其钱法，私铸者罪
+er_kor_metal_coin = {
+	global_tax_modifier = 0.03
+	inflation_reduction = 0.05
+}
+
+# 军制改革：罢虚籍，练实兵
+er_kor_army_reform = {
+	discipline = 0.02
+	land_morale = 0.03
+}
+
+# 罢书院之田：收其田赋，以充国用
+er_kor_seowon_ban = {
+	global_tax_modifier = 0.03
+	adm_tech_cost_modifier = 0.03
+}
+
+# 减租安民：取之有度，民力稍苏
+er_kor_tax_relief = {
+	global_tax_modifier = -0.03
+	global_unrest = -1
+}
+
+# 奎章阁：聚图书，选文臣，讲论经史
+er_kor_gyujanggak = {
+	adm_tech_cost_modifier = -0.04
+	prestige = 0.5
+}
+
+# 乡校改制：正学风，革其弊
+er_kor_school_reform = {
+	global_institution_spread = 0.04
+	global_tax_modifier = 0.02
+}
+
+# 均田：抑兼并，分其田于贫民
+er_kor_land_reform = {
+	production_efficiency = 0.04
+	global_unrest = 1
+}
+
+# 北学议：师清朝之制，通其工艺
+er_kor_bukhak = {
+	dip_tech_cost_modifier = -0.04
+	global_institution_spread = 0.05
+}
+
+# 农书水利：修堤堰，讲灌溉之法
+er_kor_irrigation = {
+	production_efficiency = 0.05
+	build_cost = -0.04
+}
+
+# 官营工坊：造器物，以省外购
+er_kor_artisan_workshop = {
+	production_efficiency = 0.05
+	build_cost = -0.03
+}
+
+# 西学：习天文、历算、火器之书
+er_kor_seohak = {
+	adm_tech_cost_modifier = -0.03
+	tolerance_heretic = 0.5
+}
+
+# 西学之狱：禁其书，正人心
+er_kor_persecution = {
+	tolerance_own = 0.5
+	adm_tech_cost_modifier = 0.03
+}
+
+# 近代海商：通外洋之货，取其税
+er_kor_merchant_fleet = {
+	trade_efficiency = 0.05
+	naval_forcelimit = 0.05
+}

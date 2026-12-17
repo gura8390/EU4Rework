@@ -1,0 +1,224 @@
+# EventRework - 丹麦（DAN）事件修正
+# 所有修正以 er_dan_ 开头，避免与原版冲突
+
+# 松德之税：过峡之舟，皆输其货
+er_dan_sound_dues = {
+	global_tax_modifier = 0.04
+	trade_efficiency = 0.03
+}
+
+# 与汉萨议定税额：定其额，岁输如约
+er_dan_hanse_accord = {
+	trade_efficiency = 0.04
+	diplomatic_reputation = 1
+}
+
+# 免其税以通商：舟楫辐辏，而税入稍减
+er_dan_free_passage = {
+	trade_efficiency = 0.06
+	global_tax_modifier = -0.02
+}
+
+# 埃尔西诺城堡：临峡而立，炮口向海
+er_dan_elsinore_castle = {
+	local_defensiveness = 0.15
+	local_tax_modifier = 0.1
+}
+
+# 购汉萨之船：以金易舟，仓卒成军
+er_dan_hired_fleet = {
+	naval_morale = 0.05
+	global_ship_cost = -0.05
+}
+
+# 与荷兰订约：商舶互往，税则从轻
+er_dan_dutch_treaty = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+# 贵族议会：国事决于会议，王不得专
+er_dan_rigsraad = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = -0.02
+}
+
+# 王室领地：削其大族，田归于王
+er_dan_royal_domain = {
+	global_tax_modifier = 0.04
+	global_unrest = 1
+}
+
+# 许瑞典自治：存其议会，岁收其贡
+er_dan_swedish_autonomy = {
+	diplomatic_reputation = 1
+	stability_cost_modifier = -0.03
+}
+
+# 第谷之观象台：测星度，制新仪
+er_dan_tycho_observatory = {
+	adm_tech_cost_modifier = -0.05
+	prestige = 0.5
+}
+
+# 实用之学：算学、测量、航海
+er_dan_practical_science = {
+	production_efficiency = 0.04
+	global_institution_spread = 0.03
+}
+
+# 教会审查：异说不得刊行
+er_dan_clergy_censure = {
+	global_unrest = -1
+	adm_tech_cost_modifier = 0.03
+}
+
+# 没收教产：田归于王，赋入于库
+er_dan_church_lands = {
+	global_tax_modifier = 0.05
+	global_unrest = 2
+}
+
+# 渐进改革：先去其弊，不夺其产
+er_dan_gradual_reform = {
+	stability_cost_modifier = -0.05
+	tolerance_heretic = 1
+}
+
+# 容天主教：存其礼仪，以安旧信
+er_dan_catholic_tolerance = {
+	tolerance_heretic = 1
+	diplomatic_reputation = 1
+}
+
+# 皇家海军：船厂并立，帆樯相望
+er_dan_royal_navy = {
+	naval_morale = 0.05
+	global_sailors_modifier = 0.1
+}
+
+# 私掠之利：掠其商舶，取其货财
+er_dan_privateers = {
+	trade_efficiency = 0.04
+	prestige = -0.25
+}
+
+# 议和之党：息兵于外，专意于内
+er_dan_peace_party = {
+	stability_cost_modifier = -0.05
+	global_tax_modifier = 0.02
+}
+
+# 特兰奎巴商馆：印度之货，聚于其埠
+er_dan_tranquebar = {
+	trade_efficiency = 0.06
+	global_trade_power = 0.05
+}
+
+# 与本地王订约：以盟易货，以货易地
+er_dan_local_treaty = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 专营公司：尽收其利，而商怨其壅
+er_dan_chartered_company = {
+	global_tax_modifier = 0.04
+	yearly_corruption = 0.1
+}
+
+# 续投东印度：增其船、广其货
+er_dan_india_investment = {
+	trade_efficiency = 0.06
+	global_ship_cost = -0.05
+}
+
+# 转售商馆：取其金而失其地
+er_dan_sell_factory = {
+	global_tax_modifier = 0.03
+	prestige = -0.25
+}
+
+# 撤馆回国：省其费，而东洋之路遂绝
+er_dan_withdraw_india = {
+	stability_cost_modifier = -0.03
+	trade_efficiency = -0.03
+}
+
+# 世袭专制：废选君之制，权归于一人
+er_dan_hereditary_absolutism = {
+	global_tax_modifier = 0.05
+	global_unrest = 2
+}
+
+# 与议会妥协：存其议，而王权稍张
+er_dan_compromise_charter = {
+	global_unrest = -1
+	stability_cost_modifier = -0.03
+}
+
+# 仍存选君：贵族得安，而国势不专
+er_dan_elective_crown = {
+	legitimacy = 0.5
+	global_tax_modifier = -0.02
+}
+
+# 整饬吏治：考其绩，汰其冗
+er_dan_civil_service = {
+	state_maintenance_modifier = -0.05
+	global_tax_modifier = 0.03
+}
+
+# 减赋安民：取之有度，民力稍苏
+er_dan_tax_reform = {
+	global_tax_modifier = -0.03
+	global_unrest = -1
+}
+
+# 常备之军：练其精卒，备其器械
+er_dan_standing_army = {
+	discipline = 0.02
+	manpower_recovery_speed = 0.05
+}
+
+# 日德兰之农：释其人身之属，田自耕
+er_dan_jutland_peasants = {
+	local_manpower = 0.15
+	local_tax_modifier = 0.1
+}
+
+# 施特林泽之新政：废农奴、均税则、开言路
+er_dan_struensee_reforms = {
+	global_tax_modifier = 0.04
+	idea_cost = -0.05
+}
+
+# 缓行新政：去其太甚，存其大体
+er_dan_cautious_reform = {
+	stability_cost_modifier = -0.05
+	global_unrest = -1
+}
+
+# 罢其新政：旧族得安，而新法遂废
+er_dan_reaction = {
+	stability_cost_modifier = -0.03
+	adm_tech_cost_modifier = 0.03
+}
+
+# 哥本哈根城防：壕堑环城，炮台临水
+er_dan_copenhagen_walls = {
+	local_defensiveness = 0.2
+	local_unrest = -1
+}
+
+# 武装中立同盟：诸国商舶，共护其行
+er_dan_armed_neutrality = {
+	trade_efficiency = 0.05
+	diplomatic_reputation = 1
+}
+
+# 与英议和：割其舟而存其国
+er_dan_peace_with_britain = {
+	stability_cost_modifier = -0.05
+	trade_efficiency = 0.03
+}

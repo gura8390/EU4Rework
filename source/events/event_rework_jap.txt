@@ -1,0 +1,672 @@
+namespace = event_rework_jap
+
+# EventRework - 日本/足利（JAP）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 3 组事件链
+# 已核实省份：1020 山城/京都、1028 武藏/江户、1021 摄津/大阪
+# 兼容足利（ASH），统一之后的日本仍可触发
+
+# ===== 地理大发现时代 1/3：勘合贸易与银山（事件链一 1/2） =====
+country_event = {
+	id = event_rework_jap.1
+	title = event_rework_jap.1.title
+	desc = event_rework_jap.1.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = ASH
+			tag = JAP
+		}
+		is_year = 1444
+		NOT = { is_year = 1490 }
+		owns_core_province = 1020
+	}
+	mean_time_to_happen = {
+		months = 60
+	}
+
+	option = {
+		name = event_rework_jap.1.a
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_jap_kango_trade
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_jap.2
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_jap.1.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_jap_iwami_silver
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_jap.2
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.1.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_jap_retrench
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：银山之后（事件链一 2/2） =====
+country_event = {
+	id = event_rework_jap.2
+	title = event_rework_jap.2.title
+	desc = event_rework_jap.2.desc
+	picture = ECONOMY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_jap.2.a
+		add_mercantilism = 3
+		add_country_modifier = {
+			name = er_jap_silver_coin
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_jap.2.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_jap_guild_monopoly
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.2.c
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_jap_merchant_charter
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：应仁之乱与守护大名 =====
+country_event = {
+	id = event_rework_jap.3
+	title = event_rework_jap.3.title
+	desc = event_rework_jap.3.desc
+	picture = CIVIL_WAR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = ASH
+			tag = JAP
+		}
+		is_year = 1467
+		NOT = { is_year = 1500 }
+		owns_core_province = 1020
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_jap.3.a
+		add_treasury = 100
+		1020 = {
+			add_province_modifier = {
+				name = er_jap_kyoto_machishu
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_jap.3.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_jap_shugo_pact
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_jap.3.c
+		add_mil_power = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_jap_central_shugo
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：铁炮传来（事件链二 1/2） =====
+country_event = {
+	id = event_rework_jap.4
+	title = event_rework_jap.4.title
+	desc = event_rework_jap.4.desc
+	picture = LAND_MILITARY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = ASH
+			tag = JAP
+		}
+		is_year = 1543
+		NOT = { is_year = 1570 }
+		owns_core_province = 1021
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_jap.4.a
+		add_treasury = -50
+		1021 = {
+			add_province_modifier = {
+				name = er_jap_sakai_gunsmiths
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_jap.5
+			days = 240
+		}
+		ai_chance = {
+			factor = 45
+		}
+	}
+	option = {
+		name = event_rework_jap.4.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_jap_nanban_trade
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_jap.5
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.4.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_jap_old_ways
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：长筱式步兵革新（事件链二 2/2） =====
+country_event = {
+	id = event_rework_jap.5
+	title = event_rework_jap.5.title
+	desc = event_rework_jap.5.desc
+	picture = BORDER_TENSION_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_jap.5.a
+		add_manpower = 4
+		add_country_modifier = {
+			name = er_jap_ashigaru_teppo
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_jap.5.b
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_jap_foreign_cannons
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.5.c
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_jap_samurai_charge
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：大阪米市与太阁检地 =====
+country_event = {
+	id = event_rework_jap.6
+	title = event_rework_jap.6.title
+	desc = event_rework_jap.6.desc
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = ASH
+			tag = JAP
+		}
+		is_year = 1582
+		NOT = { is_year = 1600 }
+		owns_core_province = 1021
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_jap.6.a
+		add_mercantilism = 3
+		1021 = {
+			add_province_modifier = {
+				name = er_jap_osaka_rice_market
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_jap.6.b
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_jap_osaka_warehouse
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.6.c
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_jap_taiko_survey
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：参勤交代与武家诸法度 =====
+country_event = {
+	id = event_rework_jap.7
+	title = event_rework_jap.7.title
+	desc = event_rework_jap.7.desc
+	picture = COURT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = ASH
+			tag = JAP
+		}
+		is_year = 1615
+		NOT = { is_year = 1650 }
+		owns_core_province = 1028
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_jap.7.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_jap_sankin_kotai
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_jap.7.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_jap_buke_shohatto
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.7.c
+		add_treasury = -100
+		1028 = {
+			add_province_modifier = {
+				name = er_jap_edo_castle_town
+				duration = -1
+			}
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：江户町人文化 =====
+country_event = {
+	id = event_rework_jap.8
+	title = event_rework_jap.8.title
+	desc = event_rework_jap.8.desc
+	picture = THEATRE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = ASH
+			tag = JAP
+		}
+		is_year = 1680
+		NOT = { is_year = 1710 }
+		owns_core_province = 1028
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_jap.8.a
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_jap_chonin_culture
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_jap.8.b
+		add_prestige = 10
+		add_country_modifier = {
+			name = er_jap_ukiyo_e
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.8.c
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_jap_terakoya
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：锁国与长崎贸易 =====
+country_event = {
+	id = event_rework_jap.9
+	title = event_rework_jap.9.title
+	desc = event_rework_jap.9.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = ASH
+			tag = JAP
+		}
+		is_year = 1639
+		NOT = { is_year = 1680 }
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_jap.9.a
+		add_stability = 1
+		add_country_modifier = {
+			name = er_jap_kaikin
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_jap.9.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_jap_dutch_factory
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.9.c
+		add_treasury = 100
+		add_country_modifier = {
+			name = er_jap_nagasaki_trade
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：兰学与解体新书（事件链三 1/2） =====
+country_event = {
+	id = event_rework_jap.10
+	title = event_rework_jap.10.title
+	desc = event_rework_jap.10.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = ASH
+			tag = JAP
+		}
+		is_year = 1774
+		NOT = { is_year = 1800 }
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_jap.10.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_jap_rangaku
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_jap.11
+			days = 240
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_jap.10.b
+		add_prestige = 10
+		add_country_modifier = {
+			name = er_jap_kaitai_shinsho
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_jap.11
+			days = 300
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.10.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_jap_rangaku_ban
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：兰学之狱（事件链三 2/2） =====
+country_event = {
+	id = event_rework_jap.11
+	title = event_rework_jap.11.title
+	desc = event_rework_jap.11.desc
+	picture = UNIVERSITY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_jap.11.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_jap_medical_school
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_jap.11.b
+		add_dip_power = 50
+		add_country_modifier = {
+			name = er_jap_rangaku_academy
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.11.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_jap_medical_ban
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：宽政改革与海防 =====
+country_event = {
+	id = event_rework_jap.12
+	title = event_rework_jap.12.title
+	desc = event_rework_jap.12.desc
+	picture = SIEGE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = ASH
+			tag = JAP
+		}
+		is_year = 1789
+		NOT = { is_year = 1810 }
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_jap.12.a
+		add_adm_power = 50
+		add_country_modifier = {
+			name = er_jap_kansei_reform
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_jap.12.b
+		add_treasury = -100
+		add_country_modifier = {
+			name = er_jap_coastal_batteries
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_jap.12.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_jap_frugality
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}

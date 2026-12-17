@@ -1,0 +1,777 @@
+namespace = event_rework_eth
+
+# EventRework - 埃塞俄比亚（ETH）风味事件
+# 覆盖 1444-1821 四个历史时代，每个时代 3 个事件，含 2 组事件链
+# 已核实省份：1227 提格雷/阿克苏姆（Tigre）、1224 贡德尔（Gonder）、1213 绍阿（Shoa）
+
+# ===== 地理大发现时代 1/3：约柜与阿克苏姆的加冕 =====
+country_event = {
+	id = event_rework_eth.1
+	title = event_rework_eth.1.title
+	desc = event_rework_eth.1.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1444
+		NOT = { is_year = 1500 }
+		owns_core_province = 1227
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_eth.1.a
+		add_treasury = -75
+		add_legitimacy = 10
+		add_prestige = 5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_eth_aksum_coronation
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eth.1.b
+		add_treasury = 75
+		add_manpower = 3
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_eth_ark_levies
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.1.c
+		add_treasury = 25
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_eth_crown_austerity
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 地理大发现时代 2/3：拉利贝拉的凿岩修士 =====
+country_event = {
+	id = event_rework_eth.2
+	title = event_rework_eth.2.title
+	desc = event_rework_eth.2.desc
+	picture = CHURCH_ESTATE_1_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1450
+		NOT = { is_year = 1525 }
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_eth.2.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_eth_lalibela_patronage
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.2.b
+		add_treasury = 100
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_eth_monastery_survey
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_eth.2.c
+		add_adm_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_eth_monastic_scribes
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+}
+
+# ===== 地理大发现时代 3/3：长老约翰的使节（事件链一 1/2） =====
+country_event = {
+	id = event_rework_eth.3
+	title = event_rework_eth.3.title
+	desc = event_rework_eth.3.desc
+	picture = DIPLOMACY_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1490
+		NOT = { is_year = 1528 }
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_eth.3.a
+		add_treasury = -75
+		add_dip_power = 50
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_eth_portuguese_embassy
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_eth.4
+			days = 300
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eth.3.b
+		add_treasury = 50
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_eth_red_sea_diplomacy
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_eth.4
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.3.c
+		add_stability = 1
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_eth_highland_isolation
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_eth.4
+			days = 420
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 宗教改革时代 1/3：红海对岸的枪手（事件链一 2/2） =====
+country_event = {
+	id = event_rework_eth.4
+	title = event_rework_eth.4.title
+	desc = event_rework_eth.4.desc
+	picture = MILITARY_CAMP_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_eth.4.a
+		add_treasury = -75
+		add_mil_power = 50
+		add_country_modifier = {
+			name = er_eth_portuguese_gunners
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eth.4.b
+		add_treasury = -50
+		add_navy_tradition = 5
+		add_country_modifier = {
+			name = er_eth_red_sea_artillery
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_eth.4.c
+		add_treasury = -25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_eth_copied_matchlocks
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 宗教改革时代 2/3：阿达尔的铁蹄与红海防线 =====
+country_event = {
+	id = event_rework_eth.5
+	title = event_rework_eth.5.title
+	desc = event_rework_eth.5.desc
+	picture = BATTLE_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1530
+		NOT = { is_year = 1575 }
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_eth.5.a
+		add_stability = 1
+		add_country_modifier = {
+			name = er_eth_highland_bastion
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.5.b
+		add_treasury = -75
+		add_mercantilism = 2
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_eth_red_sea_forts
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_eth.5.c
+		add_treasury = -100
+		add_manpower = 5
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_eth_imperial_field_army
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 宗教改革时代 3/3：吉兹语的编年史与《律法书》 =====
+country_event = {
+	id = event_rework_eth.6
+	title = event_rework_eth.6.title
+	desc = event_rework_eth.6.desc
+	picture = BIG_BOOK_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1540
+		NOT = { is_year = 1612 }
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_eth.6.a
+		add_treasury = -50
+		add_adm_power = 50
+		add_prestige = 10
+		add_country_modifier = {
+			name = er_eth_geez_chronicle
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.6.b
+		add_stability = 1
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_eth_fetha_nagast
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eth.6.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_eth_scriptorium_patronage
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 1/3：贡德尔的新都（事件链二 1/2） =====
+country_event = {
+	id = event_rework_eth.7
+	title = event_rework_eth.7.title
+	desc = event_rework_eth.7.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1630
+		NOT = { is_year = 1685 }
+		owns_core_province = 1224
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_eth.7.a
+		add_treasury = -125
+		add_prestige = 10
+		1224 = {
+			add_province_modifier = {
+				name = er_eth_gondar_castles
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_eth.8
+			days = 360
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eth.7.b
+		add_treasury = -75
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 15
+		}
+		1224 = {
+			add_province_modifier = {
+				name = er_eth_gondar_churches
+				duration = -1
+			}
+		}
+		country_event = {
+			id = event_rework_eth.8
+			days = 360
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.7.c
+		add_treasury = 75
+		add_mil_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_eth_itinerant_court
+			duration = -1
+		}
+		country_event = {
+			id = event_rework_eth.8
+			days = 420
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 2/3：王廷的工匠与商旅（事件链二 2/2） =====
+country_event = {
+	id = event_rework_eth.8
+	title = event_rework_eth.8.title
+	desc = event_rework_eth.8.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = event_rework_eth.8.a
+		add_treasury = -75
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_eth_royal_workshops
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.8.b
+		add_treasury = 75
+		add_mercantilism = 2
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_eth_gondar_market
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eth.8.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_eth_native_guilds
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 专制主义时代 3/3：高原的咖啡与梯田 =====
+country_event = {
+	id = event_rework_eth.9
+	title = event_rework_eth.9.title
+	desc = event_rework_eth.9.desc
+	picture = FARMING_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1650
+		NOT = { is_year = 1712 }
+		owns_core_province = 1213
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_eth.9.a
+		add_treasury = 100
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_eth_coffee_regale
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.9.b
+		add_treasury = -50
+		add_stability = 1
+		add_manpower = 3
+		add_country_modifier = {
+			name = er_eth_terraced_highlands
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eth.9.c
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_eth_coffee_tolls
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 大革命时代 1/3：马萨瓦的关税与红海商路 =====
+country_event = {
+	id = event_rework_eth.10
+	title = event_rework_eth.10.title
+	desc = event_rework_eth.10.desc
+	picture = HARBOUR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1720
+		NOT = { is_year = 1795 }
+	}
+	mean_time_to_happen = {
+		months = 54
+	}
+
+	option = {
+		name = event_rework_eth.10.a
+		add_treasury = 100
+		add_mercantilism = 3
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -10
+		}
+		add_country_modifier = {
+			name = er_eth_royal_customs
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.10.b
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_eth_tax_farmers
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.10.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_eth_closed_ports
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 大革命时代 2/3：泽梅内·梅萨芬特 =====
+country_event = {
+	id = event_rework_eth.11
+	title = event_rework_eth.11.title
+	desc = event_rework_eth.11.desc
+	picture = CIVIL_WAR_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1760
+		NOT = { is_year = 1805 }
+	}
+	mean_time_to_happen = {
+		months = 48
+	}
+
+	option = {
+		name = event_rework_eth.11.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = er_eth_regional_lords
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.11.b
+		add_treasury = -100
+		add_mil_power = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -15
+		}
+		add_country_modifier = {
+			name = er_eth_imperial_musketeers
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.11.c
+		add_stability = 1
+		add_dip_power = 50
+		add_prestige = -5
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_eth_church_pact
+			duration = -1
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 大革命时代 3/3：集权中兴之约 =====
+country_event = {
+	id = event_rework_eth.12
+	title = event_rework_eth.12.title
+	desc = event_rework_eth.12.desc
+	picture = REFORM_eventPicture
+
+	fire_only_once = yes
+	trigger = {
+		tag = ETH
+		is_year = 1795
+		NOT = { is_year = 1821 }
+	}
+	mean_time_to_happen = {
+		months = 36
+	}
+
+	option = {
+		name = event_rework_eth.12.a
+		add_treasury = -100
+		add_mil_power = 50
+		add_army_tradition = 5
+		add_country_modifier = {
+			name = er_eth_reunification_army
+			duration = -1
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_eth.12.b
+		add_stability = 1
+		add_dip_power = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_eth_highland_covenant
+			duration = -1
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_eth.12.c
+		add_treasury = 100
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_eth_foreign_patronage
+			duration = -1
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}

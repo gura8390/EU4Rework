@@ -1,0 +1,2318 @@
+{
+  "source": "<local-path> Universalis IV\\common\\great_projects\\01_monuments.txt",
+  "target": "<local-path>",
+  "vanilla_monuments": 138,
+  "nerfed_monuments": [
+    "alhambra",
+    "forbidden_city",
+    "kaaba",
+    "malta_forts",
+    "the_grand_palace",
+    "versailles"
+  ],
+  "buffed_monuments": [
+    "ambras_castle",
+    "amsterdam_bourse",
+    "baiturrahman_grand_mosque",
+    "belem_tower",
+    "buddha_statues",
+    "cartagena_de_indias",
+    "churches_lalibela",
+    "citadel_of_aleppo",
+    "city_of_sanaa",
+    "divrigi_hospital_mosque",
+    "ellora_caves",
+    "gomateshwara_statue",
+    "grand_canal_1",
+    "grand_canal_2",
+    "grand_canal_3",
+    "grand_canal_4",
+    "great_mosque_djenne",
+    "heddal_stave_church",
+    "himeji_castle",
+    "holy_city_kairouan",
+    "imam_hussein_al-abbas",
+    "inukshuk",
+    "krakow_cloth_hall",
+    "kremlin",
+    "kronborg",
+    "mausoleum_at_halicarnassus",
+    "mbanza_kongo",
+    "narikala_fortress",
+    "san_antonio_missions",
+    "sankin_kotai_palaces",
+    "shah_rukn_e_alam_tomb",
+    "shwedagon_pagoda",
+    "st_basil_cathedral",
+    "sun_temple_konarak",
+    "swayambhunath",
+    "tower_of_london",
+    "ulm_minster_great_project",
+    "visby_city",
+    "white_house"
+  ],
+  "buffed_count": 39,
+  "trigger_relaxations": [
+    {
+      "monument": "amsterdam_bourse",
+      "pattern": "(?<!accepted_)culture\\s*=\\s*dutch",
+      "new": "OR = { culture = dutch culture = flemish culture = frisian culture_group = germanic }",
+      "occurrences": 3
+    },
+    {
+      "monument": "golestan_palace",
+      "pattern": "\\bculture\\s*=\\s*persian\\b",
+      "new": "culture_group = iranian",
+      "occurrences": 2
+    },
+    {
+      "monument": "moai",
+      "pattern": "\\bculture\\s*=\\s*polynesian\\b",
+      "new": "culture_group = polynesian",
+      "occurrences": 3
+    }
+  ],
+  "change_count": 224,
+  "changes": [
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_1",
+      "block": "country",
+      "key": "warscore_cost_vs_other_religion",
+      "old": "-0.05",
+      "new": "-0.03",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_1",
+      "block": "province",
+      "key": "local_defensiveness",
+      "old": "0.15",
+      "new": "0.1",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_1",
+      "block": "province",
+      "key": "hostile_disembark_speed",
+      "old": "0.5",
+      "new": "0.25",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "warscore_cost_vs_other_religion",
+      "old": "-0.1",
+      "new": "-0.05",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "province",
+      "key": "local_defensiveness",
+      "old": "0.25",
+      "new": "0.2",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "province",
+      "key": "local_hostile_attrition",
+      "old": "0.5",
+      "new": "0.3",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "province",
+      "key": "hostile_disembark_speed",
+      "old": "1",
+      "new": "0.75",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "warscore_cost_vs_other_religion",
+      "old": "-0.15",
+      "new": "-0.075",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "province",
+      "key": "local_defensiveness",
+      "old": "0.5",
+      "new": "0.35",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "province",
+      "key": "local_hostile_attrition",
+      "old": "1",
+      "new": "0.5",
+      "action": "replace"
+    },
+    {
+      "monument": "malta_forts",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "province",
+      "key": "hostile_disembark_speed",
+      "old": "2",
+      "new": "1.5",
+      "action": "replace"
+    },
+    {
+      "monument": "alhambra",
+      "group": "nerf",
+      "tier": "tier_1",
+      "block": "country",
+      "key": "vassal_income",
+      "old": "0.1",
+      "new": "0.05",
+      "action": "replace"
+    },
+    {
+      "monument": "alhambra",
+      "group": "nerf",
+      "tier": "tier_1",
+      "block": "country",
+      "key": "reduced_liberty_desire",
+      "old": "5",
+      "new": "3",
+      "action": "replace"
+    },
+    {
+      "monument": "alhambra",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "vassal_income",
+      "old": "0.1",
+      "new": "0.05",
+      "action": "replace"
+    },
+    {
+      "monument": "alhambra",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "reduced_liberty_desire",
+      "old": "5",
+      "new": "3",
+      "action": "replace"
+    },
+    {
+      "monument": "alhambra",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "administrative_efficiency",
+      "old": "0.05",
+      "new": "0.03",
+      "action": "replace"
+    },
+    {
+      "monument": "alhambra",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "vassal_income",
+      "old": "0.1",
+      "new": "0.05",
+      "action": "replace"
+    },
+    {
+      "monument": "alhambra",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "reduced_liberty_desire",
+      "old": "10",
+      "new": "6",
+      "action": "replace"
+    },
+    {
+      "monument": "versailles",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "global_tax_modifier",
+      "old": "0.15",
+      "new": "0.12",
+      "action": "replace"
+    },
+    {
+      "monument": "versailles",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_tax_modifier",
+      "old": "0.2",
+      "new": "0.15",
+      "action": "replace"
+    },
+    {
+      "monument": "versailles",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "improve_relation_modifier",
+      "old": "0.15",
+      "new": "0.1",
+      "action": "replace"
+    },
+    {
+      "monument": "versailles",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "vassal_income",
+      "old": "0.2",
+      "new": "0.1",
+      "action": "replace"
+    },
+    {
+      "monument": "the_grand_palace",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "yearly_absolutism",
+      "old": "0.5",
+      "new": "0.3",
+      "action": "replace"
+    },
+    {
+      "monument": "the_grand_palace",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "governing_capacity_modifier",
+      "old": "0.1",
+      "new": "0.07",
+      "action": "replace"
+    },
+    {
+      "monument": "the_grand_palace",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "vassal_forcelimit_bonus",
+      "old": "0.30",
+      "new": "0.2",
+      "action": "replace"
+    },
+    {
+      "monument": "the_grand_palace",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "yearly_absolutism",
+      "old": "1",
+      "new": "0.5",
+      "action": "replace"
+    },
+    {
+      "monument": "the_grand_palace",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "governing_capacity_modifier",
+      "old": "0.15",
+      "new": "0.1",
+      "action": "replace"
+    },
+    {
+      "monument": "the_grand_palace",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "vassal_forcelimit_bonus",
+      "old": "0.5",
+      "new": "0.3",
+      "action": "replace"
+    },
+    {
+      "monument": "the_grand_palace",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "ae_impact",
+      "old": "-0.1",
+      "new": "-0.05",
+      "action": "replace"
+    },
+    {
+      "monument": "kaaba",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "warscore_cost_vs_other_religion",
+      "old": "-0.05",
+      "new": "-0.025",
+      "action": "replace"
+    },
+    {
+      "monument": "kaaba",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "warscore_cost_vs_other_religion",
+      "old": "-0.1",
+      "new": "-0.05",
+      "action": "replace"
+    },
+    {
+      "monument": "forbidden_city",
+      "group": "nerf",
+      "tier": "tier_1",
+      "block": "country",
+      "key": "yearly_absolutism",
+      "old": "0.25",
+      "new": "0.1",
+      "action": "replace"
+    },
+    {
+      "monument": "forbidden_city",
+      "group": "nerf",
+      "tier": "tier_1",
+      "block": "country",
+      "key": "imperial_mandate",
+      "old": "0.03",
+      "new": "0.02",
+      "action": "replace"
+    },
+    {
+      "monument": "forbidden_city",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "yearly_absolutism",
+      "old": "0.5",
+      "new": "0.15",
+      "action": "replace"
+    },
+    {
+      "monument": "forbidden_city",
+      "group": "nerf",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "imperial_mandate",
+      "old": "0.03",
+      "new": "0.025",
+      "action": "replace"
+    },
+    {
+      "monument": "forbidden_city",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "yearly_absolutism",
+      "old": "0.5",
+      "new": "0.25",
+      "action": "replace"
+    },
+    {
+      "monument": "forbidden_city",
+      "group": "nerf",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "imperial_mandate",
+      "old": "0.05",
+      "new": "0.035",
+      "action": "replace"
+    },
+    {
+      "monument": "narikala_fortress",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.025",
+      "action": "add"
+    },
+    {
+      "monument": "narikala_fortress",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "global_garrison_growth",
+      "old": null,
+      "new": "0.15",
+      "action": "add"
+    },
+    {
+      "monument": "narikala_fortress",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "narikala_fortress",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_garrison_growth",
+      "old": null,
+      "new": "0.25",
+      "action": "add"
+    },
+    {
+      "monument": "narikala_fortress",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "garrison_size",
+      "old": null,
+      "new": "0.25",
+      "action": "add"
+    },
+    {
+      "monument": "citadel_of_aleppo",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "garrison_size",
+      "old": null,
+      "new": "0.15",
+      "action": "add"
+    },
+    {
+      "monument": "citadel_of_aleppo",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "hostile_attrition",
+      "old": null,
+      "new": "0.25",
+      "action": "add"
+    },
+    {
+      "monument": "citadel_of_aleppo",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "garrison_size",
+      "old": null,
+      "new": "0.25",
+      "action": "add"
+    },
+    {
+      "monument": "citadel_of_aleppo",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "hostile_attrition",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "citadel_of_aleppo",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "divrigi_hospital_mosque",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "technology_cost",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "divrigi_hospital_mosque",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "global_missionary_strength",
+      "old": null,
+      "new": "0.01",
+      "action": "add"
+    },
+    {
+      "monument": "divrigi_hospital_mosque",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "technology_cost",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "divrigi_hospital_mosque",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_missionary_strength",
+      "old": null,
+      "new": "0.02",
+      "action": "add"
+    },
+    {
+      "monument": "divrigi_hospital_mosque",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "innovativeness_gain",
+      "old": "0.33",
+      "new": "0.4",
+      "action": "replace"
+    },
+    {
+      "monument": "kremlin",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "manpower_recovery_speed",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "kremlin",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_regiment_cost",
+      "old": "-0.1",
+      "new": "-0.15",
+      "action": "replace"
+    },
+    {
+      "monument": "kremlin",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "kremlin",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "manpower_recovery_speed",
+      "old": null,
+      "new": "0.15",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_1",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "eunuchs_loyalty_modifier",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_1",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_1",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "eunuchs_loyalty_modifier",
+      "old": "0.05",
+      "new": "0.1",
+      "action": "replace"
+    },
+    {
+      "monument": "grand_canal_1",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_1",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_trade_power",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_2",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "eunuchs_loyalty_modifier",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_2",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_2",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "eunuchs_loyalty_modifier",
+      "old": "0.05",
+      "new": "0.1",
+      "action": "replace"
+    },
+    {
+      "monument": "grand_canal_2",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_2",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_trade_power",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_3",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "eunuchs_loyalty_modifier",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_3",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_3",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "eunuchs_loyalty_modifier",
+      "old": "0.05",
+      "new": "0.1",
+      "action": "replace"
+    },
+    {
+      "monument": "grand_canal_3",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_3",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_trade_power",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_4",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "eunuchs_loyalty_modifier",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_4",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_4",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "eunuchs_loyalty_modifier",
+      "old": "0.05",
+      "new": "0.1",
+      "action": "replace"
+    },
+    {
+      "monument": "grand_canal_4",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "grand_canal_4",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_trade_power",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "amsterdam_bourse",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "amsterdam_bourse",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "global_trade_power",
+      "old": null,
+      "new": "0.03",
+      "action": "add"
+    },
+    {
+      "monument": "amsterdam_bourse",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_company_investment_cost",
+      "old": "-0.1",
+      "new": "-0.12",
+      "action": "replace"
+    },
+    {
+      "monument": "amsterdam_bourse",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "amsterdam_bourse",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_trade_power",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "krakow_cloth_hall",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.04",
+      "action": "add"
+    },
+    {
+      "monument": "krakow_cloth_hall",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.08",
+      "action": "add"
+    },
+    {
+      "monument": "krakow_cloth_hall",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "burghers_loyalty_modifier",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "st_basil_cathedral",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "st_basil_cathedral",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "st_basil_cathedral",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "st_basil_cathedral",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "st_basil_cathedral",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_heretic",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "shah_rukn_e_alam_tomb",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "global_missionary_strength",
+      "old": null,
+      "new": "0.01",
+      "action": "add"
+    },
+    {
+      "monument": "shah_rukn_e_alam_tomb",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "shah_rukn_e_alam_tomb",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_missionary_strength",
+      "old": null,
+      "new": "0.02",
+      "action": "add"
+    },
+    {
+      "monument": "shah_rukn_e_alam_tomb",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "missionaries",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "shah_rukn_e_alam_tomb",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "city_of_sanaa",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "city_of_sanaa",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.08",
+      "action": "add"
+    },
+    {
+      "monument": "city_of_sanaa",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_trade_power",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "himeji_castle",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "global_garrison_growth",
+      "old": null,
+      "new": "0.15",
+      "action": "add"
+    },
+    {
+      "monument": "himeji_castle",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.025",
+      "action": "add"
+    },
+    {
+      "monument": "himeji_castle",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_garrison_growth",
+      "old": null,
+      "new": "0.25",
+      "action": "add"
+    },
+    {
+      "monument": "himeji_castle",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "himeji_castle",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "garrison_size",
+      "old": null,
+      "new": "0.2",
+      "action": "add"
+    },
+    {
+      "monument": "ulm_minster_great_project",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "diplomatic_reputation",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "ulm_minster_great_project",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "ulm_minster_great_project",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "free_city_imperial_authority",
+      "old": "0.2",
+      "new": "0.3",
+      "action": "replace"
+    },
+    {
+      "monument": "ulm_minster_great_project",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": "1",
+      "new": "1.5",
+      "action": "replace"
+    },
+    {
+      "monument": "ulm_minster_great_project",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "diplomatic_reputation",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "ulm_minster_great_project",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "ambras_castle",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "discipline",
+      "old": null,
+      "new": "0.015",
+      "action": "add"
+    },
+    {
+      "monument": "ambras_castle",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.025",
+      "action": "add"
+    },
+    {
+      "monument": "ambras_castle",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "discipline",
+      "old": null,
+      "new": "0.025",
+      "action": "add"
+    },
+    {
+      "monument": "ambras_castle",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "ambras_castle",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_regiment_cost",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "sankin_kotai_palaces",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.025",
+      "action": "add"
+    },
+    {
+      "monument": "sankin_kotai_palaces",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "yearly_absolutism",
+      "old": null,
+      "new": "0.15",
+      "action": "add"
+    },
+    {
+      "monument": "sankin_kotai_palaces",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "sankin_kotai_palaces",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "yearly_absolutism",
+      "old": null,
+      "new": "0.25",
+      "action": "add"
+    },
+    {
+      "monument": "mausoleum_at_halicarnassus",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige_decay",
+      "old": null,
+      "new": "-0.005",
+      "action": "add"
+    },
+    {
+      "monument": "mausoleum_at_halicarnassus",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "advisor_pool",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "mausoleum_at_halicarnassus",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "monthly_splendor",
+      "old": "1.5",
+      "new": "2",
+      "action": "replace"
+    },
+    {
+      "monument": "mausoleum_at_halicarnassus",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige_decay",
+      "old": null,
+      "new": "-0.01",
+      "action": "add"
+    },
+    {
+      "monument": "mausoleum_at_halicarnassus",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "advisor_pool",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "belem_tower",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "belem_tower",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.04",
+      "action": "add"
+    },
+    {
+      "monument": "belem_tower",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "belem_tower",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.08",
+      "action": "add"
+    },
+    {
+      "monument": "holy_city_kairouan",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "holy_city_kairouan",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "global_missionary_strength",
+      "old": null,
+      "new": "0.01",
+      "action": "add"
+    },
+    {
+      "monument": "holy_city_kairouan",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "holy_city_kairouan",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_missionary_strength",
+      "old": null,
+      "new": "0.02",
+      "action": "add"
+    },
+    {
+      "monument": "holy_city_kairouan",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "imam_hussein_al-abbas",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "imam_hussein_al-abbas",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "imam_hussein_al-abbas",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_heretic_missionary_strength",
+      "old": "0.03",
+      "new": "0.05",
+      "action": "replace"
+    },
+    {
+      "monument": "imam_hussein_al-abbas",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "imam_hussein_al-abbas",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_heretic",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "imam_hussein_al-abbas",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "gomateshwara_statue",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "gomateshwara_statue",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "gomateshwara_statue",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "gomateshwara_statue",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "gomateshwara_statue",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_unrest",
+      "old": null,
+      "new": "-1",
+      "action": "add"
+    },
+    {
+      "monument": "ellora_caves",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "development_cost",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "ellora_caves",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "ellora_caves",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "development_cost",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "ellora_caves",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "ellora_caves",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "sun_temple_konarak",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "sun_temple_konarak",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "sun_temple_konarak",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "sun_temple_konarak",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "sun_temple_konarak",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "swayambhunath",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "swayambhunath",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "swayambhunath",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "swayambhunath",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "swayambhunath",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_heretic",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "baiturrahman_grand_mosque",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "baiturrahman_grand_mosque",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "baiturrahman_grand_mosque",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_missionary_strength",
+      "old": "0.02",
+      "new": "0.03",
+      "action": "replace"
+    },
+    {
+      "monument": "baiturrahman_grand_mosque",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "baiturrahman_grand_mosque",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "heddal_stave_church",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "heddal_stave_church",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "heddal_stave_church",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "heddal_stave_church",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "heddal_stave_church",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "church_loyalty_modifier",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "mbanza_kongo",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "global_tax_modifier",
+      "old": null,
+      "new": "0.03",
+      "action": "add"
+    },
+    {
+      "monument": "mbanza_kongo",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "mbanza_kongo",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_tax_modifier",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "mbanza_kongo",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "mbanza_kongo",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "development_cost",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "cartagena_de_indias",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.04",
+      "action": "add"
+    },
+    {
+      "monument": "cartagena_de_indias",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "cartagena_de_indias",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.08",
+      "action": "add"
+    },
+    {
+      "monument": "cartagena_de_indias",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "san_antonio_missions",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "san_antonio_missions",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "san_antonio_missions",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "san_antonio_missions",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "san_antonio_missions",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "white_house",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "white_house",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "diplomatic_reputation",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "white_house",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "white_house",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "diplomatic_reputation",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "white_house",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "inukshuk",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "development_cost",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "inukshuk",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "inukshuk",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "development_cost",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "inukshuk",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "inukshuk",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "tower_of_london",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": "0.25",
+      "new": "0.35",
+      "action": "replace"
+    },
+    {
+      "monument": "tower_of_london",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "tower_of_london",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": "0.5",
+      "new": "0.75",
+      "action": "replace"
+    },
+    {
+      "monument": "tower_of_london",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "tower_of_london",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "land_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "buddha_statues",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "buddha_statues",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "buddha_statues",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "buddha_statues",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "buddha_statues",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "shwedagon_pagoda",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "global_missionary_strength",
+      "old": null,
+      "new": "0.01",
+      "action": "add"
+    },
+    {
+      "monument": "shwedagon_pagoda",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "shwedagon_pagoda",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_missionary_strength",
+      "old": null,
+      "new": "0.02",
+      "action": "add"
+    },
+    {
+      "monument": "shwedagon_pagoda",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "shwedagon_pagoda",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "great_mosque_djenne",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "great_mosque_djenne",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.3",
+      "action": "add"
+    },
+    {
+      "monument": "great_mosque_djenne",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "great_mosque_djenne",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "great_mosque_djenne",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "global_tax_modifier",
+      "old": null,
+      "new": "0.03",
+      "action": "add"
+    },
+    {
+      "monument": "churches_lalibela",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "0.5",
+      "action": "add"
+    },
+    {
+      "monument": "churches_lalibela",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.03",
+      "action": "add"
+    },
+    {
+      "monument": "churches_lalibela",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "prestige",
+      "old": "1",
+      "new": "1.5",
+      "action": "replace"
+    },
+    {
+      "monument": "churches_lalibela",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "tolerance_own",
+      "old": null,
+      "new": "1",
+      "action": "add"
+    },
+    {
+      "monument": "churches_lalibela",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "stability_cost_modifier",
+      "old": null,
+      "new": "-0.05",
+      "action": "add"
+    },
+    {
+      "monument": "kronborg",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "kronborg",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.03",
+      "action": "add"
+    },
+    {
+      "monument": "kronborg",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.1",
+      "action": "add"
+    },
+    {
+      "monument": "kronborg",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "visby_city",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.04",
+      "action": "add"
+    },
+    {
+      "monument": "visby_city",
+      "group": "buff",
+      "tier": "tier_2",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    },
+    {
+      "monument": "visby_city",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "trade_efficiency",
+      "old": null,
+      "new": "0.08",
+      "action": "add"
+    },
+    {
+      "monument": "visby_city",
+      "group": "buff",
+      "tier": "tier_3",
+      "block": "country",
+      "key": "naval_morale",
+      "old": null,
+      "new": "0.05",
+      "action": "add"
+    }
+  ]
+}

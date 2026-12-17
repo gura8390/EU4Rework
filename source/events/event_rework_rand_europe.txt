@@ -1,0 +1,2954 @@
+namespace = event_rework_rand_eu
+
+# EventRework - 第九阶段随机事件池：欧洲文化圈（上，20 事件）
+# 触发：OR = { capital_scope = { continent = europe } technology_group = western technology_group = eastern religion_group = christian }
+# 防连刷：每事件 30 年冷却（er_reu_N_cd，10950 日），immediate 清旧旗并重设
+# 数值铁律：金币收支均为固定数额，修正持续 5-10 年（1825-3650 日）
+
+# ===== 1. 城市行会学徒纠纷 =====
+country_event = {
+	id = event_rework_rand_eu.1
+	title = event_rework_rand_eu.1.title
+	desc = event_rework_rand_eu.1.desc
+	picture = BURGHER_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_1_cd }
+			had_country_flag = {
+				flag = er_reu_1_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 480
+	}
+	immediate = {
+		clr_country_flag = er_reu_1_cd
+		set_country_flag = er_reu_1_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.1.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_guild_restriction
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.1.b
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_reu_open_guilds
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.1.c
+		add_adm_power = 25
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_guild_charter_reform
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 2. 大学经院与人文辩论 =====
+country_event = {
+	id = event_rework_rand_eu.2
+	title = event_rework_rand_eu.2.title
+	desc = event_rework_rand_eu.2.desc
+	picture = UNIVERSITY_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_2_cd }
+			had_country_flag = {
+				flag = er_reu_2_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 492
+	}
+	immediate = {
+		clr_country_flag = er_reu_2_cd
+		set_country_flag = er_reu_2_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.2.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_humanist_chairs
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.2.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_scholastic_orthodoxy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.2.c
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_two_faculties
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 3. 自由市特许状续签 =====
+country_event = {
+	id = event_rework_rand_eu.3
+	title = event_rework_rand_eu.3.title
+	desc = event_rework_rand_eu.3.desc
+	picture = CITY_VIEW_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_3_cd }
+			had_country_flag = {
+				flag = er_reu_3_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 504
+	}
+	immediate = {
+		clr_country_flag = er_reu_3_cd
+		set_country_flag = er_reu_3_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.3.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_free_city_charter
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.3.b
+		add_treasury = 100
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_reu_perpetual_charter
+			duration = 3650
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.3.c
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_reu_crown_oversight
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 4. 宫廷画师与乐师聘任 =====
+country_event = {
+	id = event_rework_rand_eu.4
+	title = event_rework_rand_eu.4.title
+	desc = event_rework_rand_eu.4.desc
+	picture = COURT_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_4_cd }
+			had_country_flag = {
+				flag = er_reu_4_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 516
+	}
+	immediate = {
+		clr_country_flag = er_reu_4_cd
+		set_country_flag = er_reu_4_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.4.a
+		add_treasury = -60
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_reu_renaissance_patronage
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.4.b
+		add_treasury = -40
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_court_musicians
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.4.c
+		add_treasury = 50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_reu_art_frugality
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 5. 领主庄园公地圈占 =====
+country_event = {
+	id = event_rework_rand_eu.5
+	title = event_rework_rand_eu.5.title
+	desc = event_rework_rand_eu.5.desc
+	picture = FARMING_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_5_cd }
+			had_country_flag = {
+				flag = er_reu_5_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 528
+	}
+	immediate = {
+		clr_country_flag = er_reu_5_cd
+		set_country_flag = er_reu_5_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.5.a
+		add_treasury = 50
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_reu_enclosure_common_land
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.5.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_common_land_protected
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.5.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_enclosure_compromise
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 6. 修道院酿酒税争议 =====
+country_event = {
+	id = event_rework_rand_eu.6
+	title = event_rework_rand_eu.6.title
+	desc = event_rework_rand_eu.6.desc
+	picture = CHURCH_ESTATE_1_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_6_cd }
+			had_country_flag = {
+				flag = er_reu_6_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 540
+	}
+	immediate = {
+		clr_country_flag = er_reu_6_cd
+		set_country_flag = er_reu_6_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.6.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_reu_monastic_brewing
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.6.b
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_abbey_taxed
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.6.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_abbey_levy_rules
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 7. 骑士决斗禁令风波 =====
+country_event = {
+	id = event_rework_rand_eu.7
+	title = event_rework_rand_eu.7.title
+	desc = event_rework_rand_eu.7.desc
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_7_cd }
+			had_country_flag = {
+				flag = er_reu_7_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 552
+	}
+	immediate = {
+		clr_country_flag = er_reu_7_cd
+		set_country_flag = er_reu_7_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.7.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_duel_ban
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.7.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_tournament_arenas
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.7.c
+		add_treasury = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_reu_duel_licenses
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 8. 印刷所小册子风潮 =====
+country_event = {
+	id = event_rework_rand_eu.8
+	title = event_rework_rand_eu.8.title
+	desc = event_rework_rand_eu.8.desc
+	picture = BIG_BOOK_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_8_cd }
+			had_country_flag = {
+				flag = er_reu_8_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 564
+	}
+	immediate = {
+		clr_country_flag = er_reu_8_cd
+		set_country_flag = er_reu_8_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.8.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_press_licensing
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.8.b
+		add_adm_power = 25
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_reu_press_freedom
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.8.c
+		add_treasury = 50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_royal_printing_house
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 9. 银行家公债承销 =====
+country_event = {
+	id = event_rework_rand_eu.9
+	title = event_rework_rand_eu.9.title
+	desc = event_rework_rand_eu.9.desc
+	picture = ECONOMY_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_9_cd }
+			had_country_flag = {
+				flag = er_reu_9_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 576
+	}
+	immediate = {
+		clr_country_flag = er_reu_9_cd
+		set_country_flag = er_reu_9_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.9.a
+		add_treasury = 120
+		add_inflation = 2
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_reu_banker_loans
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.9.b
+		add_treasury = 75
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_parliamentary_debt
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.9.c
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_reu_austerity_levy
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 10. 雇佣兵团讨饷哗变 =====
+country_event = {
+	id = event_rework_rand_eu.10
+	title = event_rework_rand_eu.10.title
+	desc = event_rework_rand_eu.10.desc
+	picture = MILITARY_CAMP_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_10_cd }
+			had_country_flag = {
+				flag = er_reu_10_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 588
+	}
+	immediate = {
+		clr_country_flag = er_reu_10_cd
+		set_country_flag = er_reu_10_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.10.a
+		add_treasury = -80
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_reu_paid_mercenaries
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.10.b
+		add_treasury = 25
+		add_stability = -1
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_reu_mercenary_contributions
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.10.c
+		add_treasury = 25
+		add_mil_power = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_reu_mercenaries_frontier
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 11. 港口引水人行会罢工 =====
+country_event = {
+	id = event_rework_rand_eu.11
+	title = event_rework_rand_eu.11.title
+	desc = event_rework_rand_eu.11.desc
+	picture = HARBOUR_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_11_cd }
+			had_country_flag = {
+				flag = er_reu_11_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+	immediate = {
+		clr_country_flag = er_reu_11_cd
+		set_country_flag = er_reu_11_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.11.a
+		add_treasury = -20
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_pilots_guild
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.11.b
+		add_treasury = 25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_open_pilotage
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.11.c
+		add_treasury = 25
+		add_stability = -1
+		add_country_modifier = {
+			name = er_reu_port_compromise
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 12. 贵族沙龙讽刺剧 =====
+country_event = {
+	id = event_rework_rand_eu.12
+	title = event_rework_rand_eu.12.title
+	desc = event_rework_rand_eu.12.desc
+	picture = THEATRE_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_12_cd }
+			had_country_flag = {
+				flag = er_reu_12_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 486
+	}
+	immediate = {
+		clr_country_flag = er_reu_12_cd
+		set_country_flag = er_reu_12_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.12.a
+		add_stability = -1
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_reu_salon_comedy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.12.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_salon_censorship
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.12.c
+		add_treasury = -30
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_reu_court_dramatist
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 13. 矿山排水技术革新 =====
+country_event = {
+	id = event_rework_rand_eu.13
+	title = event_rework_rand_eu.13.title
+	desc = event_rework_rand_eu.13.desc
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_13_cd }
+			had_country_flag = {
+				flag = er_reu_13_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 498
+	}
+	immediate = {
+		clr_country_flag = er_reu_13_cd
+		set_country_flag = er_reu_13_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.13.a
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_mine_drainage_engine
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.13.b
+		add_treasury = 25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_mining_patents
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.13.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_shallow_mines
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 14. 大教堂钟楼修缮募捐 =====
+country_event = {
+	id = event_rework_rand_eu.14
+	title = event_rework_rand_eu.14.title
+	desc = event_rework_rand_eu.14.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_14_cd }
+			had_country_flag = {
+				flag = er_reu_14_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 510
+	}
+	immediate = {
+		clr_country_flag = er_reu_14_cd
+		set_country_flag = er_reu_14_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.14.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_reu_cathedral_donations
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.14.b
+		add_treasury = -25
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_public_subscription
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.14.c
+		add_treasury = 25
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_private_chapels
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 15. 异端审讯越权争议 =====
+country_event = {
+	id = event_rework_rand_eu.15
+	title = event_rework_rand_eu.15.title
+	desc = event_rework_rand_eu.15.desc
+	picture = ACCUSATION_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_15_cd }
+			had_country_flag = {
+				flag = er_reu_15_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 522
+	}
+	immediate = {
+		clr_country_flag = er_reu_15_cd
+		set_country_flag = er_reu_15_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.15.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_inquisition_unchecked
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.15.b
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_mixed_tribunal
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.15.c
+		add_adm_power = 25
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_reu_dual_jurisdiction
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 16. 边境关卡通行税纠纷 =====
+country_event = {
+	id = event_rework_rand_eu.16
+	title = event_rework_rand_eu.16.title
+	desc = event_rework_rand_eu.16.desc
+	picture = BORDER_TENSION_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_16_cd }
+			had_country_flag = {
+				flag = er_reu_16_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 534
+	}
+	immediate = {
+		clr_country_flag = er_reu_16_cd
+		set_country_flag = er_reu_16_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.16.a
+		add_treasury = 25
+		add_stability = 1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_customs_clearance
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.16.b
+		add_treasury = 75
+		add_stability = -1
+		add_country_modifier = {
+			name = er_reu_border_tariffs
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.16.c
+		add_treasury = -25
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_reu_reciprocal_trade_treaty
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 17. 集市度量衡统一 =====
+country_event = {
+	id = event_rework_rand_eu.17
+	title = event_rework_rand_eu.17.title
+	desc = event_rework_rand_eu.17.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_17_cd }
+			had_country_flag = {
+				flag = er_reu_17_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 546
+	}
+	immediate = {
+		clr_country_flag = er_reu_17_cd
+		set_country_flag = er_reu_17_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.17.a
+		add_treasury = -25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_standard_weights
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.17.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_market_verification
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.17.c
+		add_treasury = 25
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_guild_standards
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 18. 殖民商船意外返港 =====
+country_event = {
+	id = event_rework_rand_eu.18
+	title = event_rework_rand_eu.18.title
+	desc = event_rework_rand_eu.18.desc
+	picture = EXPLORERS_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_18_cd }
+			had_country_flag = {
+				flag = er_reu_18_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 558
+	}
+	immediate = {
+		clr_country_flag = er_reu_18_cd
+		set_country_flag = er_reu_18_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.18.a
+		add_treasury = 100
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_crown_charter_expedition
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.18.b
+		add_treasury = 50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_reu_chartered_trading_company
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.18.c
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_open_colonial_trade
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 19. 医学解剖演示风波 =====
+country_event = {
+	id = event_rework_rand_eu.19
+	title = event_rework_rand_eu.19.title
+	desc = event_rework_rand_eu.19.desc
+	picture = ARTWORK_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_19_cd }
+			had_country_flag = {
+				flag = er_reu_19_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 570
+	}
+	immediate = {
+		clr_country_flag = er_reu_19_cd
+		set_country_flag = er_reu_19_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.19.a
+		add_treasury = -25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_anatomy_theatre
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.19.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_secret_anatomy
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.19.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_galenic_medicine
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 20. 宫廷炼金术士献艺 =====
+country_event = {
+	id = event_rework_rand_eu.20
+	title = event_rework_rand_eu.20.title
+	desc = event_rework_rand_eu.20.desc
+	picture = ADVISOR_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_20_cd }
+			had_country_flag = {
+				flag = er_reu_20_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 582
+	}
+	immediate = {
+		clr_country_flag = er_reu_20_cd
+		set_country_flag = er_reu_20_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.20.a
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_alchemical_furnace
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.20.b
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_public_alchemical_trials
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.20.c
+		add_treasury = 25
+		add_mil_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_expel_alchemists
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 21. 咖啡馆与政治报刊风潮 =====
+country_event = {
+	id = event_rework_rand_eu.21
+	title = event_rework_rand_eu.21.title
+	desc = event_rework_rand_eu.21.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_21_cd }
+			had_country_flag = {
+				flag = er_reu_21_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 488
+	}
+	immediate = {
+		clr_country_flag = er_reu_21_cd
+		set_country_flag = er_reu_21_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.21.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_cafe_censorship
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.21.b
+		add_stability = -1
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_political_press
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.21.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_official_gazette
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 22. 皇家驿车与邮路扩建 =====
+country_event = {
+	id = event_rework_rand_eu.22
+	title = event_rework_rand_eu.22.title
+	desc = event_rework_rand_eu.22.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_22_cd }
+			had_country_flag = {
+				flag = er_reu_22_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 500
+	}
+	immediate = {
+		clr_country_flag = er_reu_22_cd
+		set_country_flag = er_reu_22_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.22.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_royal_post
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.22.b
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_postal_farm
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.22.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_official_post_only
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 23. 工场手工业童工争议 =====
+country_event = {
+	id = event_rework_rand_eu.23
+	title = event_rework_rand_eu.23.title
+	desc = event_rework_rand_eu.23.desc
+	picture = ECONOMY_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_23_cd }
+			had_country_flag = {
+				flag = er_reu_23_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 512
+	}
+	immediate = {
+		clr_country_flag = er_reu_23_cd
+		set_country_flag = er_reu_23_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.23.a
+		add_treasury = -25
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_child_labour_limit
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.23.b
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_factory_inspection
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.23.c
+		add_treasury = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_unregulated_child_labour
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 24. 贵族土地继承诉讼 =====
+country_event = {
+	id = event_rework_rand_eu.24
+	title = event_rework_rand_eu.24.title
+	desc = event_rework_rand_eu.24.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_24_cd }
+			had_country_flag = {
+				flag = er_reu_24_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 524
+	}
+	immediate = {
+		clr_country_flag = er_reu_24_cd
+		set_country_flag = er_reu_24_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.24.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_feudal_inheritance
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.24.b
+		add_adm_power = 25
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_reu_female_inheritance_charter
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.24.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_partible_inheritance
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 25. 城市消防与木屋改建 =====
+country_event = {
+	id = event_rework_rand_eu.25
+	title = event_rework_rand_eu.25.title
+	desc = event_rework_rand_eu.25.desc
+	picture = CITY_VIEW_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_25_cd }
+			had_country_flag = {
+				flag = er_reu_25_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 536
+	}
+	immediate = {
+		clr_country_flag = er_reu_25_cd
+		set_country_flag = er_reu_25_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.25.a
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_fire_ordinance
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.25.b
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_brick_loans
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.25.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_watch_and_buckets
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 26. 葡萄园霜冻与酒税减免 =====
+country_event = {
+	id = event_rework_rand_eu.26
+	title = event_rework_rand_eu.26.title
+	desc = event_rework_rand_eu.26.desc
+	picture = FARMING_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_26_cd }
+			had_country_flag = {
+				flag = er_reu_26_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 548
+	}
+	immediate = {
+		clr_country_flag = er_reu_26_cd
+		set_country_flag = er_reu_26_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.26.a
+		add_treasury = -50
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_wine_tax_relief
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.26.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_wine_tax_deferral
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.26.c
+		add_treasury = -25
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_reu_wine_monopoly_relief
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 27. 海军压榨征兵风波 =====
+country_event = {
+	id = event_rework_rand_eu.27
+	title = event_rework_rand_eu.27.title
+	desc = event_rework_rand_eu.27.desc
+	picture = NAVAL_MILITARY_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_27_cd }
+			had_country_flag = {
+				flag = er_reu_27_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 560
+	}
+	immediate = {
+		clr_country_flag = er_reu_27_cd
+		set_country_flag = er_reu_27_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.27.a
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_press_gang_limits
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.27.b
+		add_navy_tradition = 5
+		add_stability = -1
+		add_country_modifier = {
+			name = er_reu_unlimited_impressment
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.27.c
+		add_treasury = -50
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_volunteer_navy
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 28. 科学学会实验演示 =====
+country_event = {
+	id = event_rework_rand_eu.28
+	title = event_rework_rand_eu.28.title
+	desc = event_rework_rand_eu.28.desc
+	picture = UNIVERSITY_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_28_cd }
+			had_country_flag = {
+				flag = er_reu_28_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 572
+	}
+	immediate = {
+		clr_country_flag = er_reu_28_cd
+		set_country_flag = er_reu_28_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.28.a
+		add_treasury = -50
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_royal_scientific_society
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.28.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_private_scientific_circle
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.28.c
+		add_treasury = 25
+		add_mil_power = 25
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_practical_science_patronage
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 29. 假币与剪边银币案 =====
+country_event = {
+	id = event_rework_rand_eu.29
+	title = event_rework_rand_eu.29.title
+	desc = event_rework_rand_eu.29.desc
+	picture = BANKRUPTCY_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_29_cd }
+			had_country_flag = {
+				flag = er_reu_29_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 584
+	}
+	immediate = {
+		clr_country_flag = er_reu_29_cd
+		set_country_flag = er_reu_29_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.29.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_coin_reform
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.29.b
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_reu_coin_assay
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.29.c
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_market_assay_only
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 30. 孤儿院与济贫法争议 =====
+country_event = {
+	id = event_rework_rand_eu.30
+	title = event_rework_rand_eu.30.title
+	desc = event_rework_rand_eu.30.desc
+	picture = CHURCH_ESTATE_1_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_30_cd }
+			had_country_flag = {
+				flag = er_reu_30_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 596
+	}
+	immediate = {
+		clr_country_flag = er_reu_30_cd
+		set_country_flag = er_reu_30_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.30.a
+		add_treasury = -40
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_poor_law_levy
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.30.b
+		add_treasury = -25
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_parish_relief
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.30.c
+		add_treasury = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_workhouse_system
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 31. 外籍工匠避难申请 =====
+country_event = {
+	id = event_rework_rand_eu.31
+	title = event_rework_rand_eu.31.title
+	desc = event_rework_rand_eu.31.desc
+	picture = BURGHER_ESTATE_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_31_cd }
+			had_country_flag = {
+				flag = er_reu_31_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 484
+	}
+	immediate = {
+		clr_country_flag = er_reu_31_cd
+		set_country_flag = er_reu_31_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.31.a
+		add_treasury = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_artisan_refugees
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.31.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_guild_absorption
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.31.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_refugee_exclusion
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 32. 运河闸口收费争端 =====
+country_event = {
+	id = event_rework_rand_eu.32
+	title = event_rework_rand_eu.32.title
+	desc = event_rework_rand_eu.32.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_32_cd }
+			had_country_flag = {
+				flag = er_reu_32_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 496
+	}
+	immediate = {
+		clr_country_flag = er_reu_32_cd
+		set_country_flag = er_reu_32_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.32.a
+		add_treasury = 25
+		add_adm_power = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_canal_lock_rules
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.32.b
+		add_treasury = 50
+		add_stability = -1
+		add_country_modifier = {
+			name = er_reu_canal_tolls_kept
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.32.c
+		add_treasury = 75
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_reu_canal_lease
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 33. 军官卖官鬻爵丑闻 =====
+country_event = {
+	id = event_rework_rand_eu.33
+	title = event_rework_rand_eu.33.title
+	desc = event_rework_rand_eu.33.desc
+	picture = ACCUSATION_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_33_cd }
+			had_country_flag = {
+				flag = er_reu_33_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 508
+	}
+	immediate = {
+		clr_country_flag = er_reu_33_cd
+		set_country_flag = er_reu_33_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.33.a
+		add_adm_power = 25
+		add_mil_power = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_officer_merit_rules
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.33.b
+		add_treasury = 50
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_purchased_commissions
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.33.c
+		add_treasury = 75
+		add_stability = -1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_venal_commissions
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 34. 宫廷歌剧院财政赤字 =====
+country_event = {
+	id = event_rework_rand_eu.34
+	title = event_rework_rand_eu.34.title
+	desc = event_rework_rand_eu.34.desc
+	picture = THEATRE_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_34_cd }
+			had_country_flag = {
+				flag = er_reu_34_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 520
+	}
+	immediate = {
+		clr_country_flag = er_reu_34_cd
+		set_country_flag = er_reu_34_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.34.a
+		add_treasury = -60
+		add_prestige = 5
+		add_country_modifier = {
+			name = er_reu_royal_opera_house
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.34.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_retrenched_opera
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.34.c
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_private_opera_management
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 35. 教会地产什一税争执 =====
+country_event = {
+	id = event_rework_rand_eu.35
+	title = event_rework_rand_eu.35.title
+	desc = event_rework_rand_eu.35.desc
+	picture = RELIGION_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_35_cd }
+			had_country_flag = {
+				flag = er_reu_35_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 532
+	}
+	immediate = {
+		clr_country_flag = er_reu_35_cd
+		set_country_flag = er_reu_35_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.35.a
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = 10
+		}
+		add_country_modifier = {
+			name = er_reu_tithe_enforced
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.35.b
+		add_treasury = 50
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_tithe_commuted
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.35.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_tithe_composition
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 36. 火枪操典与线列演习 =====
+country_event = {
+	id = event_rework_rand_eu.36
+	title = event_rework_rand_eu.36.title
+	desc = event_rework_rand_eu.36.desc
+	picture = MILITARY_CAMP_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_36_cd }
+			had_country_flag = {
+				flag = er_reu_36_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 544
+	}
+	immediate = {
+		clr_country_flag = er_reu_36_cd
+		set_country_flag = er_reu_36_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.36.a
+		add_treasury = -50
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_reu_line_infantry_drill
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.36.b
+		add_treasury = -25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_selective_drill
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.36.c
+		add_treasury = 25
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_cavalry_doctrine
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 37. 殖民地香料走私案 =====
+country_event = {
+	id = event_rework_rand_eu.37
+	title = event_rework_rand_eu.37.title
+	desc = event_rework_rand_eu.37.desc
+	picture = HARBOUR_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_37_cd }
+			had_country_flag = {
+				flag = er_reu_37_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 556
+	}
+	immediate = {
+		clr_country_flag = er_reu_37_cd
+		set_country_flag = er_reu_37_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.37.a
+		add_treasury = 50
+		add_mercantilism = 2
+		add_country_modifier = {
+			name = er_reu_company_monopoly_enforced
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.37.b
+		add_treasury = 25
+		add_country_modifier = {
+			name = er_reu_free_port_policy
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.37.c
+		add_treasury = 75
+		add_corruption = 1
+		add_country_modifier = {
+			name = er_reu_company_patrols
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
+
+# ===== 38. 地方议会拒批军费 =====
+country_event = {
+	id = event_rework_rand_eu.38
+	title = event_rework_rand_eu.38.title
+	desc = event_rework_rand_eu.38.desc
+	picture = SEJM_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_38_cd }
+			had_country_flag = {
+				flag = er_reu_38_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 568
+	}
+	immediate = {
+		clr_country_flag = er_reu_38_cd
+		set_country_flag = er_reu_38_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.38.a
+		add_stability = 1
+		add_treasury = 75
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_parliamentary_subsidy
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.38.b
+		add_treasury = 50
+		add_stability = -2
+		add_mil_power = 25
+		add_country_modifier = {
+			name = er_reu_forced_subsidy
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.38.c
+		add_treasury = 25
+		add_stability = 1
+		add_dip_power = 25
+		add_country_modifier = {
+			name = er_reu_joint_military_audit
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+}
+
+# ===== 39. 农业轮作与苜蓿推广 =====
+country_event = {
+	id = event_rework_rand_eu.39
+	title = event_rework_rand_eu.39.title
+	desc = event_rework_rand_eu.39.desc
+	picture = FARMING_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_39_cd }
+			had_country_flag = {
+				flag = er_reu_39_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 580
+	}
+	immediate = {
+		clr_country_flag = er_reu_39_cd
+		set_country_flag = er_reu_39_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.39.a
+		add_treasury = -40
+		add_adm_power = 25
+		add_country_modifier = {
+			name = er_reu_four_course_rotation
+			duration = 3285
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.39.b
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_estate_farming_trials
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 35
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.39.c
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_manure_and_seed
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 25
+		}
+	}
+}
+
+# ===== 40. 大学学生街头骚动 =====
+country_event = {
+	id = event_rework_rand_eu.40
+	title = event_rework_rand_eu.40.title
+	desc = event_rework_rand_eu.40.desc
+	picture = CIVIL_WAR_eventPicture
+
+	trigger = {
+		OR = {
+			capital_scope = {
+				continent = europe
+			}
+			technology_group = western
+			technology_group = eastern
+			religion_group = christian
+		}
+		OR = {
+			NOT = { has_country_flag = er_reu_40_cd }
+			had_country_flag = {
+				flag = er_reu_40_cd
+				days = 10950
+			}
+		}
+	}
+	mean_time_to_happen = {
+		months = 592
+	}
+	immediate = {
+		clr_country_flag = er_reu_40_cd
+		set_country_flag = er_reu_40_cd
+	}
+
+	option = {
+		name = event_rework_rand_eu.40.a
+		add_stability = 1
+		add_adm_power = 25
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = -5
+		}
+		add_country_modifier = {
+			name = er_reu_university_autonomy
+			duration = 2920
+		}
+		ai_chance = {
+			factor = 40
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.40.b
+		add_stability = 1
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 5
+		}
+		add_country_modifier = {
+			name = er_reu_disciplined_students
+			duration = 1825
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+	option = {
+		name = event_rework_rand_eu.40.c
+		add_treasury = 25
+		add_stability = 1
+		add_country_modifier = {
+			name = er_reu_town_gown_accord
+			duration = 2555
+		}
+		ai_chance = {
+			factor = 30
+		}
+	}
+}
