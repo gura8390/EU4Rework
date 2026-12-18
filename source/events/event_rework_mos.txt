@@ -15,6 +15,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -23,9 +27,13 @@ country_event = {
 		owns_core_province = 295
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.1.a
 		add_treasury = -100
@@ -41,7 +49,7 @@ country_event = {
 	option = {
 		name = event_rework_mos.1.b
 		add_dip_power = 50
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_mos_byzantine_marriage
 			duration = -1
@@ -74,6 +82,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -82,9 +94,13 @@ country_event = {
 		owns_core_province = 310
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.2.a
 		add_mil_power = 50
@@ -168,7 +184,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_mos.3.c
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_mos_merchant_privilege
 			duration = -1
@@ -189,6 +205,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -197,9 +217,13 @@ country_event = {
 		owns_core_province = 295
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.4.a
 		add_absolutism = 5
@@ -222,7 +246,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_mos.4.b
-		add_stability = 1
+		add_army_tradition = 2
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = -5
@@ -241,7 +265,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_mos.4.c
-		add_stability = 1
+		add_adm_power = 25
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 10
@@ -267,7 +291,7 @@ country_event = {
 
 	option = {
 		name = event_rework_mos.5.a
-		add_stability = 2
+		add_treasury = 25
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 10
@@ -315,6 +339,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -323,9 +351,13 @@ country_event = {
 		owns_core_province = 295
 	}
 	mean_time_to_happen = {
-		months = 84
+		months = 210
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.6.a
 		add_mil_power = 50
@@ -373,6 +405,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -381,12 +417,16 @@ country_event = {
 		owns_core_province = 295
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.7.a
-		add_stability = 2
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_mos_romanov_sobor
 			duration = -1
@@ -431,6 +471,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -439,9 +483,13 @@ country_event = {
 		owns_core_province = 295
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.8.a
 		add_treasury = -150
@@ -476,7 +524,7 @@ country_event = {
 	option = {
 		name = event_rework_mos.8.c
 		add_treasury = 100
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_mos_cancel_reform
 			duration = -1
@@ -541,6 +589,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -548,9 +600,13 @@ country_event = {
 		owns_core_province = 33
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.10.a
 		add_adm_power = 50
@@ -583,7 +639,7 @@ country_event = {
 	option = {
 		name = event_rework_mos.10.c
 		add_treasury = 150
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_mos_old_ways
 			duration = -1
@@ -604,6 +660,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -611,9 +671,13 @@ country_event = {
 		owns_core_province = 295
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.11.a
 		add_adm_power = 50
@@ -628,7 +692,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_mos.11.b
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_mos_consultative_reform
 			duration = -1
@@ -661,6 +725,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -668,9 +736,13 @@ country_event = {
 		owns_core_province = 295
 	}
 	mean_time_to_happen = {
-		months = 24
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.12.a
 		add_stability = -2
@@ -685,7 +757,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_mos.12.b
-		add_stability = 1
+		add_treasury = 25
 		add_country_modifier = {
 			name = er_mos_strict_censorship
 			duration = -1
@@ -717,6 +789,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -725,11 +801,18 @@ country_event = {
 		owns_core_province = 295
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.13.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -100
 		add_stability = 1
 		add_country_modifier = {
@@ -793,7 +876,7 @@ country_event = {
 	option = {
 		name = event_rework_mos.14.a
 		add_dip_power = 50
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_mos_zemsky_election
 			duration = -1
@@ -867,7 +950,7 @@ country_event = {
 	option = {
 		name = event_rework_mos.15.a
 		add_dip_power = 50
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_mos_charter_of_estates
 			duration = -1
@@ -883,7 +966,7 @@ country_event = {
 	option = {
 		name = event_rework_mos.15.b
 		add_treasury = 100
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_mos_serfdom_settlement
 			duration = -1
@@ -924,6 +1007,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = MOS
 			tag = RUS
 		}
@@ -932,9 +1019,13 @@ country_event = {
 		owns_core_province = 295
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_mos.16.a
 		add_treasury = 75
@@ -975,7 +1066,7 @@ country_event = {
 		name = event_rework_mos.16.c
 		add_treasury = -25
 		add_mil_power = 25
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_mos_gradual_westernization
 			duration = -1
@@ -1024,7 +1115,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_mos.17.b
-		add_stability = 1
+		add_treasury = 25
 		add_dip_power = 25
 		add_country_modifier = {
 			name = er_mos_noble_compromise
@@ -1032,7 +1123,7 @@ country_event = {
 		}
 		if = {
 			limit = { has_country_flag = mos_gradual_westernization }
-			add_stability = 1
+			add_navy_tradition = 2
 		}
 		set_country_flag = mos_noble_compromise
 		country_event = {
@@ -1100,7 +1191,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_mos.18.b
-		add_stability = 1
+		add_navy_tradition = 2
 		add_dip_power = 50
 		add_country_modifier = {
 			name = er_mos_dual_russia
@@ -1108,7 +1199,7 @@ country_event = {
 		}
 		if = {
 			limit = { has_country_flag = mos_noble_compromise }
-			add_stability = 1
+			add_adm_power = 25
 		}
 		ai_chance = {
 			factor = 30
@@ -1116,7 +1207,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_mos.18.c
-		add_stability = 1
+		add_dip_power = 25
 		add_treasury = 75
 		add_mil_power = 25
 		add_country_modifier = {
@@ -1125,7 +1216,7 @@ country_event = {
 		}
 		if = {
 			limit = { has_country_flag = mos_gradual_westernization }
-			add_stability = 1
+			add_adm_power = 25
 		}
 		ai_chance = {
 			factor = 30

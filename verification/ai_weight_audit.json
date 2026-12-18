@@ -1,18 +1,18 @@
 {
   "passed": true,
   "stats": {
-    "events_total": 5470,
-    "custom_events": 620,
-    "custom_events_count": 620,
+    "events_total": 5524,
+    "custom_events": 667,
+    "custom_events_count": 667,
     "reworked_events": 45,
-    "legacy_vanilla_events": 4805,
-    "options_total": 10747,
-    "custom_options": 1842,
-    "custom_options_with_ai": 1842,
+    "legacy_vanilla_events": 4812,
+    "options_total": 10918,
+    "custom_options": 1979,
+    "custom_options_with_ai": 1979,
     "reworked_options": 90,
     "reworked_options_with_ai": 90,
-    "legacy_multi_option_events_missing_ai": 1625,
-    "legacy_bare_zero_options": 463,
+    "legacy_multi_option_events_missing_ai": 1627,
+    "legacy_bare_zero_options": 466,
     "legacy_extreme_factors": [
       "Anglican_events.txt:anglican_events.14 factor=10000"
     ]
@@ -72,7 +72,7 @@
     "disaster_ottoman_power_struggle.txt:eyalet_rebellion_events.11 option #3"
   ],
   "decisions": {
-    "total": 8,
+    "total": 10,
     "missing_ai": [],
     "zero_whitelisted": [
       "eu4r_check_curia_score",

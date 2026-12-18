@@ -1,0 +1,1 @@
+# Overridden by 00_parliament_bribes.txt (EU4 Rework Republic/Parliament rework).

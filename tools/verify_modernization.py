@@ -72,7 +72,8 @@ def main() -> int:
         start, end = spans[ev_id]
         block = "\n".join(lines[start:end])
         flag = "eu4r_cd_" + ev_id.replace(".", "_")
-        if f"had_country_flag = {{ flag = {flag} days = {days} }}" not in block:
+        if (f"NOT = {{ has_country_flag = {flag} }}" not in block
+                or f"had_country_flag = {{ flag = {flag} days = {days} }}" not in block):
             errors.append(f"batch2 cooldown trigger missing: {name}:{ev_id}")
             continue
         opts = anr.option_spans(lines, start, end)

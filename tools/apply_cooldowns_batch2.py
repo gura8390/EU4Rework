@@ -7,8 +7,9 @@ rate is still >= 1.0 per century after Top 30:
   * CorruptionEvents: 9 events at 2.5 / century  -> 3650-day (10 year) cooldown
   * estate_led_regencies: 7 events at 1.25 / century -> 1825-day (5 year) cooldown
 
-Each event gets `NOT = { had_country_flag = { flag = eu4r_cd_<id> days = N } }` in
-its top-level trigger and `set_country_flag = eu4r_cd_<id>` in every option.
+Each event gets the correct cooldown trigger
+`OR = { NOT = { has_country_flag = flag } had_country_flag = { flag = flag days = N } }`
+plus `clr_country_flag` + `set_country_flag = eu4r_cd_<id>` in every option.
 The remaining lower-frequency periodic candidates are intentionally left for later
 batches (see verification/event_pool_budget.md).
 """
@@ -74,16 +75,21 @@ def main() -> int:
             tline = trigger_line(lines, start, end)
             if tline < 0:
                 raise SystemExit(f"no top-level trigger: {name}:{ev_id}")
-            lines.insert(
-                tline + 1,
-                f"\t\tNOT = {{ had_country_flag = {{ flag = {flag} days = {days} }} }}",
-            )
+            lines[tline + 1:tline + 1] = [
+                "\t\tOR = {",
+                f"\t\t\tNOT = {{ has_country_flag = {flag} }}",
+                f"\t\t\thad_country_flag = {{ flag = {flag} days = {days} }}",
+                "\t\t}",
+            ]
             start, end = event_spans(lines)[ev_id]
             opts = option_spans(lines, start, end)
             if not opts:
                 raise SystemExit(f"no options: {name}:{ev_id}")
             for (os, oe) in reversed(opts):
-                lines.insert(oe - 1, f"\t\tset_country_flag = {flag}")
+                lines[oe - 1:oe - 1] = [
+                    f"\t\tclr_country_flag = {flag}",
+                    f"\t\tset_country_flag = {flag}",
+                ]
             applied += 1
             changed = True
         if changed:

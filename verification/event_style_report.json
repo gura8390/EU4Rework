@@ -1,12 +1,12 @@
 {
   "passed": true,
   "stats": {
-    "events_scanned": 5470,
-    "custom_events": 620,
+    "events_scanned": 5524,
+    "custom_events": 667,
     "reworked_events": 45,
-    "vanilla_events": 4805,
-    "options_checked": 1932,
-    "options_with_ai": 1932
+    "vanilla_events": 4812,
+    "options_checked": 2069,
+    "options_with_ai": 2069
   },
   "single_option_custom_events": [
     "eu4r_papacy_events.txt:eu4r_papacy.1",

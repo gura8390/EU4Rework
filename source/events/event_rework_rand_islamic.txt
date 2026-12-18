@@ -14,6 +14,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -27,9 +31,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 480
+		months = 960
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_1_cd
 		set_country_flag = er_ris_1_cd
 	}
@@ -49,7 +55,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.1.b
 		add_treasury = 25
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_ris_guild_measures
 			duration = 2555
@@ -61,7 +67,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.1.c
 		add_adm_power = 25
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_ris_bazaar_arbitration
 			duration = 2920
@@ -81,6 +87,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -94,9 +104,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 492
+		months = 984
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_2_cd
 		set_country_flag = er_ris_2_cd
 	}
@@ -115,6 +127,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.2.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -25
 		add_stability = 1
 		add_country_modifier = {
@@ -148,6 +163,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -161,9 +180,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 504
+		months = 1008
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_3_cd
 		set_country_flag = er_ris_3_cd
 	}
@@ -172,7 +193,7 @@ country_event = {
 		name = event_rework_rand_is.3.a
 		add_treasury = 25
 		add_adm_power = 25
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_waqf_audit
 			duration = 2920
@@ -183,7 +204,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.3.b
-		add_stability = 1
+		add_manpower = 2
 		add_piety = 5
 		add_country_modifier = {
 			name = er_ris_waqf_autonomy
@@ -217,6 +238,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -230,9 +255,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 516
+		months = 1032
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_4_cd
 		set_country_flag = er_ris_4_cd
 	}
@@ -251,7 +278,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.4.b
-		add_stability = 1
+		add_adm_power = 25
 		add_piety = 5
 		add_country_modifier = {
 			name = er_ris_old_astronomy
@@ -284,6 +311,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -297,15 +328,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 528
+		months = 1056
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_5_cd
 		set_country_flag = er_ris_5_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.5.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -25
 		add_adm_power = 25
 		add_stability = 1
@@ -332,7 +368,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.5.c
 		add_treasury = 50
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_ris_state_water_dues
 			duration = 2555
@@ -352,6 +388,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -365,9 +405,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 540
+		months = 1080
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_6_cd
 		set_country_flag = er_ris_6_cd
 	}
@@ -399,6 +441,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.6.c
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = 25
 		add_stability = 1
 		add_country_modifier = {
@@ -420,6 +465,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -433,16 +482,18 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 552
+		months = 1104
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_7_cd
 		set_country_flag = er_ris_7_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.7.a
-		add_stability = 1
+		add_navy_tradition = 2
 		add_piety = 5
 		add_country_modifier = {
 			name = er_ris_sufi_lodge
@@ -454,7 +505,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.7.b
-		add_stability = 1
+		add_dip_power = 25
 		add_piety = 5
 		add_country_modifier = {
 			name = er_ris_orthodox_ulema
@@ -467,7 +518,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.7.c
 		add_adm_power = 25
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_ris_ulema_sufi_arbitration
 			duration = 2920
@@ -487,6 +538,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -500,9 +555,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 564
+		months = 1128
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_8_cd
 		set_country_flag = er_ris_8_cd
 	}
@@ -522,7 +579,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.8.b
 		add_treasury = 25
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_ris_lower_spice_tariff
 			duration = 3285
@@ -554,6 +611,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -567,9 +628,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 576
+		months = 1152
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_9_cd
 		set_country_flag = er_ris_9_cd
 	}
@@ -577,7 +640,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.9.a
 		add_treasury = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_ris_damascus_guilds
 			duration = 3285
@@ -622,6 +685,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -635,9 +702,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 588
+		months = 1176
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_10_cd
 		set_country_flag = er_ris_10_cd
 	}
@@ -645,7 +714,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.10.a
 		add_adm_power = 25
-		add_stability = 1
+		add_army_tradition = 2
 		add_piety = 5
 		add_country_modifier = {
 			name = er_ris_chief_mufti_doctrine
@@ -657,7 +726,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.10.b
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_ris_kadi_precedents
 			duration = 2555
@@ -689,6 +758,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -702,15 +775,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 600
+		months = 1200
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_11_cd
 		set_country_flag = er_ris_11_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.11.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_country_modifier = {
 			name = er_ris_coffeehouse_ban
@@ -735,7 +813,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.11.c
 		add_treasury = 25
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_ris_official_coffeehouse
 			duration = 2920
@@ -755,6 +833,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -768,9 +850,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 486
+		months = 972
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_12_cd
 		set_country_flag = er_ris_12_cd
 	}
@@ -821,6 +905,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -834,9 +922,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 498
+		months = 996
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_13_cd
 		set_country_flag = er_ris_13_cd
 	}
@@ -868,7 +958,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.13.c
 		add_treasury = -25
-		add_stability = 1
+		add_army_tradition = 2
 		add_piety = 5
 		add_country_modifier = {
 			name = er_ris_illumination_studies
@@ -889,6 +979,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -902,9 +996,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 510
+		months = 1020
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_14_cd
 		set_country_flag = er_ris_14_cd
 	}
@@ -912,7 +1008,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.14.a
 		add_adm_power = 25
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_corsair_shares
 			duration = 2920
@@ -923,7 +1019,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.14.b
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_corsair_self_rule
 			duration = 2555
@@ -955,6 +1051,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -968,9 +1068,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 522
+		months = 1044
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_15_cd
 		set_country_flag = er_ris_15_cd
 	}
@@ -978,7 +1080,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.15.a
 		add_adm_power = 25
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_ris_consular_accord
 			duration = 2920
@@ -1022,6 +1124,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1035,9 +1141,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 534
+		months = 1068
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_16_cd
 		set_country_flag = er_ris_16_cd
 	}
@@ -1045,7 +1153,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.16.a
 		add_treasury = 50
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_pasture_tolls
 			duration = 2920
@@ -1056,7 +1164,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.16.b
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_pasture_exclusion
 			duration = 2555
@@ -1088,6 +1196,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1101,9 +1213,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 546
+		months = 1092
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_17_cd
 		set_country_flag = er_ris_17_cd
 	}
@@ -1122,6 +1236,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.17.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_piety = 5
 		add_country_modifier = {
@@ -1135,7 +1252,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.17.c
 		add_treasury = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_ris_hospital_endowment
 			duration = 2555
@@ -1155,6 +1272,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1168,9 +1289,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 558
+		months = 1116
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_18_cd
 		set_country_flag = er_ris_18_cd
 	}
@@ -1179,7 +1302,7 @@ country_event = {
 		name = event_rework_rand_is.18.a
 		add_treasury = -25
 		add_piety = 5
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_ris_mosque_restoration
 			duration = 2920
@@ -1224,6 +1347,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1237,9 +1364,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 570
+		months = 1140
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_19_cd
 		set_country_flag = er_ris_19_cd
 	}
@@ -1291,6 +1420,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1304,9 +1437,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 582
+		months = 1164
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_20_cd
 		set_country_flag = er_ris_20_cd
 	}
@@ -1314,7 +1449,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.20.a
 		add_treasury = 50
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_ris_jizya_accord
 			duration = 2920
@@ -1339,7 +1474,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.20.c
 		add_treasury = 50
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_ris_jizya_buyout
 			duration = 2555
@@ -1359,6 +1494,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1372,9 +1511,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 482
+		months = 964
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_21_cd
 		set_country_flag = er_ris_21_cd
 	}
@@ -1394,7 +1535,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.21.b
 		add_treasury = 25
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_ris_carpet_guild_marks
 			duration = 2920
@@ -1426,6 +1567,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1439,9 +1584,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 494
+		months = 988
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_22_cd
 		set_country_flag = er_ris_22_cd
 	}
@@ -1460,6 +1607,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_is.22.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_piety = 5
 		add_country_modifier = {
@@ -1473,7 +1623,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.22.c
 		add_adm_power = 25
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_fasting_compromise
 			duration = 2920
@@ -1493,6 +1643,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1506,9 +1660,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 506
+		months = 1012
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_23_cd
 		set_country_flag = er_ris_23_cd
 	}
@@ -1516,7 +1672,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.23.a
 		add_treasury = 50
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_ris_salt_well_charter
 			duration = 2920
@@ -1560,6 +1716,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1573,15 +1733,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 518
+		months = 1036
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_24_cd
 		set_country_flag = er_ris_24_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.24.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = 50
 		add_adm_power = 25
 		add_stability = 1
@@ -1608,7 +1773,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.24.c
 		add_treasury = 25
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_ris_partial_tax_farm
 			duration = 2555
@@ -1628,6 +1793,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1641,9 +1810,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 530
+		months = 1060
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_25_cd
 		set_country_flag = er_ris_25_cd
 	}
@@ -1675,7 +1846,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.25.c
 		add_treasury = 25
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_poetry_patronage_cut
 			duration = 1825
@@ -1695,6 +1866,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1708,9 +1883,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 542
+		months = 1084
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_26_cd
 		set_country_flag = er_ris_26_cd
 	}
@@ -1719,7 +1896,7 @@ country_event = {
 		name = event_rework_rand_is.26.a
 		add_treasury = 25
 		add_adm_power = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_ris_open_apprenticeship
 			duration = 3285
@@ -1731,7 +1908,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.26.b
 		add_treasury = 50
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_guild_secrets
 			duration = 2920
@@ -1763,6 +1940,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1776,9 +1957,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 554
+		months = 1108
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_27_cd
 		set_country_flag = er_ris_27_cd
 	}
@@ -1798,7 +1981,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.27.b
 		add_treasury = 25
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_ris_money_changers_guild
 			duration = 2555
@@ -1830,6 +2013,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1843,15 +2030,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 566
+		months = 1132
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_28_cd
 		set_country_flag = er_ris_28_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.28.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -50
 		add_stability = 1
 		add_country_modifier = {
@@ -1865,7 +2057,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.28.b
 		add_treasury = 25
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_date_palm_deferral
 			duration = 2555
@@ -1897,6 +2089,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1910,9 +2106,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 578
+		months = 1156
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_29_cd
 		set_country_flag = er_ris_29_cd
 	}
@@ -1920,7 +2118,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.29.a
 		add_adm_power = 25
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_ris_library_guardians
 			duration = 2920
@@ -1944,7 +2142,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.29.c
 		add_treasury = 25
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_ris_library_compensation
 			duration = 1825
@@ -1964,6 +2162,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -1977,9 +2179,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 590
+		months = 1180
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_30_cd
 		set_country_flag = er_ris_30_cd
 	}
@@ -1987,7 +2191,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.30.a
 		add_mil_power = 25
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_ris_timar_inheritance
 			duration = 2920
@@ -2031,6 +2235,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2044,9 +2252,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 488
+		months = 976
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_31_cd
 		set_country_flag = er_ris_31_cd
 	}
@@ -2078,7 +2288,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.31.c
 		add_treasury = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_ris_harbor_guides
 			duration = 2555
@@ -2098,6 +2308,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2111,9 +2325,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 500
+		months = 1000
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_32_cd
 		set_country_flag = er_ris_32_cd
 	}
@@ -2145,7 +2361,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.32.c
 		add_treasury = 25
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_ris_local_artillery_works
 			duration = 2555
@@ -2165,6 +2381,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2178,9 +2398,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 512
+		months = 1024
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_33_cd
 		set_country_flag = er_ris_33_cd
 	}
@@ -2188,7 +2410,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.33.a
 		add_treasury = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_ris_hammam_tax_fixed
 			duration = 2920
@@ -2232,6 +2454,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2245,9 +2471,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 524
+		months = 1048
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_34_cd
 		set_country_flag = er_ris_34_cd
 	}
@@ -2267,7 +2495,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.34.b
 		add_treasury = 25
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_ris_overland_spice_route
 			duration = 2920
@@ -2299,6 +2527,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2312,16 +2544,18 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 536
+		months = 1072
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_35_cd
 		set_country_flag = er_ris_35_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.35.a
-		add_stability = 1
+		add_navy_tradition = 2
 		add_piety = 5
 		add_country_modifier = {
 			name = er_ris_wine_prohibition
@@ -2334,7 +2568,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.35.b
 		add_treasury = 50
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_wine_taxed_toleration
 			duration = 2920
@@ -2366,6 +2600,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2379,9 +2617,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 548
+		months = 1096
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_36_cd
 		set_country_flag = er_ris_36_cd
 	}
@@ -2390,7 +2630,7 @@ country_event = {
 		name = event_rework_rand_is.36.a
 		add_treasury = -40
 		add_adm_power = 25
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_ris_post_horse_quota
 			duration = 2920
@@ -2434,6 +2674,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2447,15 +2691,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 560
+		months = 1120
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_37_cd
 		set_country_flag = er_ris_37_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.37.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_adm_power = 25
 		add_stability = 1
 		add_country_modifier = {
@@ -2469,7 +2718,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.37.b
 		add_treasury = -25
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_ris_paid_caravan_guards
 			duration = 2555
@@ -2500,6 +2749,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2513,16 +2766,18 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 572
+		months = 1144
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_38_cd
 		set_country_flag = er_ris_38_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.38.a
-		add_stability = 1
+		add_army_tradition = 2
 		add_adm_power = 25
 		add_country_modifier = {
 			name = er_ris_garden_water_division
@@ -2535,7 +2790,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.38.b
 		add_treasury = 25
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_ris_garden_compensation
 			duration = 2555
@@ -2567,6 +2822,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2580,15 +2839,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 584
+		months = 1168
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_39_cd
 		set_country_flag = er_ris_39_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.39.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_adm_power = 25
 		add_stability = 1
 		add_country_modifier = {
@@ -2614,7 +2878,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.39.c
 		add_treasury = 25
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_ris_guild_saffron_control
 			duration = 2555
@@ -2634,6 +2898,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			religion_group = muslim
 			technology_group = muslim
 			technology_group = ottoman
@@ -2647,15 +2915,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 596
+		months = 1192
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_ris_40_cd
 		set_country_flag = er_ris_40_cd
 	}
 
 	option = {
 		name = event_rework_rand_is.40.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = 25
 		add_adm_power = 25
 		add_stability = 1
@@ -2670,7 +2943,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.40.b
 		add_treasury = -50
-		add_stability = 1
+		add_mil_power = 25
 		add_piety = 5
 		add_country_modifier = {
 			name = er_ris_popular_measures
@@ -2683,7 +2956,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_is.40.c
 		add_adm_power = 25
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_ris_secret_inspectorate
 			duration = 3285

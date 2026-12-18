@@ -11,18 +11,26 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1450
 		owns_core_province = 183
 	}
 	mean_time_to_happen = {
-		months = 120
+		months = 300
 		modifier = {
 			factor = 0.8
 			is_at_war = yes
 		}
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.1.a
 		add_treasury = -150
@@ -50,7 +58,7 @@ country_event = {
 	option = {
 		name = event_rework_fra.1.c
 		add_treasury = 100
-		add_stability = 1
+		add_prestige = 5
 		add_army_tradition = -5
 		add_estate_loyalty = {
 			estate = estate_nobles
@@ -71,18 +79,26 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1500
 		owns_core_province = 203
 	}
 	mean_time_to_happen = {
-		months = 108
+		months = 270
 		modifier = {
 			factor = 0.9
 			treasury = 800
 		}
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.2.a
 		add_treasury = -100
@@ -156,7 +172,7 @@ country_event = {
 		name = event_rework_fra.3.b
 		add_treasury = 100
 		add_mercantilism = 2
-		add_stability = 1
+		add_army_tradition = 2
 		add_dip_power = 50
 		ai_chance = {
 			factor = 40
@@ -184,18 +200,26 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1490
 		owns_core_province = 183
 	}
 	mean_time_to_happen = {
-		months = 132
+		months = 330
 		modifier = {
 			factor = 0.9
 			treasury = 1000
 		}
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.4.a
 		add_treasury = -200
@@ -213,7 +237,7 @@ country_event = {
 		name = event_rework_fra.4.b
 		add_treasury = -50
 		add_army_tradition = 5
-		add_stability = 1
+		add_mil_power = 25
 		ai_chance = {
 			factor = 30
 		}
@@ -238,14 +262,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1530
 		owns_core_province = 183
 	}
 	mean_time_to_happen = {
-		months = 96
+		months = 240
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.5.a
 		add_absolutism = 5
@@ -261,7 +293,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_fra.5.b
-		add_stability = 1
+		add_manpower = 2
 		add_adm_power = 25
 		add_prestige = -5
 		add_estate_loyalty = {
@@ -303,14 +335,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1520
 		owns_core_province = 201
 	}
 	mean_time_to_happen = {
-		months = 120
+		months = 300
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.6.a
 		add_treasury = -150
@@ -356,19 +396,27 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1680
 		NOT = { is_year = 1790 }
 		owns_core_province = 183
 	}
 	mean_time_to_happen = {
-		months = 96
+		months = 240
 		modifier = {
 			factor = 0.9
 			treasury = 1200
 		}
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.7.a
 		add_treasury = -100
@@ -426,15 +474,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1660
 		NOT = { is_year = 1750 }
 		owns_core_province = 183
 	}
 	mean_time_to_happen = {
-		months = 90
+		months = 225
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.8.a
 		add_treasury = 100
@@ -470,7 +526,7 @@ country_event = {
 		name = event_rework_fra.8.c
 		add_treasury = -50
 		add_mercantilism = -3
-		add_stability = 1
+		add_prestige = 5
 		add_dip_power = 50
 		ai_chance = {
 			factor = 20
@@ -503,7 +559,7 @@ country_event = {
 	option = {
 		name = event_rework_fra.9.b
 		add_treasury = 100
-		add_stability = 1
+		add_navy_tradition = 2
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 5
@@ -535,17 +591,25 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1750
 		owns_core_province = 183
 	}
 	mean_time_to_happen = {
-		months = 84
+		months = 210
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.10.a
-		add_stability = 1
+		add_prestige = 5
 		add_adm_power = 25
 		add_estate_loyalty = {
 			estate = estate_church
@@ -599,18 +663,26 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1780
 		owns_core_province = 183
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 		modifier = {
 			factor = 0.8
 			treasury = 200
 		}
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.11.a
 		add_treasury = 50
@@ -659,7 +731,7 @@ country_event = {
 
 	option = {
 		name = event_rework_fra.12.a
-		add_stability = 1
+		add_mil_power = 25
 		add_prestige = -10
 		add_dip_power = 50
 		add_country_modifier = {
@@ -705,19 +777,27 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1560
 		NOT = { is_year = 1625 }
 		owns_core_province = 183
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.13.a
 		add_treasury = -50
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_fra_limited_toleration
 			duration = -1
@@ -734,7 +814,7 @@ country_event = {
 	option = {
 		name = event_rework_fra.13.b
 		add_mil_power = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_fra_catholic_unity_edict
 			duration = -1
@@ -811,7 +891,7 @@ country_event = {
 		}
 		if = {
 			limit = { has_country_flag = fra_huguenot_toleration }
-			add_stability = 1
+			add_mil_power = 25
 		}
 		set_country_flag = fra_huguenot_pacific_council
 		country_event = {
@@ -826,7 +906,7 @@ country_event = {
 		name = event_rework_fra.14.c
 		add_treasury = -75
 		add_mil_power = 25
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_fra_guarantee_towns
 			duration = -1
@@ -853,6 +933,9 @@ country_event = {
 
 	option = {
 		name = event_rework_fra.15.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_dip_power = 50
 		add_prestige = 5
@@ -878,7 +961,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_fra.15.b
-		add_stability = 1
+		add_army_tradition = 2
 		add_mil_power = 25
 		add_country_modifier = {
 			name = er_fra_catholic_uniformity
@@ -927,15 +1010,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = FRA
 		is_year = 1715
 		NOT = { is_year = 1805 }
 		owns_core_province = 183
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_fra.16.a
 		add_treasury = 200
@@ -974,7 +1065,7 @@ country_event = {
 	option = {
 		name = event_rework_fra.16.c
 		add_treasury = 25
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_fra_prudent_finance
 			duration = -1
@@ -1001,6 +1092,9 @@ country_event = {
 
 	option = {
 		name = event_rework_fra.17.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -50
 		add_adm_power = 25
 		add_stability = 1
@@ -1024,7 +1118,7 @@ country_event = {
 	option = {
 		name = event_rework_fra.17.b
 		add_dip_power = 50
-		add_stability = 1
+		add_manpower = 2
 		add_prestige = -5
 		add_country_modifier = {
 			name = er_fra_parlement_oversight
@@ -1088,7 +1182,7 @@ country_event = {
 		}
 		if = {
 			limit = { has_country_flag = fra_bubble_parlement_oversight }
-			add_stability = 1
+			add_mil_power = 25
 		}
 		ai_chance = {
 			factor = 40

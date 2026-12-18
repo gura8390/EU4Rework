@@ -46,6 +46,16 @@ def build_runtime() -> None:
         if src_sub.is_dir() and any(src_sub.rglob("*")):
             shutil.copytree(src_sub, RUNTIME / sub)
 
+    # Harmony extension: Lua, manifest, its own UTF-8 localisation, UI assets.
+    # Tests stay in source; the game loads only the extension folders.
+    harmony_src = SOURCE / "eu4-harmony"
+    if harmony_src.is_dir():
+        shutil.copytree(
+            harmony_src,
+            RUNTIME / "eu4-harmony",
+            ignore=shutil.ignore_patterns("tests"),
+        )
+
     loc_src = SOURCE / "localisation"
     loc_dst = RUNTIME / "localisation"
     loc_dst.mkdir(parents=True, exist_ok=True)

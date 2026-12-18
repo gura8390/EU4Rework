@@ -1,0 +1,6 @@
+# EU4 Rework - Curia native panel (Harmony extension).
+# The extension lives inside the EU4 Rework mod; without Harmony the folder is
+# ignored and the Paradox-only part of the mod keeps working.
+id = "eu4r-curia-ui"
+api_version = "0.3"
+description = "EU4R_CURIA_UI_DESCRIPTION"

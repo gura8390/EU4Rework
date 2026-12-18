@@ -1,0 +1,7572 @@
+# EU4 Rework - Parliament bribes consolidated and de-toxified.
+# Materialised from vanilla common/parliament_bribes/*.txt by
+# tools/apply_republic_parliament_rework.py. All 27 vanilla files are
+# overridden by empty same-name files so only these definitions load.
+
+# ===== administrative_support.txt =====
+administrative_support = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = adm
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "adm_power_cost = 16"
+				effect_neutral = "adm_power_cost = 8"
+				effect_happy = "adm_power_cost = 4"
+				default_effect = "adm_power_cost = 8"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "adm_power_cost = 8"
+				effect_neutral = "adm_power_cost = 4"
+				effect_happy = "adm_power_cost = 2"
+				default_effect = "adm_power_cost = 4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "adm_power_cost = 4"
+				effect_neutral = "adm_power_cost = 2"
+				effect_happy = "adm_power_cost = 1"
+				default_effect = "adm_power_cost = 2"
+			}
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_administrative_support = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = adm
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = administrative_support
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "adm_power_cost = 20"
+				effect_neutral = "adm_power_cost = 20"
+				effect_happy = "adm_power_cost = 20"
+				default_effect = "adm_power_cost = 20"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "adm_power_cost = 20"
+				effect_neutral = "adm_power_cost = 20"
+				effect_happy = "adm_power_cost = 10"
+				default_effect = "adm_power_cost = 20"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "adm_power_cost = 20"
+				effect_neutral = "adm_power_cost = 10"
+				effect_happy = "adm_power_cost = 5"
+				default_effect = "adm_power_cost = 10"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== diplomatic_support.txt =====
+diplomatic_support = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = dip
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "dip_power_cost = 16"
+				effect_neutral = "dip_power_cost = 8"
+				effect_happy = "dip_power_cost = 4"
+				default_effect = "dip_power_cost = 8"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "dip_power_cost = 8"
+				effect_neutral = "dip_power_cost = 4"
+				effect_happy = "dip_power_cost = 2"
+				default_effect = "dip_power_cost = 4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "dip_power_cost = 4"
+				effect_neutral = "dip_power_cost = 2"
+				effect_happy = "dip_power_cost = 1"
+				default_effect = "dip_power_cost = 2"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_diplomatic_support = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = dip
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = diplomatic_support
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "dip_power_cost = 20"
+				effect_neutral = "dip_power_cost = 20"
+				effect_happy = "dip_power_cost = 20"
+				default_effect = "dip_power_cost = 20"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "dip_power_cost = 20"
+				effect_neutral = "dip_power_cost = 20"
+				effect_happy = "dip_power_cost = 10"
+				default_effect = "dip_power_cost = 20"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "dip_power_cost = 20"
+				effect_neutral = "dip_power_cost = 10"
+				effect_happy = "dip_power_cost = 5"
+				default_effect = "dip_power_cost = 10"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+	chance = {
+		factor = 1
+	}
+}
+
+# ===== estate_bribes.txt =====
+estate_church_bribe = {
+	name = estate_bribe
+	estate = estate_church
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_church modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_church
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_church
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_church influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_church influence = 85 }
+		}
+	}
+}
+
+estate_nobles_bribe = {
+	name = estate_bribe
+	estate = estate_nobles
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_nobles modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_nobles
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_nobles
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_nobles influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_nobles influence = 85 }
+		}
+	}
+}
+
+estate_burghers_bribe = {
+	name = estate_bribe
+	estate = estate_burghers
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_burghers modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_burghers
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_burghers
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_burghers influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_burghers influence = 85 }
+		}
+	}
+}
+
+estate_cossacks_bribe = {
+	name = estate_bribe
+	estate = estate_cossacks
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_cossacks modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_cossacks
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_cossacks
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_cossacks influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_cossacks influence = 85 }
+		}
+	}
+}
+
+estate_brahmins_bribe = {
+	name = estate_bribe
+	estate = estate_brahmins
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_brahmins modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_brahmins
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_brahmins
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_brahmins influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_brahmins influence = 85 }
+		}
+	}
+}
+
+estate_maratha_bribe = {
+	name = estate_bribe
+	estate = estate_maratha
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_maratha modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_maratha
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_maratha
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_maratha influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_maratha influence = 85 }
+		}
+	}
+}
+
+estate_vaisyas_bribe = {
+	name = estate_bribe
+	estate = estate_vaisyas
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_vaisyas modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_vaisyas
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_vaisyas
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_vaisyas influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_vaisyas influence = 85 }
+		}
+	}
+}
+
+estate_dhimmi_bribe = {
+	name = estate_bribe
+	estate = estate_dhimmi
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_dhimmi modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_dhimmi
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_dhimmi
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_dhimmi influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_dhimmi influence = 85 }
+		}
+	}
+}
+
+estate_jains_bribe = {
+	name = estate_bribe
+	estate = estate_jains
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_jains modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_jains
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_jains
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_jains influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_jains influence = 85 }
+		}
+	}
+}
+
+estate_rajput_bribe = {
+	name = estate_bribe
+	estate = estate_rajput
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_rajput modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_rajput
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_rajput
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_rajput influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_rajput influence = 85 }
+		}
+	}
+}
+
+estate_janissaries_bribe = {
+	name = estate_bribe
+	estate = estate_janissaries
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_janissaries modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_janissaries
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_janissaries
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_janissaries influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_janissaries influence = 85 }
+		}
+	}
+}
+
+estate_eunuchs_bribe = {
+	name = estate_bribe
+	estate = estate_eunuchs
+
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_eunuchs modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_eunuchs
+			territory = 15
+		}
+	}
+	
+	effect = {
+		bribe_estate_effect = {
+			estate = estate_eunuchs
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_eunuchs influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_eunuchs influence = 85 }
+		}
+	}
+}
+
+national_estate_church_bribe = {
+	name = national_estate_bribe
+	estate = estate_church
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_church modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_church
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_church_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_church
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_church influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_church influence = 85 }
+		}
+	}
+}
+
+national_estate_nobles_bribe = {
+	name = national_estate_bribe
+	estate = estate_nobles
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_nobles modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_nobles
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_nobles_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_nobles
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_nobles influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_nobles influence = 85 }
+		}
+	}
+}
+
+national_estate_burghers_bribe = {
+	name = national_estate_bribe
+	estate = estate_burghers
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_burghers modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_burghers
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_burghers_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_burghers
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_burghers influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_burghers influence = 85 }
+		}
+	}
+}
+
+national_estate_cossacks_bribe = {
+	name = national_estate_bribe
+	estate = estate_cossacks
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_cossacks modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_cossacks
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_cossacks_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_cossacks
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_cossacks influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_cossacks influence = 85 }
+		}
+	}
+}
+
+national_estate_brahmins_bribe = {
+	name = national_estate_bribe
+	estate = estate_brahmins
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_brahmins modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_brahmins
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_brahmins_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_brahmins
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_brahmins influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_brahmins influence = 85 }
+		}
+	}
+}
+
+national_estate_maratha_bribe = {
+	name = national_estate_bribe
+	estate = estate_maratha
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_maratha modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_maratha
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_maratha_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_maratha
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_maratha influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_maratha influence = 85 }
+		}
+	}
+}
+
+national_estate_vaisyas_bribe = {
+	name = national_estate_bribe
+	estate = estate_vaisyas
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_vaisyas modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_vaisyas
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_vaisyas_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_vaisyas
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_vaisyas influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_vaisyas influence = 85 }
+		}
+	}
+}
+
+national_estate_dhimmi_bribe = {
+	name = national_estate_bribe
+	estate = estate_dhimmi
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_dhimmi modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_dhimmi
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_dhimmi_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_dhimmi
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_dhimmi influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_dhimmi influence = 85 }
+		}
+	}
+}
+
+national_estate_jains_bribe = {
+	name = national_estate_bribe
+	estate = estate_jains
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_jains modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_jains
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_jains_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_jains
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_jains influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_jains influence = 85 }
+		}
+	}
+}
+
+national_estate_rajput_bribe = {
+	name = national_estate_bribe
+	estate = estate_rajput
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_rajput modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_rajput
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_rajput_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_rajput
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_rajput influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_rajput influence = 85 }
+		}
+	}
+}
+
+national_estate_janissaries_bribe = {
+	name = national_estate_bribe
+	estate = estate_janissaries
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_janissaries modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_janissaries
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_janissaries_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_janissaries
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_janissaries influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_janissaries influence = 85 }
+		}
+	}
+}
+
+national_estate_eunuchs_bribe = {
+	name = national_estate_bribe
+	estate = estate_eunuchs
+
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = estate
+		}
+		NOT = { has_estate_influence_modifier = { estate = estate_eunuchs modifier = EST_VAL_SEAT_BRIBED value = 30 } }
+		estate_territory = {
+			estate = estate_eunuchs
+			territory = 15
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = estate_eunuchs_bribe
+		}
+		national_bribe_estate_effect = {
+			estate = estate_eunuchs
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			estate_influence = { estate = estate_eunuchs influence = 70 }
+		}
+
+		modifier = {
+			factor = 0
+			estate_influence = { estate = estate_eunuchs influence = 85 }
+		}
+	}
+}
+
+# ===== gain_corruption.txt =====
+gain_corruption = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = corruption
+		}
+		NOT = { corruption = 99.91 }
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_corruption = 0.16"
+				effect_neutral = "add_corruption = 0.08"
+				effect_happy = "add_corruption = 0.04"
+				default_effect = "add_corruption = 0.08"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_corruption = 0.08"
+				effect_neutral = "add_corruption = 0.04"
+				effect_happy = "add_corruption = 0.02"
+				default_effect = "add_corruption = 0.04"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_corruption = 0.04"
+				effect_neutral = "add_corruption = 0.02"
+				effect_happy = "add_corruption = 0.01"
+				default_effect = "add_corruption = 0.02"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			corruption = 10
+		}
+	}
+}
+
+national_gain_corruption = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = corruption
+		}
+		NOT = { corruption = 99.91 }
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = gain_corruption
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_corruption = 0.25"
+				effect_neutral = "add_corruption = 0.25"
+				effect_happy = "add_corruption = 0.2"
+				default_effect = "add_corruption = 0.25"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_corruption = 0.25"
+				effect_neutral = "add_corruption = 0.2"
+				effect_happy = "add_corruption = 0.1"
+				default_effect = "add_corruption = 0.2"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_corruption = 0.2"
+				effect_neutral = "add_corruption = 0.1"
+				effect_happy = "add_corruption = 0.05"
+				default_effect = "add_corruption = 0.1"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			corruption = 10
+		}
+	}
+}
+
+# ===== gain_inflation.txt =====
+gain_inflation = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = inflation
+		}
+		NOT = { inflation = 99.91 }
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_inflation = 0.16"
+				effect_neutral = "add_inflation = 0.08"
+				effect_happy = "add_inflation = 0.04"
+				default_effect = "add_inflation = 0.08"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_inflation = 0.08"
+				effect_neutral = "add_inflation = 0.04"
+				effect_happy = "add_inflation = 0.02"
+				default_effect = "add_inflation = 0.04"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_inflation = 0.04"
+				effect_neutral = "add_inflation = 0.02"
+				effect_happy = "add_inflation = 0.01"
+				default_effect = "add_inflation = 0.02"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			inflation = 5
+		}
+	}
+}
+
+national_gain_inflation = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = inflation
+		}
+		NOT = { inflation = 99.91 }
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = gain_inflation
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_inflation = 0.25"
+				effect_neutral = "add_inflation = 0.25"
+				effect_happy = "add_inflation = 0.2"
+				default_effect = "add_inflation = 0.25"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_inflation = 0.25"
+				effect_neutral = "add_inflation = 0.2"
+				effect_happy = "add_inflation = 0.1"
+				default_effect = "add_inflation = 0.2"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_inflation = 0.2"
+				effect_neutral = "add_inflation = 0.1"
+				effect_happy = "add_inflation = 0.05"
+				default_effect = "add_inflation = 0.1"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			inflation = 5
+		}
+	}
+}
+
+# ===== gain_war_exhaustion.txt =====
+gain_war_exhaustion = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = war_exhaustion
+		}
+		is_at_war = yes
+		NOT = { war_exhaustion = 19 }
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_war_exhaustion = 0.16"
+				effect_neutral = "add_war_exhaustion = 0.08"
+				effect_happy = "add_war_exhaustion = 0.04"
+				default_effect = "add_war_exhaustion = 0.08"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_war_exhaustion = 0.08"
+				effect_neutral = "add_war_exhaustion = 0.04"
+				effect_happy = "add_war_exhaustion = 0.02"
+				default_effect = "add_war_exhaustion = 0.04"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_war_exhaustion = 0.04"
+				effect_neutral = "add_war_exhaustion = 0.02"
+				effect_happy = "add_war_exhaustion = 0.01"
+				default_effect = "add_war_exhaustion = 0.02"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			war_exhaustion = 5
+		}
+	}
+}
+
+national_gain_war_exhaustion = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = war_exhaustion
+		}
+		is_at_war = yes
+		NOT = { war_exhaustion = 19 }
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = gain_war_exhaustion
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_war_exhaustion = 0.5"
+				effect_neutral = "add_war_exhaustion = 0.4"
+				effect_happy = "add_war_exhaustion = 0.2"
+				default_effect = "add_war_exhaustion = 0.4"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_war_exhaustion = 0.4"
+				effect_neutral = "add_war_exhaustion = 0.2"
+				effect_happy = "add_war_exhaustion = 0.1"
+				default_effect = "add_war_exhaustion = 0.2"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_war_exhaustion = 0.2"
+				effect_neutral = "add_war_exhaustion = 0.1"
+				effect_happy = "add_war_exhaustion = 0.05"
+				default_effect = "add_war_exhaustion = 0.1"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			war_exhaustion = 5
+		}
+	}
+}
+
+# ===== grant_local_autonomy.txt =====
+grant_local_autonomy = {
+	trigger = {
+		FROM = { is_capital = no }
+		FROM = { NOT = { local_autonomy = 80 } }
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "FROM = { add_local_autonomy = 8 }"
+				effect_neutral = "FROM = { add_local_autonomy = 8 }"
+				effect_happy = "FROM = { add_local_autonomy = 8 }"
+				default_effect = "FROM = { add_local_autonomy = 8 }"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "FROM = { add_local_autonomy = 8 }"
+				effect_neutral = "FROM = { add_local_autonomy = 8 }"
+				effect_happy = "FROM = { add_local_autonomy = 4 }"
+				default_effect = "FROM = { add_local_autonomy = 8 }"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "FROM = { add_local_autonomy = 8 }"
+				effect_neutral = "FROM = { add_local_autonomy = 4 }"
+				effect_happy = "FROM = { add_local_autonomy = 2 }"
+				default_effect = "FROM = { add_local_autonomy = 4 }"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+# ===== lose_army_tradition.txt =====
+lose_army_tradition = {
+	trigger = {
+		has_reached_seat_threshold = no
+		army_tradition = 5
+		has_not_bribe_blocking_debate_active = {
+			type = army_tradition
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_tradition = -4"
+				effect_neutral = "add_army_tradition = -2"
+				effect_happy = "add_army_tradition = -1"
+				default_effect = "add_army_tradition = -2"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_tradition = -2"
+				effect_neutral = "add_army_tradition = -1"
+				effect_happy = "add_army_tradition = -0.5"
+				default_effect = "add_army_tradition = -1"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_tradition = -1"
+				effect_neutral = "add_army_tradition = -0.5"
+				effect_happy = "add_army_tradition = -0.25"
+				default_effect = "add_army_tradition = -0.5"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			is_at_war = yes
+		}
+	}
+}
+
+national_lose_army_tradition = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		army_tradition = 30
+		has_not_bribe_blocking_debate_active = {
+			type = army_tradition
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_army_tradition
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_tradition = -5"
+				effect_neutral = "add_army_tradition = -5"
+				effect_happy = "add_army_tradition = -5"
+				default_effect = "add_army_tradition = -5"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_tradition = -5"
+				effect_neutral = "add_army_tradition = -5"
+				effect_happy = "add_army_tradition = -2.5"
+				default_effect = "add_army_tradition = -5"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_tradition = -5"
+				effect_neutral = "add_army_tradition = -2.5"
+				effect_happy = "add_army_tradition = -1.25"
+				default_effect = "add_army_tradition = -2.5"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			is_at_war = yes
+		}
+	}
+}
+
+# ===== lose_ia.txt =====
+lose_ia = {
+	trigger = {
+		has_reached_seat_threshold = no
+		is_emperor = yes
+		imperial_influence = 1
+		has_not_bribe_blocking_debate_active = {
+			type = imperial_authority
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_imperial_influence = -4
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_imperial_influence = -2
+		}
+		else = {
+			add_imperial_influence = -1
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_lose_ia = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		is_emperor = yes
+		imperial_influence = 10
+		has_not_bribe_blocking_debate_active = {
+			type = imperial_authority
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_ia
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_imperial_influence = -4
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_imperial_influence = -4
+		}
+		else = {
+			add_imperial_influence = -3
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== lose_mandate.txt =====
+lose_mandate = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_dlc = "Mandate of Heaven"
+		is_emperor_of_china = yes
+		imperial_mandate = 2
+		has_not_bribe_blocking_debate_active = {
+			type = mandate
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_mandate = -4
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_mandate = -2
+		}
+		else = {
+			add_mandate = -1
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_lose_mandate = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_dlc = "Mandate of Heaven"
+		is_emperor_of_china = yes
+		imperial_mandate = 6
+		has_not_bribe_blocking_debate_active = {
+			type = mandate
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_mandate
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_mandate = -4
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_mandate = -4
+		}
+		else = {
+			add_mandate = -3
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== lose_manpower.txt =====
+lose_manpower = {
+	trigger = {
+		has_reached_seat_threshold = no
+		manpower_percentage = 0.1
+		has_not_bribe_blocking_debate_active = {
+			type = manpower
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_yearly_manpower = -0.1"
+				effect_neutral = "add_yearly_manpower = -0.08"
+				effect_happy = "add_yearly_manpower = -0.04"
+				default_effect = "add_yearly_manpower = -0.08"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_yearly_manpower = -0.08"
+				effect_neutral = "add_yearly_manpower = -0.04"
+				effect_happy = "add_yearly_manpower = -0.02"
+				default_effect = "add_yearly_manpower = -0.04"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_yearly_manpower = -0.04"
+				effect_neutral = "add_yearly_manpower = -0.02"
+				effect_happy = "add_yearly_manpower = -0.01"
+				default_effect = "add_yearly_manpower = -0.02"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0
+			is_at_war = yes
+		}
+	}
+}
+
+national_lose_manpower = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		manpower_percentage = 0.25
+		has_not_bribe_blocking_debate_active = {
+			type = manpower
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_manpower
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_yearly_manpower = -0.1"
+				effect_neutral = "add_yearly_manpower = -0.1"
+				effect_happy = "add_yearly_manpower = -0.1"
+				default_effect = "add_yearly_manpower = -0.1"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_yearly_manpower = -0.1"
+				effect_neutral = "add_yearly_manpower = -0.1"
+				effect_happy = "add_yearly_manpower = -0.1"
+				default_effect = "add_yearly_manpower = -0.1"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_yearly_manpower = -0.1"
+				effect_neutral = "add_yearly_manpower = -0.1"
+				effect_happy = "add_yearly_manpower = -0.05"
+				default_effect = "add_yearly_manpower = -0.1"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0
+			is_at_war = yes
+		}
+	}
+}
+
+# ===== lose_mercantilism.txt =====
+lose_mercantilism = {
+	trigger = {
+		has_reached_seat_threshold = no
+		mercantilism = 20
+		has_not_bribe_blocking_debate_active = {
+			type = mercantilism
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_mercantilism = -2
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_mercantilism = -2
+		}
+		else = {
+			add_mercantilism = -1
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+national_lose_mercantilism = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		mercantilism = 20
+		has_not_bribe_blocking_debate_active = {
+			type = mercantilism
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_mercantilism
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_mercantilism = -2
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_mercantilism = -2
+		}
+		else = {
+			add_mercantilism = -2
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+# ===== lose_navy_tradition.txt =====
+lose_navy_tradition = {
+	trigger = {
+		has_reached_seat_threshold = no
+		FROM = { has_port = yes }
+		navy_tradition = 5
+		has_not_bribe_blocking_debate_active = {
+			type = navy_tradition
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_navy_tradition = -4"
+				effect_neutral = "add_navy_tradition = -2"
+				effect_happy = "add_navy_tradition = -1"
+				default_effect = "add_navy_tradition = -2"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_navy_tradition = -2"
+				effect_neutral = "add_navy_tradition = -1"
+				effect_happy = "add_navy_tradition = -0.5"
+				default_effect = "add_navy_tradition = -1"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_navy_tradition = -1"
+				effect_neutral = "add_navy_tradition = -0.5"
+				effect_happy = "add_navy_tradition = -0.25"
+				default_effect = "add_navy_tradition = -0.5"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			is_at_war = yes
+		}
+	}
+}
+
+national_lose_navy_tradition = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		FROM = { has_port = yes }
+		navy_tradition = 5
+		has_not_bribe_blocking_debate_active = {
+			type = navy_tradition
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_navy_tradition
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_navy_tradition = -5"
+				effect_neutral = "add_navy_tradition = -5"
+				effect_happy = "add_navy_tradition = -5"
+				default_effect = "add_navy_tradition = -5"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_navy_tradition = -5"
+				effect_neutral = "add_navy_tradition = -5"
+				effect_happy = "add_navy_tradition = -2.5"
+				default_effect = "add_navy_tradition = -5"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_navy_tradition = -5"
+				effect_neutral = "add_navy_tradition = -2.5"
+				effect_happy = "add_navy_tradition = -1.25"
+				default_effect = "add_navy_tradition = -2.5"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			is_at_war = yes
+		}
+	}
+}
+
+# ===== lose_prestige.txt =====
+lose_prestige = {
+	trigger = {
+		has_reached_seat_threshold = no
+		prestige = 10
+		has_not_bribe_blocking_debate_active = {
+			type = prestige
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_prestige = -4"
+				effect_neutral = "add_prestige = -2"
+				effect_happy = "add_prestige = -1"
+				default_effect = "add_prestige = -2"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_prestige = -2"
+				effect_neutral = "add_prestige = -1"
+				effect_happy = "add_prestige = -0.5"
+				default_effect = "add_prestige = -1"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_prestige = -1"
+				effect_neutral = "add_prestige = -0.5"
+				effect_happy = "add_prestige = -0.25"
+				default_effect = "add_prestige = -0.5"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_lose_prestige = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = prestige
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_prestige
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_prestige = -5"
+				effect_neutral = "add_prestige = -5"
+				effect_happy = "add_prestige = -5"
+				default_effect = "add_prestige = -5"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_prestige = -5"
+				effect_neutral = "add_prestige = -5"
+				effect_happy = "add_prestige = -2.5"
+				default_effect = "add_prestige = -5"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_prestige = -5"
+				effect_neutral = "add_prestige = -2.5"
+				effect_happy = "add_prestige = -1.25"
+				default_effect = "add_prestige = -2.5"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== lose_sailors.txt =====
+lose_sailors = {
+	trigger = {
+		has_reached_seat_threshold = no
+		sailors_percentage = 0.1
+		has_not_bribe_blocking_debate_active = {
+			type = sailors
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_yearly_sailors = -0.1"
+				effect_neutral = "add_yearly_sailors = -0.08"
+				effect_happy = "add_yearly_sailors = -0.04"
+				default_effect = "add_yearly_sailors = -0.08"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_yearly_sailors = -0.08"
+				effect_neutral = "add_yearly_sailors = -0.04"
+				effect_happy = "add_yearly_sailors = -0.02"
+				default_effect = "add_yearly_sailors = -0.04"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_yearly_sailors = -0.04"
+				effect_neutral = "add_yearly_sailors = -0.02"
+				effect_happy = "add_yearly_sailors = -0.01"
+				default_effect = "add_yearly_sailors = -0.02"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0
+			is_at_war = yes
+		}
+	}
+}
+
+national_lose_sailors = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		sailors_percentage = 0.25
+		has_not_bribe_blocking_debate_active = {
+			type = sailors
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_sailors
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_yearly_sailors = -0.1"
+				effect_neutral = "add_yearly_sailors = -0.1"
+				effect_happy = "add_yearly_sailors = -0.1"
+				default_effect = "add_yearly_sailors = -0.1"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_yearly_sailors = -0.1"
+				effect_neutral = "add_yearly_sailors = -0.1"
+				effect_happy = "add_yearly_sailors = -0.1"
+				default_effect = "add_yearly_sailors = -0.1"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_yearly_sailors = -0.1"
+				effect_neutral = "add_yearly_sailors = -0.1"
+				effect_happy = "add_yearly_sailors = -0.05"
+				default_effect = "add_yearly_sailors = -0.1"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0
+			is_at_war = yes
+		}
+	}
+}
+
+# ===== military_support.txt =====
+military_support = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = mil
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "mil_power_cost = 16"
+				effect_neutral = "mil_power_cost = 8"
+				effect_happy = "mil_power_cost = 4"
+				default_effect = "mil_power_cost = 8"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "mil_power_cost = 8"
+				effect_neutral = "mil_power_cost = 4"
+				effect_happy = "mil_power_cost = 2"
+				default_effect = "mil_power_cost = 4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "mil_power_cost = 4"
+				effect_neutral = "mil_power_cost = 2"
+				effect_happy = "mil_power_cost = 1"
+				default_effect = "mil_power_cost = 2"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_military_support = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = mil
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = military_support
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "mil_power_cost = 20"
+				effect_neutral = "mil_power_cost = 20"
+				effect_happy = "mil_power_cost = 20"
+				default_effect = "mil_power_cost = 20"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "mil_power_cost = 20"
+				effect_neutral = "mil_power_cost = 20"
+				effect_happy = "mil_power_cost = 10"
+				default_effect = "mil_power_cost = 20"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "mil_power_cost = 20"
+				effect_neutral = "mil_power_cost = 10"
+				effect_happy = "mil_power_cost = 5"
+				default_effect = "mil_power_cost = 10"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== monetary_support.txt =====
+monetary_support = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = treasury
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_treasury = -40"
+				effect_neutral = "add_treasury = -25"
+				effect_happy = "add_treasury = -30"
+				default_effect = "add_treasury = -25"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_treasury = -25"
+				effect_neutral = "add_treasury = -15"
+				effect_happy = "add_treasury = -10"
+				default_effect = "add_treasury = -15"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_treasury = -15"
+				effect_neutral = "add_treasury = -10"
+				effect_happy = "add_treasury = -5"
+				default_effect = "add_treasury = -10"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_monetary_support = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = treasury
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = monetary_support
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_treasury = -240"
+				effect_neutral = "add_treasury = -160"
+				effect_happy = "add_treasury = -100"
+				default_effect = "add_treasury = -160"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_treasury = -160"
+				effect_neutral = "add_treasury = -100"
+				effect_happy = "add_treasury = -60"
+				default_effect = "add_treasury = -100"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_treasury = -100"
+				effect_neutral = "add_treasury = -60"
+				effect_happy = "add_treasury = -30"
+				default_effect = "add_treasury = -60"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== pay_armyprofessionalism.txt =====
+pay_armyprofessionalism = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_dlc = "Cradle of Civilization"
+		army_professionalism = 0.02
+		has_not_bribe_blocking_debate_active = {
+			type = army_professionalism
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_professionalism = -0.032"
+				effect_neutral = "add_army_professionalism = -0.016"
+				effect_happy = "add_army_professionalism = -0.008"
+				default_effect = "add_army_professionalism = -0.016"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_professionalism = -0.016"
+				effect_neutral = "add_army_professionalism = -0.004"
+				effect_happy = "add_army_professionalism = -0.008"
+				default_effect = "add_army_professionalism = -0.004"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_professionalism = -0.004"
+				effect_neutral = "add_army_professionalism = -0.002"
+				effect_happy = "add_army_professionalism = -0.001"
+				default_effect = "add_army_professionalism = -0.002"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_pay_armyprofessionalism = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_dlc = "Cradle of Civilization"
+		army_professionalism = 0.02
+		has_not_bribe_blocking_debate_active = {
+			type = army_professionalism
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_armyprofessionalism
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_professionalism = -0.05"
+				effect_neutral = "add_army_professionalism = -0.04"
+				effect_happy = "add_army_professionalism = -0.02"
+				default_effect = "add_army_professionalism = -0.04"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_professionalism = -0.04"
+				effect_neutral = "add_army_professionalism = -0.02"
+				effect_happy = "add_army_professionalism = -0.01"
+				default_effect = "add_army_professionalism = -0.02"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_army_professionalism = -0.02"
+				effect_neutral = "add_army_professionalism = -0.01"
+				effect_happy = "add_army_professionalism = -0.005"
+				default_effect = "add_army_professionalism = -0.01"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== pay_crown_land.txt =====
+pay_crown_land = {
+	trigger = {
+		has_reached_seat_threshold = no
+		crown_land_share = 10
+		NOT = { crown_land_share = 100 }
+		has_not_bribe_blocking_debate_active = {
+			type = crownland
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			change_estate_land_share = {
+				estate = all
+				share = 1
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			change_estate_land_share = {
+				estate = all
+				share = 0.5
+			}
+		}
+		else = {
+			change_estate_land_share = {
+				estate = all
+				share = 0.25
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 0.75
+		modifier = {
+			factor = 0.5
+			NOT = { crown_land_share = 50 }
+		}
+	}
+}
+
+national_pay_crown_land = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		crown_land_share = 10
+		NOT = { crown_land_share = 100 }
+		has_not_bribe_blocking_debate_active = {
+			type = crownland
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_crown_land
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			change_estate_land_share = {
+				estate = all
+				share = 5
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			change_estate_land_share = {
+				estate = all
+				share = 2.5
+			}
+		}
+		else = {
+			change_estate_land_share = {
+				estate = all
+				share = 1.25
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 0.75
+		modifier = {
+			factor = 0.5
+			NOT = { crown_land_share = 50 }
+		}
+	}
+}
+
+# ===== pay_government_currency.txt =====
+pay_legitimacy = {
+	trigger = {
+		has_reached_seat_threshold = no
+		government = monarchy
+		legitimacy = 2
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_legitimacy = -3.2"
+				effect_neutral = "add_legitimacy = -1.6"
+				effect_happy = "add_legitimacy = -0.8"
+				default_effect = "add_legitimacy = -1.6"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_legitimacy = -1.6"
+				effect_neutral = "add_legitimacy = -0.8"
+				effect_happy = "add_legitimacy = -0.4"
+				default_effect = "add_legitimacy = -0.8"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_legitimacy = -0.8"
+				effect_neutral = "add_legitimacy = -0.4"
+				effect_happy = "add_legitimacy = -0.2"
+				default_effect = "add_legitimacy = -0.4"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_rep_tradition = {
+	trigger = {
+		has_reached_seat_threshold = no
+		government = republic
+		republican_tradition = 1
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_republican_tradition = -1.6"
+				effect_neutral = "add_republican_tradition = -0.8"
+				effect_happy = "add_republican_tradition = -0.4"
+				default_effect = "add_republican_tradition = -0.8"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_republican_tradition = -0.8"
+				effect_neutral = "add_republican_tradition = -0.4"
+				effect_happy = "add_republican_tradition = -0.2"
+				default_effect = "add_republican_tradition = -0.4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_republican_tradition = -0.4"
+				effect_neutral = "add_republican_tradition = -0.2"
+				effect_happy = "add_republican_tradition = -0.1"
+				default_effect = "add_republican_tradition = -0.2"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			NOT = { republican_tradition = 60 }
+		}
+	}
+}
+
+pay_devotion = {
+	trigger = {
+		has_reached_seat_threshold = no
+		uses_devotion = yes
+		devotion = 2
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_devotion = -3.2"
+				effect_neutral = "add_devotion = -1.6"
+				effect_happy = "add_devotion = -0.8"
+				default_effect = "add_devotion = -1.6"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_devotion = -1.6"
+				effect_neutral = "add_devotion = -0.8"
+				effect_happy = "add_devotion = -0.4"
+				default_effect = "add_devotion = -0.8"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_devotion = -0.8"
+				effect_neutral = "add_devotion = -0.4"
+				effect_happy = "add_devotion = -0.2"
+				default_effect = "add_devotion = -0.4"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_horde_unity = {
+	trigger = {
+		has_reached_seat_threshold = no
+		uses_horde_unity = yes
+		horde_unity = 2
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nomadic_tribes
+				effect_angry = "add_horde_unity = -3.2"
+				effect_neutral = "add_horde_unity = -1.6"
+				effect_happy = "add_horde_unity = -0.8"
+				default_effect = "add_horde_unity = -1.6"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nomadic_tribes
+				effect_angry = "add_horde_unity = -1.6"
+				effect_neutral = "add_horde_unity = -0.8"
+				effect_happy = "add_horde_unity = -0.4"
+				default_effect = "add_horde_unity = -0.8"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nomadic_tribes
+				effect_angry = "add_horde_unity = -0.8"
+				effect_neutral = "add_horde_unity = -0.4"
+				effect_happy = "add_horde_unity = -0.2"
+				default_effect = "add_horde_unity = -0.4"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_meritocracy = {
+	trigger = {
+		has_reached_seat_threshold = no
+		uses_meritocracy = yes
+		meritocracy = 2
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_eunuchs
+				effect_angry = "add_meritocracy = -3.2"
+				effect_neutral = "add_meritocracy = -1.6"
+				effect_happy = "add_meritocracy = -0.8"
+				default_effect = "add_meritocracy = -1.6"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_eunuchs
+				effect_angry = "add_meritocracy = -1.6"
+				effect_neutral = "add_meritocracy = -0.8"
+				effect_happy = "add_meritocracy = -0.4"
+				default_effect = "add_meritocracy = -0.8"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_eunuchs
+				effect_angry = "add_meritocracy = -0.8"
+				effect_neutral = "add_meritocracy = -0.4"
+				effect_happy = "add_meritocracy = -0.2"
+				default_effect = "add_meritocracy = -0.4"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_pay_legitimacy = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		government = monarchy
+		legitimacy = 2
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_legitimacy
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_legitimacy = -5"
+				effect_neutral = "add_legitimacy = -5"
+				effect_happy = "add_legitimacy = -4"
+				default_effect = "add_legitimacy = -5"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_legitimacy = -5"
+				effect_neutral = "add_legitimacy = -4"
+				effect_happy = "add_legitimacy = -2"
+				default_effect = "add_legitimacy = -4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "add_legitimacy = -4"
+				effect_neutral = "add_legitimacy = -2"
+				effect_happy = "add_legitimacy = -1"
+				default_effect = "add_legitimacy = -2"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_pay_rep_tradition = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		government = republic
+		republican_tradition = 1
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_rep_tradition
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_republican_tradition = -5"
+				effect_neutral = "add_republican_tradition = -4"
+				effect_happy = "add_republican_tradition = -2"
+				default_effect = "add_republican_tradition = -4"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_republican_tradition = -4"
+				effect_neutral = "add_republican_tradition = -2"
+				effect_happy = "add_republican_tradition = -1"
+				default_effect = "add_republican_tradition = -2"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_burghers
+				effect_angry = "add_republican_tradition = -2"
+				effect_neutral = "add_republican_tradition = -1"
+				effect_happy = "add_republican_tradition = -0.5"
+				default_effect = "add_republican_tradition = -1"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+		modifier = {
+			factor = 0.1
+			NOT = { republican_tradition = 60 }
+		}
+	}
+}
+
+national_pay_devotion = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		uses_devotion = yes
+		devotion = 2
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_devotion
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_devotion = -5"
+				effect_neutral = "add_devotion = -5"
+				effect_happy = "add_devotion = -4"
+				default_effect = "add_devotion = -5"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_devotion = -5"
+				effect_neutral = "add_devotion = -4"
+				effect_happy = "add_devotion = -2"
+				default_effect = "add_devotion = -4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_devotion = -4"
+				effect_neutral = "add_devotion = -2"
+				effect_happy = "add_devotion = -1"
+				default_effect = "add_devotion = -2"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_pay_horde_unity = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		uses_horde_unity = yes
+		horde_unity = 2
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_horde_unity
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nomadic_tribes
+				effect_angry = "add_horde_unity = -5"
+				effect_neutral = "add_horde_unity = -5"
+				effect_happy = "add_horde_unity = -4"
+				default_effect = "add_horde_unity = -5"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nomadic_tribes
+				effect_angry = "add_horde_unity = -5"
+				effect_neutral = "add_horde_unity = -4"
+				effect_happy = "add_horde_unity = -2"
+				default_effect = "add_horde_unity = -4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nomadic_tribes
+				effect_angry = "add_horde_unity = -4"
+				effect_neutral = "add_horde_unity = -2"
+				effect_happy = "add_horde_unity = -1"
+				default_effect = "add_horde_unity = -2"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_pay_meritocracy = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		uses_meritocracy = yes
+		meritocracy = 2
+		has_not_bribe_blocking_debate_active = {
+			type = government_currency
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_meritocracy
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_eunuchs
+				effect_angry = "add_meritocracy = -5"
+				effect_neutral = "add_meritocracy = -5"
+				effect_happy = "add_meritocracy = -4"
+				default_effect = "add_meritocracy = -5"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_eunuchs
+				effect_angry = "add_meritocracy = -5"
+				effect_neutral = "add_meritocracy = -4"
+				effect_happy = "add_meritocracy = -2"
+				default_effect = "add_meritocracy = -4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_eunuchs
+				effect_angry = "add_meritocracy = -4"
+				effect_neutral = "add_meritocracy = -2"
+				effect_happy = "add_meritocracy = -1"
+				default_effect = "add_meritocracy = -2"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== pay_government_power.txt =====
+pay_militarization = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		has_government_power = {
+			mechanic_type = militarization_mechanic
+			power_type = militarized_society
+			value = 5
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = militarization_mechanic
+					power_type = militarized_society
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = militarization_mechanic
+					power_type = militarized_society
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = militarization_mechanic
+					power_type = militarized_society
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = militarization_mechanic
+					power_type = militarized_society
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = militarization_mechanic
+					power_type = militarized_society
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = militarization_mechanic
+					power_type = militarized_society
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = militarization_mechanic
+					power_type = militarized_society
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = militarization_mechanic
+					power_type = militarized_society
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_tribal_allegiance = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		has_government_power = {
+			mechanic_type = tribal_federation_mechanic
+			power_type = tribal_allegiance
+			value = 5
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = tribal_federation_mechanic
+					power_type = tribal_allegiance
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = tribal_federation_mechanic
+					power_type = tribal_allegiance
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = tribal_federation_mechanic
+					power_type = tribal_allegiance
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = tribal_federation_mechanic
+					power_type = tribal_allegiance
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = tribal_federation_mechanic
+					power_type = tribal_allegiance
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = tribal_federation_mechanic
+					power_type = tribal_allegiance
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = tribal_federation_mechanic
+					power_type = tribal_allegiance
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = tribal_federation_mechanic
+					power_type = tribal_allegiance
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_modernization = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		has_government_power = {
+			mechanic_type = russian_modernization_mechanic
+			power_type = russian_modernization
+			value = 5
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_modernization_mechanic
+					power_type = russian_modernization
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_modernization_mechanic
+					power_type = russian_modernization
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_modernization_mechanic
+					power_type = russian_modernization
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_modernization_mechanic
+					power_type = russian_modernization
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_modernization_mechanic
+					power_type = russian_modernization
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_modernization_mechanic
+					power_type = russian_modernization
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_modernization_mechanic
+					power_type = russian_modernization
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_modernization_mechanic
+					power_type = russian_modernization
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_hessian_militarization = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		has_government_power = {
+			mechanic_type = hessian_militarization_mechanic
+			power_type = hessian_militarization
+			value = 5
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = hessian_militarization_mechanic
+					power_type = hessian_militarization
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = hessian_militarization_mechanic
+					power_type = hessian_militarization
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = hessian_militarization_mechanic
+					power_type = hessian_militarization
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = hessian_militarization_mechanic
+					power_type = hessian_militarization
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = hessian_militarization_mechanic
+					power_type = hessian_militarization
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = hessian_militarization_mechanic
+					power_type = hessian_militarization
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = hessian_militarization_mechanic
+					power_type = hessian_militarization
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = hessian_militarization_mechanic
+					power_type = hessian_militarization
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_council_consensus = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		has_government_power = {
+			mechanic_type = system_of_councils_mechanic
+			power_type = council_consensus
+			value = 5
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = system_of_councils_mechanic
+					power_type = council_consensus
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = system_of_councils_mechanic
+					power_type = council_consensus
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = system_of_councils_mechanic
+					power_type = council_consensus
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = system_of_councils_mechanic
+					power_type = council_consensus
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = system_of_councils_mechanic
+					power_type = council_consensus
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = system_of_councils_mechanic
+					power_type = council_consensus
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = system_of_councils_mechanic
+					power_type = council_consensus
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = system_of_councils_mechanic
+					power_type = council_consensus
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_cossacks_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = cossacks_mechanic
+				power_type = cossacks_adm_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = cossacks_mechanic
+				power_type = cossacks_dip_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = cossacks_mechanic
+				power_type = cossacks_mil_power
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_cossacks
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_cossacks
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_mamluk_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = mamluk_mechanic
+				power_type = mamluk_adm_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = mamluk_mechanic
+				power_type = mamluk_dip_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = mamluk_mechanic
+				power_type = mamluk_mil_power
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanicic
+					power_type = mamluk_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_russian_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = russian_mechanic
+				power_type = russian_adm_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = russian_mechanic
+				power_type = russian_dip_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = russian_mechanic
+				power_type = russian_mil_power
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanicc
+					power_type = russian_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_russian_rule_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = russian_rule_mechanic
+				power_type = russian_administrative_rule
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = russian_rule_mechanic
+				power_type = russian_diplomatic_rule
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = russian_rule_mechanic
+				power_type = russian_military_rule
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_christian_japan_gov_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = land_of_the_christian_sun_mechanic
+				power_type = christian_japan_1
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = land_of_the_christian_sun_mechanic
+				power_type = christian_japan_2
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = land_of_the_christian_sun_mechanic
+				power_type = christian_japan_3
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+
+
+pay_cossacks_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = cossacks_mechanic
+				power_type = cossacks_adm_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = cossacks_mechanic
+				power_type = cossacks_dip_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = cossacks_mechanic
+				power_type = cossacks_mil_power
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_cossacks
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_cossacks
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = cossacks_mechanic
+					power_type = cossacks_mil_power
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_mamluk_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = mamluk_mechanic
+				power_type = mamluk_adm_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = mamluk_mechanic
+				power_type = mamluk_dip_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = mamluk_mechanic
+				power_type = mamluk_mil_power
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanicic
+					power_type = mamluk_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = mamluk_mechanic
+					power_type = mamluk_mil_power
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_russian_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = russian_mechanic
+				power_type = russian_adm_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = russian_mechanic
+				power_type = russian_dip_power
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = russian_mechanic
+				power_type = russian_mil_power
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_dip_power
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_adm_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanicc
+					power_type = russian_dip_power
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_mechanic
+					power_type = russian_mil_power
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_russian_rule_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = russian_rule_mechanic
+				power_type = russian_administrative_rule
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = russian_rule_mechanic
+				power_type = russian_diplomatic_rule
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = russian_rule_mechanic
+				power_type = russian_military_rule
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_administrative_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_diplomatic_rule
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = russian_rule_mechanic
+					power_type = russian_military_rule
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_christian_japan_gov_power = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		OR = {
+			has_government_power = {
+				mechanic_type = land_of_the_christian_sun_mechanic
+				power_type = christian_japan_1
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = land_of_the_christian_sun_mechanic
+				power_type = christian_japan_2
+				value = 5
+			}
+			has_government_power = {
+				mechanic_type = land_of_the_christian_sun_mechanic
+				power_type = christian_japan_3
+				value = 5
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -1
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -0.5
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -0.25
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -0.25
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -0.5
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -2
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -2
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -1
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -0.5
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -0.5
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_1
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_2
+					value = -1
+				}
+				add_government_power = {
+					mechanic_type = land_of_the_christian_sun_mechanic
+					power_type = christian_japan_3
+					value = -1
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+gain_decadence = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		has_government_mechanic = ottoman_decadence_mechanic
+		NOT = {
+			has_government_power = {
+				mechanic_type = ottoman_decadence_mechanic
+				power_type = ottoman_decadence
+				value = 90
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_janissaries
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.04
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.02
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.01
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.02
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_janissaries
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.4
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.04
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.02
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.04
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_gain_decadence = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = government_power
+		}
+		has_government_mechanic = ottoman_decadence_mechanic
+		NOT = {
+			has_government_power = {
+				mechanic_type = ottoman_decadence_mechanic
+				power_type = ottoman_decadence
+				value = 90
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			back_seats_of_bribe_type = {
+				bribe = gain_decadence
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_janissaries
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.04
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.02
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.01
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.02
+				}"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_janissaries
+				effect_angry = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.4
+				}"
+				effect_neutral = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.04
+				}"
+				effect_happy = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.02
+				}"
+				default_effect = "
+				add_government_power = {
+					mechanic_type = ottoman_decadence_mechanic
+					power_type = ottoman_decadence
+					value = 0.04
+				}"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== pay_institutiongrowth.txt =====
+pay_institutiongrowth = {
+	trigger = {
+		FROM = {
+			current_institution = 5
+			NOT = { current_institution = 100 }
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "FROM = { add_next_institution_embracement = -2 }"
+				effect_neutral = "FROM = { add_next_institution_embracement = -2 }"
+				effect_happy = "FROM = { add_next_institution_embracement = -2 }"
+				default_effect = "FROM = { add_next_institution_embracement = -2 }"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "FROM = { add_next_institution_embracement = -2 }"
+				effect_neutral = "FROM = { add_next_institution_embracement = -2 }"
+				effect_happy = "FROM = { add_next_institution_embracement = -1 }"
+				default_effect = "FROM = { add_next_institution_embracement = -2 }"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "FROM = { add_next_institution_embracement = -2 }"
+				effect_neutral = "FROM = { add_next_institution_embracement = -1 }"
+				effect_happy = "FROM = { add_next_institution_embracement = -0.5 }"
+				default_effect = "FROM = { add_next_institution_embracement = -1 }"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== pay_reformprogress.txt =====
+pay_reform_progress = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = government_reform_progress
+		}
+		government_reform_progress = 10
+		if = {
+			limit = {
+				NOT = {
+					has_dlc = "Emperor"
+				}
+			}
+			NOT = {
+				has_completed_all_reforms_trigger = yes
+			}
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "change_government_reform_progress = -8"
+				effect_neutral = "change_government_reform_progress = -4"
+				effect_happy = "change_government_reform_progress = -2"
+				default_effect = "change_government_reform_progress = -4"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "change_government_reform_progress = -4"
+				effect_neutral = "change_government_reform_progress = -2"
+				effect_happy = "change_government_reform_progress = -1"
+				default_effect = "change_government_reform_progress = -2"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "change_government_reform_progress = -2"
+				effect_neutral = "change_government_reform_progress = -1"
+				effect_happy = "change_government_reform_progress = -0.5"
+				default_effect = "change_government_reform_progress = -1"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_pay_reform_progress = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = government_reform_progress
+		}
+		government_reform_progress = 40
+		if = {
+			limit = {
+				NOT = {
+					has_dlc = "Emperor"
+				}
+			}
+			NOT = {
+				has_completed_all_reforms_trigger = yes
+			}
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_reform_progress
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "change_government_reform_progress = -10"
+				effect_neutral = "change_government_reform_progress = -10"
+				effect_happy = "change_government_reform_progress = -10"
+				default_effect = "change_government_reform_progress = -10"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "change_government_reform_progress = -10"
+				effect_neutral = "change_government_reform_progress = -10"
+				effect_happy = "change_government_reform_progress = -10"
+				default_effect = "change_government_reform_progress = -10"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_nobles
+				effect_angry = "change_government_reform_progress = -10"
+				effect_neutral = "change_government_reform_progress = -10"
+				effect_happy = "change_government_reform_progress = -2.5"
+				default_effect = "change_government_reform_progress = -10"
+			}
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== pay_religious_currency.txt =====
+pay_churchpower = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		FROM = { has_owner_religion = yes }
+		uses_church_aspects = yes
+		church_power = 10
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_church_power = -16"
+				effect_neutral = "add_church_power = -8"
+				effect_happy = "add_church_power = -4"
+				default_effect = "add_church_power = -8"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_church_power = -8"
+				effect_neutral = "add_church_power = -4"
+				effect_happy = "add_church_power = -2"
+				default_effect = "add_church_power = -4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_church_power = -4"
+				effect_neutral = "add_church_power = -2"
+				effect_happy = "add_church_power = -1"
+				default_effect = "add_church_power = -2"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_pa = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_patriarch_authority = yes
+		FROM = { has_owner_religion = yes }
+		patriarch_authority = 0.05
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_patriarch_authority = -0.08"
+				effect_neutral = "add_patriarch_authority = -0.04"
+				effect_happy = "add_patriarch_authority = -0.02"
+				default_effect = "add_patriarch_authority = -0.04"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_patriarch_authority = -0.04"
+				effect_neutral = "add_patriarch_authority = -0.02"
+				effect_happy = "add_patriarch_authority = -0.01"
+				default_effect = "add_patriarch_authority = -0.02"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_patriarch_authority = -0.02"
+				effect_neutral = "add_patriarch_authority = -0.01"
+				effect_happy = "add_patriarch_authority = -0.005"
+				default_effect = "add_patriarch_authority = -0.01"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+pay_papal_influence = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		religion = catholic
+		FROM = { has_owner_religion = yes }
+		papal_influence = 20
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_papal_influence = -16"
+				effect_neutral = "add_papal_influence = -8"
+				effect_happy = "add_papal_influence = -4"
+				default_effect = "add_papal_influence = -8"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_papal_influence = -8"
+				effect_neutral = "add_papal_influence = -4"
+				effect_happy = "add_papal_influence = -2"
+				default_effect = "add_papal_influence = -4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_papal_influence = -4"
+				effect_neutral = "add_papal_influence = -2"
+				effect_happy = "add_papal_influence = -1"
+				default_effect = "add_papal_influence = -2"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+pay_fervor = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_fervor = yes
+		FROM = { has_owner_religion = yes }
+		fervor = 4
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_fervor = -8"
+				effect_neutral = "add_fervor = -4"
+				effect_happy = "add_fervor = -2"
+				default_effect = "add_fervor = -4"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_fervor = -4"
+				effect_neutral = "add_fervor = -2"
+				effect_happy = "add_fervor = -1"
+				default_effect = "add_fervor = -2"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_fervor = -2"
+				effect_neutral = "add_fervor = -1"
+				effect_happy = "add_fervor = -0.5"
+				default_effect = "add_fervor = -1"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+gain_piety = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_piety = yes
+		NOT = {
+			piety = -0.25
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_piety = 0.04
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_piety = 0.02
+		}
+		else = {
+			add_piety = 0.01
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+lose_piety = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_piety = yes
+		piety = 0.25
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_piety = -0.04
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_piety = -0.02
+		}
+		else = {
+			add_piety = -0.01
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+gain_karma = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_karma = yes
+		karma = 25
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_karma = 4
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_karma = 2
+		}
+		else = {
+			add_karma = 1
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+lose_karma = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_karma = yes
+		NOT = { karma = -25 }
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_karma = -4
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_karma = -2
+		}
+		else = {
+			add_karma = -1
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+pay_harmony = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		religion = confucianism
+		has_dlc = "Mandate of Heaven"
+		harmony = 5
+	}
+	
+	effect = {
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_harmony = -4"
+				effect_neutral = "add_harmony = -2"
+				effect_happy = "add_harmony = -1"
+				default_effect = "add_harmony = -2"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_harmony = -2"
+				effect_neutral = "add_harmony = -1"
+				effect_happy = "add_harmony = -0.5"
+				default_effect = "add_harmony = -1"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_harmony = -1"
+				effect_neutral = "add_harmony = -0.5"
+				effect_happy = "add_harmony = -0.25"
+				default_effect = "add_harmony = -0.5"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_pay_churchpower = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		FROM = { has_owner_religion = yes }
+		uses_church_aspects = yes
+		church_power = 10
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_churchpower
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_church_power = -20"
+				effect_neutral = "add_church_power = -20"
+				effect_happy = "add_church_power = -20"
+				default_effect = "add_church_power = -20"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_church_power = -20"
+				effect_neutral = "add_church_power = -20"
+				effect_happy = "add_church_power = -10"
+				default_effect = "add_church_power = -20"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_church_power = -20"
+				effect_neutral = "add_church_power = -10"
+				effect_happy = "add_church_power = -5"
+				default_effect = "add_church_power = -10"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_pay_pa = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_patriarch_authority = yes
+		FROM = { has_owner_religion = yes }
+		patriarch_authority = 0.2
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_pa
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_patriarch_authority = -0.1"
+				effect_neutral = "add_patriarch_authority = -0.1"
+				effect_happy = "add_patriarch_authority = -0.08"
+				default_effect = "add_patriarch_authority = -0.1"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_patriarch_authority = -0.1"
+				effect_neutral = "add_patriarch_authority = -0.08"
+				effect_happy = "add_patriarch_authority = -0.04"
+				default_effect = "add_patriarch_authority = -0.08"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_patriarch_authority = -0.08"
+				effect_neutral = "add_patriarch_authority = -0.04"
+				effect_happy = "add_patriarch_authority = -0.02"
+				default_effect = "add_patriarch_authority = -0.04"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_pay_papal_influence = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		religion = catholic
+		FROM = { has_owner_religion = yes }
+		papal_influence = 20
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_papal_influence
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_papal_influence = -20"
+				effect_neutral = "add_papal_influence = -20"
+				effect_happy = "add_papal_influence = -20"
+				default_effect = "add_papal_influence = -20"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_papal_influence = -20"
+				effect_neutral = "add_papal_influence = -20"
+				effect_happy = "add_papal_influence = -10"
+				default_effect = "add_papal_influence = -20"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_papal_influence = -20"
+				effect_neutral = "add_papal_influence = -10"
+				effect_happy = "add_papal_influence = -5"
+				default_effect = "add_papal_influence = -10"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+national_pay_fervor = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_fervor = yes
+		FROM = { has_owner_religion = yes }
+		fervor = 20
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_fervor
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_fervor = -10"
+				effect_neutral = "add_fervor = -10"
+				effect_happy = "add_fervor = -10"
+				default_effect = "add_fervor = -10"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_fervor = -10"
+				effect_neutral = "add_fervor = -10"
+				effect_happy = "add_fervor = -5"
+				default_effect = "add_fervor = -10"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_fervor = -10"
+				effect_neutral = "add_fervor = -5"
+				effect_happy = "add_fervor = -2.5"
+				default_effect = "add_fervor = -5"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+national_gain_piety = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_piety = yes
+		NOT = {
+			piety = -0.25
+		}
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = gain_piety
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_piety = 0.2
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_piety = 0.1
+		}
+		else = {
+			add_piety = 0.05
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+national_lose_piety = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_piety = yes
+		piety = 0.25
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_piety
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_piety = -0.2
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_piety = -0.1
+		}
+		else = {
+			add_piety = -0.05
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+national_gain_karma = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_karma = yes
+		karma = 25
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = gain_karma
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_karma = 5
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_karma = 5
+		}
+		else = {
+			add_karma = 5
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+national_lose_karma = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		uses_karma = yes
+		NOT = { karma = -25 }
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = lose_karma
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_karma = -5
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_karma = -5
+		}
+		else = {
+			add_karma = -5
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}	
+}
+
+national_pay_harmony = {
+	trigger = {
+		has_reached_seat_threshold = yes
+		has_not_bribe_blocking_debate_active = {
+			type = religious_currency
+		}
+		religion = confucianism
+		has_dlc = "Mandate of Heaven"
+		harmony = 10
+	}
+	
+	effect = {
+		back_seats_of_bribe_type = {
+			bribe = pay_harmony
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_harmony = -5"
+				effect_neutral = "add_harmony = -5"
+				effect_happy = "add_harmony = -4"
+				default_effect = "add_harmony = -5"
+			}
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_harmony = -5"
+				effect_neutral = "add_harmony = -4"
+				effect_happy = "add_harmony = -2"
+				default_effect = "add_harmony = -4"
+			}
+		}
+		else = {
+			bribe_effect_scaling_with_estate_loyalty = {
+				estate = estate_church
+				effect_angry = "add_harmony = -4"
+				effect_neutral = "add_harmony = -2"
+				effect_happy = "add_harmony = -1"
+				default_effect = "add_harmony = -2"
+			}
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+# ===== pay_stability.txt =====
+pay_stability = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = stability
+		}
+		stability = 0
+		current_size_of_parliament = 60
+	}
+	
+	effect = {
+		every_owned_province = {
+			limit = { 
+				has_seat_in_parliament = yes
+				current_bribe = pay_stability
+				NOT = { province_id = FROM }
+			}
+			
+			back_current_issue = yes
+		}
+		if = {
+			limit = {
+				has_expensive_debate = yes
+				NOT = { halved_parliament_bribes = yes }
+			}
+			add_prestige = -5
+		}
+		else_if = {
+			limit = {
+				OR = {
+					AND = {
+						has_expensive_debate = yes
+						halved_parliament_bribes = yes
+					}
+					AND = {
+						NOT = { has_expensive_debate = yes }
+						NOT = { halved_parliament_bribes = yes }
+					}
+				}
+			}
+			add_prestige = -3
+		}
+		else = {
+			add_prestige = -2
+		}
+	}
+	
+	ai_will_do = {
+		factor = 0
+	}
+}
+
+# ===== scapegoat_bribe.txt =====
+scapegoat_bribe = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = advisor
+		}
+		NOT = { religion = nahuatl }
+		has_advisor = yes
+	}
+	
+	effect = {
+		kill_advisor = random
+		every_owned_province = {
+			limit = { 
+				has_seat_in_parliament = yes
+				current_bribe = scapegoat_bribe
+				NOT = { province_id = FROM }
+			}
+			
+			back_current_issue = yes
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 0
+	}
+}
+
+scapegoat_bribe_aztec = {
+	trigger = {
+		has_not_bribe_blocking_debate_active = {
+			type = advisor
+		}
+		religion = nahuatl
+		has_advisor = yes
+	}
+	
+	effect = {
+		kill_advisor = random
+		every_owned_province = {
+			limit = { 
+				has_seat_in_parliament = yes
+				current_bribe = scapegoat_bribe_aztec
+				NOT = { province_id = FROM }
+			}
+			
+			back_current_issue = yes
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 0
+	}
+}
+
+# ===== support_monarchists_vs_statists.txt =====
+support_monarchists = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_dlc = "Res Publica"
+		OR = {
+			has_reform = livonian_naval_monarchy
+			has_reform = states_general_reform
+			has_reform = feuillant_reform
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			change_statists_vs_orangists = 0.01
+		}
+		else = {
+			change_statists_vs_orangists = 0.02
+		}
+	}
+
+	chance = {
+		factor = 1
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+support_orangists = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_dlc = "Res Publica"
+		has_government_attribute = has_dutch_election
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			change_statists_vs_orangists = 0.01
+		}
+		else = {
+			change_statists_vs_orangists = 0.02
+		}
+	}
+	
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+support_theocrats = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_dlc = "Res Publica"
+		has_reform = monastic_elections_reform
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			change_statists_vs_orangists = 0.01
+		}
+		else = {
+			change_statists_vs_orangists = 0.02
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+support_statists = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_dlc = "Res Publica"
+		OR = {
+			has_reform = livonian_naval_monarchy
+			has_reform = states_general_reform
+			has_government_attribute = has_dutch_election
+		}
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			change_statists_vs_orangists = -0.01
+		}
+		else = {
+			change_statists_vs_orangists = -0.02
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+support_revolutionaries = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_dlc = "Res Publica"
+		has_reform = feuillant_reform
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			change_statists_vs_orangists = -0.01
+		}
+		else = {
+			change_statists_vs_orangists = -0.02
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}
+
+support_militarists = {
+	trigger = {
+		has_reached_seat_threshold = no
+		has_dlc = "Res Publica"
+		has_reform = monastic_elections_reform
+	}
+	
+	effect = {
+		if = {
+			limit = { halved_parliament_bribes = yes }
+			change_statists_vs_orangists = -0.01
+		}
+		else = {
+			change_statists_vs_orangists = -0.02
+		}
+	}
+	
+	chance = {
+		factor = 1
+	}
+
+	ai_will_do = {
+		factor = 1
+	}
+}

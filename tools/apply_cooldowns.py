@@ -5,9 +5,10 @@ Only those 30 events are touched - the remaining 1,225 periodic candidates keep 
 vanilla pacing.
 
 For every listed event the script:
-  * prepends `NOT = { had_country_flag = { flag = er_cd_<id> days = N } }` to the
-    top-level trigger;
-  * appends `set_country_flag = er_cd_<id>` to every option.
+  * prepends the correct cooldown trigger
+    `OR = { NOT = { has_country_flag = flag } had_country_flag = { flag = flag days = N } }`
+    to the top-level trigger;
+  * appends `clr_country_flag` + `set_country_flag = er_cd_<id>` to every option.
 
 Cooldown durations: 1825 days (5 years), 2920 days (8 years) or 3650 days (10 years),
 chosen by expected frequency / event role. The script preserves the file encoding and
@@ -155,10 +156,12 @@ def main() -> int:
             tline = trigger_line(lines, start, end)
             if tline < 0:
                 raise SystemExit(f"no top-level trigger: {name}:{ev_id}")
-            lines.insert(
-                tline + 1,
-                f"\t\tNOT = {{ had_country_flag = {{ flag = {flag} days = {days} }} }}",
-            )
+            lines[tline + 1:tline + 1] = [
+                "\t\tOR = {",
+                f"\t\t\tNOT = {{ has_country_flag = {flag} }}",
+                f"\t\t\thad_country_flag = {{ flag = {flag} days = {days} }}",
+                "\t\t}",
+            ]
             # recompute spans after the insertion
             start, end = event_spans(lines)[ev_id]
             opts = option_spans(lines, start, end)
@@ -166,7 +169,10 @@ def main() -> int:
                 raise SystemExit(f"no options: {name}:{ev_id}")
             for (os, oe) in reversed(opts):
                 # closing line of the option is lines[oe-1]; insert before it
-                lines.insert(oe - 1, f"\t\tset_country_flag = {flag}")
+                lines[oe - 1:oe - 1] = [
+                    f"\t\tclr_country_flag = {flag}",
+                    f"\t\tset_country_flag = {flag}",
+                ]
             applied += 1
             changed = True
         if changed:

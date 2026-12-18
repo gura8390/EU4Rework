@@ -115,15 +115,27 @@ eu4r_calc_papal_score = {
 		set_variable = { which = eu4r_score_italy_cap value = 25 }
 	}
 
-	# 3. ????????italy_region ??? 1 ? +2 ???? 10 ? (+20)
-	every_owned_province = {
+	# 3. Italian province bonus: only countries whose capital is outside Italy, or ITA
+	if = {
 		limit = {
-			region = italy_region
+			OR = {
+				tag = ITA
+				NOT = {
+					capital_scope = {
+						region = italy_region
+					}
+				}
+			}
 		}
-		owner = {
-			change_variable = {
-				which = eu4r_score_italy_prov
-				value = 2
+		every_owned_province = {
+			limit = {
+				region = italy_region
+			}
+			owner = {
+				change_variable = {
+					which = eu4r_score_italy_prov
+					value = 2
+				}
 			}
 		}
 	}
@@ -265,23 +277,18 @@ eu4r_assign_actual_controller_effect = {
 		clr_country_flag = actual_papal_controller
 		remove_country_modifier = eu4r_actual_papal_controller_mod
 	}
-	if = {
+	clr_global_flag = eu4r_has_actual_controller
+	every_country = {
 		limit = {
-			any_country = {
-				has_country_flag = eu4r_curia_frontrunner
-			}
+			has_country_flag = eu4r_curia_frontrunner
 		}
-		every_country = {
-			limit = {
-				has_country_flag = eu4r_curia_frontrunner
-			}
-			set_country_flag = actual_papal_controller
-			add_country_modifier = {
-				name = eu4r_actual_papal_controller_mod
-				duration = -1
-			}
-			save_global_event_target_as = eu4r_actual_controller
+		set_country_flag = actual_papal_controller
+		add_country_modifier = {
+			name = eu4r_actual_papal_controller_mod
+			duration = -1
 		}
+		save_global_event_target_as = eu4r_actual_controller
+		set_global_flag = eu4r_has_actual_controller
 	}
 }
 
@@ -302,13 +309,28 @@ eu4r_refresh_curia_scores_effect = {
 			}
 			clr_country_flag = eu4r_curia_frontrunner
 		}
+		every_country = {
+			clr_country_flag = eu4r_curia_candidate
+		}
 
-		# ??????????????
+		# Eligible candidates: catholic, not PAP, and development threshold:
+		# PAP dev > 200 -> candidate dev > PAP dev; PAP dev <= 200 -> candidate dev > 200.
 		every_country = {
 			limit = {
 				religion = catholic
 				NOT = { tag = PAP }
+				OR = {
+					AND = {
+						PAP = { total_development = 201 }
+						NOT = { PAP = { total_development = PREV } }
+					}
+					AND = {
+						NOT = { PAP = { total_development = 201 } }
+						total_development = 201
+					}
+				}
 			}
+			set_country_flag = eu4r_curia_candidate
 			eu4r_calc_papal_score = yes
 			set_variable = { which = eu4r_leader_compare which = eu4r_papal_score_total }
 			if = {
@@ -343,15 +365,18 @@ eu4r_refresh_curia_scores_effect = {
 		PAP = {
 			set_variable = { which = eu4r_papal_leader_score which = eu4r_leader_compare }
 		}
+		# Also keep the winning country's own copy for event .10's display.
+		every_country = {
+			limit = {
+				has_country_flag = eu4r_curia_frontrunner
+			}
+			set_variable = { which = eu4r_papal_leader_score which = eu4r_papal_score_total }
+		}
 
 		# ??????????????????????????
 		if = {
 			limit = {
-				NOT = {
-					any_country = {
-						has_country_flag = actual_papal_controller
-					}
-				}
+				NOT = { has_global_flag = eu4r_has_actual_controller }
 			}
 			eu4r_assign_actual_controller_effect = yes
 		}
@@ -477,4 +502,140 @@ eu4r_crusade_calc_opinion_effect = {
 	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -170 }
 	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -180 }
 	eu4r_crusade_opinion_negative_step = { who = ROOT threshold = -190 }
+}
+
+
+# ---------------------------------------------------------------------------
+# Curia native panel - treasury dispatch effects, shared with eu4r_papacy.20
+# ---------------------------------------------------------------------------
+eu4r_curia_mark_treasury_used_effect = {
+	clr_country_flag = eu4r_curia_treasury_cd
+	set_country_flag = eu4r_curia_treasury_cd
+}
+
+eu4r_curia_fund_crusade_effect = {
+	add_curia_treasury = -500
+	add_papal_influence = 25
+	add_country_modifier = {
+		name = eu4r_papal_crusade_patron
+		duration = 1095
+	}
+	save_global_event_target_as = eu4r_crusade_target
+	set_variable = { which = eu4r_crusade_compare value = -9999 }
+	every_country = {
+		limit = {
+			religion = catholic
+			NOT = { tag = ROOT }
+			is_at_war = yes
+			at_war_with_religious_enemy = yes
+		}
+		eu4r_crusade_calc_opinion_effect = yes
+		set_variable = { which = eu4r_crusade_compare which = eu4r_crusade_opinion_value }
+		if = {
+			limit = {
+				check_variable = { which = eu4r_crusade_compare which = ROOT }
+			}
+			save_global_event_target_as = eu4r_crusade_target
+			ROOT = {
+				set_variable = { which = eu4r_crusade_compare which = PREV }
+			}
+		}
+	}
+	every_country = {
+		limit = {
+			religion = catholic
+			NOT = { tag = ROOT }
+		}
+		add_opinion = {
+			who = ROOT
+			modifier = eu4r_papal_gratitude_opinion
+		}
+	}
+	event_target:eu4r_crusade_target = {
+		add_treasury = 500
+		add_country_modifier = {
+			name = eu4r_crusade_fervor
+			duration = 730
+		}
+	}
+}
+
+eu4r_curia_build_cathedral_effect = {
+	add_curia_treasury = -400
+	eu4r_pick_cathedral_province_effect = yes
+	event_target:eu4r_cathedral_province = {
+		if = {
+			limit = {
+				NOT = { has_building = temple }
+			}
+			add_building = temple
+		}
+		else_if = {
+			limit = {
+				NOT = { has_building = cathedral }
+			}
+			add_building = cathedral
+		}
+		else = {
+			add_base_tax = 1
+			add_base_production = 1
+		}
+		add_base_tax = 1
+		add_province_modifier = {
+			name = eu4r_papal_cathedral_province
+			duration = -1
+		}
+	}
+	add_country_modifier = {
+		name = eu4r_papal_cathedral_patron
+		duration = -1
+	}
+}
+
+eu4r_curia_send_envoy_effect = {
+	add_curia_treasury = -300
+	every_country = {
+		limit = {
+			religion = catholic
+			capital_scope = {
+				continent = europe
+			}
+			NOT = { tag = ROOT }
+		}
+		add_aggressive_expansion = {
+			who = ROOT
+			value = -10
+			apply_calc = no
+		}
+	}
+}
+
+eu4r_curia_embezzle_effect = {
+	add_curia_treasury = -500
+	add_treasury = 500
+	add_corruption = 1.5
+	add_reform_desire = 0.025
+	random = {
+		chance = 35
+		every_country = {
+			limit = {
+				religion = catholic
+				NOT = { tag = ROOT }
+				is_rival = ROOT
+			}
+			add_casus_belli = {
+				target = ROOT
+				type = cb_insult
+				months = 120
+			}
+			add_opinion = {
+				who = ROOT
+				modifier = eu4r_curia_scandal_opinion
+				years = 10
+			}
+		}
+		country_event = {
+			id = eu4r_papacy.21
+		}
+	}
 }

@@ -1,0 +1,158 @@
+# EU4 Rework - 共和制/议会/选举风味事件配套修正（eu4r_ev_ 前缀）
+# 由 tools/gen_republic_parliament_flavor.py 生成。
+
+eu4r_ev_elec_clean_race = {
+	stability_cost_modifier = -0.05
+	republican_tradition = 0.1
+}
+
+eu4r_ev_elec_open_debate = {
+	prestige = 0.5
+	idea_cost = -0.03
+}
+
+eu4r_ev_elec_redistrict = {
+	global_tax_modifier = 0.03
+	global_unrest = 0.5
+}
+
+eu4r_ev_elec_general_fame = {
+	army_tradition = 0.5
+	land_morale = 0.02
+}
+
+eu4r_ev_elec_merchant_funds = {
+	trade_efficiency = 0.03
+	yearly_corruption = 0.03
+}
+
+eu4r_ev_elec_wider_suffrage = {
+	global_unrest = -1.0
+	republican_tradition = 0.2
+}
+
+eu4r_ev_elec_count_audit = {
+	yearly_corruption = -0.02
+	republican_tradition = 0.1
+}
+
+eu4r_ev_elec_term_debate = {
+	reform_progress_growth = 0.05
+	stability_cost_modifier = 0.05
+}
+
+eu4r_ev_elec_street_rally = {
+	prestige = 0.5
+	global_unrest = 0.5
+}
+
+eu4r_ev_elec_unity_slate = {
+	stability_cost_modifier = -0.05
+	republican_tradition = 0.1
+}
+
+eu4r_ev_parl_budget_oversight = {
+	yearly_corruption = -0.02
+	global_tax_modifier = 0.03
+}
+
+eu4r_ev_parl_filibuster = {
+	stability_cost_modifier = 0.05
+	reform_progress_growth = -0.05
+}
+
+eu4r_ev_parl_public_works = {
+	build_cost = -0.05
+	development_cost = -0.03
+}
+
+eu4r_ev_parl_impeachment = {
+	yearly_corruption = -0.03
+	prestige = 0.5
+}
+
+eu4r_ev_parl_trade_hearing = {
+	trade_efficiency = 0.03
+	global_trade_power = 0.03
+}
+
+eu4r_ev_parl_gazette = {
+	prestige = 0.5
+	idea_cost = -0.03
+}
+
+eu4r_ev_parl_war_audit = {
+	war_exhaustion = -0.05
+	global_unrest = -0.5
+}
+
+eu4r_ev_parl_gridlock = {
+	stability_cost_modifier = 0.08
+	reform_progress_growth = -0.08
+}
+
+eu4r_ev_parl_petition = {
+	global_unrest = -0.5
+	prestige = 0.25
+}
+
+eu4r_ev_parl_compromise = {
+	stability_cost_modifier = -0.05
+	administrative_efficiency = 0.02
+}
+
+eu4r_ev_parl_university = {
+	idea_cost = -0.03
+	technology_cost = -0.03
+	prestige = 0.25
+}
+
+eu4r_ev_rep_civic_charter = {
+	global_tax_modifier = 0.03
+	global_autonomy = -0.02
+}
+
+eu4r_ev_rep_militia_review = {
+	manpower_recovery_speed = 0.05
+	land_morale = 0.02
+}
+
+eu4r_ev_rep_public_monument = {
+	prestige = 0.5
+	stability_cost_modifier = -0.03
+}
+
+eu4r_ev_rep_senior_statesman = {
+	advisor_cost = -0.05
+	reform_progress_growth = 0.05
+}
+
+eu4r_ev_rep_public_bond = {
+	interest = -1
+	production_efficiency = 0.02
+}
+
+eu4r_ev_rep_free_port = {
+	trade_efficiency = 0.05
+	global_trade_power = 0.05
+}
+
+eu4r_ev_rep_satire = {
+	prestige = 0.25
+	innovativeness_gain = 0.05
+}
+
+eu4r_ev_rep_jury_reform = {
+	yearly_corruption = -0.02
+	stability_cost_modifier = -0.03
+}
+
+eu4r_ev_rep_transparency = {
+	yearly_corruption = -0.03
+	republican_tradition = 0.1
+}
+
+eu4r_ev_rep_colonial_voice = {
+	governing_capacity_modifier = 0.05
+	global_unrest = -0.5
+}

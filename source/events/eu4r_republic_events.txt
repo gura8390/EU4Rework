@@ -1,0 +1,290 @@
+# EU4 Rework - 共和制与议会系统重构事件（支柱一 / 支柱二）
+# 命名空间：eu4r_rep
+namespace = eu4r_rep
+
+# ===========================================================================
+# 支柱一：元老院专家委员会 / 内阁辅政事件 eu4r_rep.1
+# ===========================================================================
+country_event = {
+	id = eu4r_rep.1
+	title = eu4r_rep.1.t
+	desc = eu4r_rep.1.desc
+	picture = COURT_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_rep.1.a
+		ai_chance = { factor = 30 }
+		add_treasury = -75
+		add_republican_tradition = -3
+		change_adm = 1
+		add_country_modifier = {
+			name = eu4r_rep_adm_council
+			duration = 1460
+		}
+		set_ruler_flag = eu4r_rep_cabinet_used
+	}
+	option = {
+		name = eu4r_rep.1.b
+		ai_chance = { factor = 30 }
+		add_treasury = -75
+		add_republican_tradition = -3
+		change_dip = 1
+		add_country_modifier = {
+			name = eu4r_rep_dip_council
+			duration = 1460
+		}
+		set_ruler_flag = eu4r_rep_cabinet_used
+	}
+	option = {
+		name = eu4r_rep.1.c
+		ai_chance = { factor = 30 }
+		add_treasury = -75
+		add_republican_tradition = -3
+		change_mil = 1
+		add_country_modifier = {
+			name = eu4r_rep_mil_council
+			duration = 1460
+		}
+		set_ruler_flag = eu4r_rep_cabinet_used
+	}
+	option = {
+		name = eu4r_rep.1.d
+		ai_chance = { factor = 10 }
+		custom_tooltip = eu4r_rep_cabinet_decline_tt
+	}
+}
+
+# ===========================================================================
+# 支柱一：4 个共和制专属风味养成 / 政治互动事件
+# 每个国家每 10 年最多触发一次，均带取舍选项。
+# ===========================================================================
+country_event = {
+	id = eu4r_rep.2
+	title = eu4r_rep.2.t
+	desc = eu4r_rep.2.desc
+	picture = ECONOMY_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_rep_2 }
+			had_country_flag = { flag = eu4r_cd_rep_2 days = 3650 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 120
+	}
+
+	option = {
+		name = eu4r_rep.2.a
+		ai_chance = { factor = 55 }
+		add_treasury = -40
+		add_republican_tradition = 2
+		clr_country_flag = eu4r_cd_rep_2
+		set_country_flag = eu4r_cd_rep_2
+	}
+	option = {
+		name = eu4r_rep.2.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
+		ai_chance = { factor = 45 }
+		add_stability = 1
+		add_republican_tradition = -1
+		clr_country_flag = eu4r_cd_rep_2
+		set_country_flag = eu4r_cd_rep_2
+	}
+}
+
+country_event = {
+	id = eu4r_rep.3
+	title = eu4r_rep.3.t
+	desc = eu4r_rep.3.desc
+	picture = COURT_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_rep_3 }
+			had_country_flag = { flag = eu4r_cd_rep_3 days = 3650 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 120
+	}
+
+	option = {
+		name = eu4r_rep.3.a
+		ai_chance = { factor = 50 }
+		add_corruption = -0.5
+		add_republican_tradition = 3
+		add_adm_power = -25
+		clr_country_flag = eu4r_cd_rep_3
+		set_country_flag = eu4r_cd_rep_3
+	}
+	option = {
+		name = eu4r_rep.3.b
+		ai_chance = { factor = 50 }
+		add_dip_power = 25
+		add_republican_tradition = -3
+		clr_country_flag = eu4r_cd_rep_3
+		set_country_flag = eu4r_cd_rep_3
+	}
+}
+
+country_event = {
+	id = eu4r_rep.4
+	title = eu4r_rep.4.t
+	desc = eu4r_rep.4.desc
+	picture = UNIVERSITY_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_rep_4 }
+			had_country_flag = { flag = eu4r_cd_rep_4 days = 3650 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 120
+	}
+
+	option = {
+		name = eu4r_rep.4.a
+		ai_chance = { factor = 55 }
+		add_treasury = -50
+		add_adm_power = 25
+		add_republican_tradition = 2
+		clr_country_flag = eu4r_cd_rep_4
+		set_country_flag = eu4r_cd_rep_4
+	}
+	option = {
+		name = eu4r_rep.4.b
+		ai_chance = { factor = 45 }
+		add_treasury = 40
+		add_republican_tradition = -2
+		clr_country_flag = eu4r_cd_rep_4
+		set_country_flag = eu4r_cd_rep_4
+	}
+}
+
+country_event = {
+	id = eu4r_rep.5
+	title = eu4r_rep.5.t
+	desc = eu4r_rep.5.desc
+	picture = LAND_MILITARY_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_rep_5 }
+			had_country_flag = { flag = eu4r_cd_rep_5 days = 3650 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 120
+	}
+
+	option = {
+		name = eu4r_rep.5.a
+		ai_chance = { factor = 55 }
+		add_mil_power = 25
+		add_army_tradition = 5
+		add_republican_tradition = 2
+		clr_country_flag = eu4r_cd_rep_5
+		set_country_flag = eu4r_cd_rep_5
+	}
+	option = {
+		name = eu4r_rep.5.b
+		ai_chance = { factor = 45 }
+		add_army_tradition = 2
+		add_prestige = 5
+		add_republican_tradition = -2
+		clr_country_flag = eu4r_cd_rep_5
+		set_country_flag = eu4r_cd_rep_5
+	}
+}
+
+# ===========================================================================
+# 支柱二：战时特别全权法案 eu4r_rep.10
+# 由决议 eu4r_rep_wartime_powers 触发。
+# ===========================================================================
+country_event = {
+	id = eu4r_rep.10
+	title = eu4r_rep.10.t
+	desc = eu4r_rep.10.desc
+	picture = LAND_MILITARY_eventPicture
+
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_rep.10.a
+		ai_chance = { factor = 85 }
+		add_republican_tradition = -5
+		add_manpower = 2
+		add_mil_power = 50
+		add_country_modifier = {
+			name = eu4r_rep_wartime_mandate
+			duration = 1095
+		}
+		set_country_flag = eu4r_rep_has_wartime_powers
+	}
+	option = {
+		name = eu4r_rep.10.b
+		ai_chance = { factor = 15 }
+	}
+}
+
+# ===========================================================================
+# 支柱二：战后还政 / 强权执政事件链 eu4r_rep.11
+# 战争结束后自动触发（约数月内），三选一决定宪政走向。
+# ===========================================================================
+country_event = {
+	id = eu4r_rep.11
+	title = eu4r_rep.11.t
+	desc = eu4r_rep.11.desc
+	picture = ELECTION_REPUBLICAN_eventPicture
+
+	trigger = {
+		government = republic
+		has_country_flag = eu4r_rep_has_wartime_powers
+		is_at_war = no
+	}
+	mean_time_to_happen = {
+		months = 2
+	}
+
+	option = {
+		name = eu4r_rep.11.a
+		ai_chance = { factor = 45 }
+		add_republican_tradition = 10
+		add_stability_or_adm_power = yes
+		add_country_modifier = {
+			name = eu4r_rep_constitutional_exemplar
+			duration = 3650
+		}
+		clr_country_flag = eu4r_rep_has_wartime_powers
+	}
+	option = {
+		name = eu4r_rep.11.b
+		ai_chance = { factor = 25 }
+		add_republican_tradition = -12
+		add_country_modifier = {
+			name = eu4r_rep_strong_executive
+			duration = 3650
+		}
+		clr_country_flag = eu4r_rep_has_wartime_powers
+	}
+	option = {
+		name = eu4r_rep.11.c
+		ai_chance = { factor = 30 }
+		add_republican_tradition = 2
+		add_country_modifier = {
+			name = eu4r_rep_defense_committee
+			duration = 3650
+		}
+		clr_country_flag = eu4r_rep_has_wartime_powers
+	}
+}

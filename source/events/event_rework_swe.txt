@@ -15,6 +15,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = SWE
 			tag = SCA
 		}
@@ -23,9 +27,13 @@ country_event = {
 		owns_core_province = 1
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_swe.1.a
 		add_treasury = 150
@@ -71,6 +79,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = SWE
 			tag = SCA
 		}
@@ -79,9 +91,13 @@ country_event = {
 		owns_core_province = 1
 	}
 	mean_time_to_happen = {
-		months = 24
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_swe.2.a
 		add_treasury = 100
@@ -155,7 +171,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_swe.3.b
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_swe_tax_relief
 			duration = -1
@@ -188,6 +204,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = SWE
 			tag = SCA
 		}
@@ -196,12 +216,16 @@ country_event = {
 		owns_core_province = 1
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_swe.4.a
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_swe_state_church
 			duration = -1
@@ -245,6 +269,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = SWE
 			tag = SCA
 		}
@@ -253,9 +281,13 @@ country_event = {
 		owns_core_province = 2
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_swe.5.a
 		add_treasury = -150
@@ -282,7 +314,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_swe.5.c
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_swe_peace_party
 			duration = -1
@@ -303,6 +335,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = SWE
 			tag = SCA
 		}
@@ -311,9 +347,13 @@ country_event = {
 		owns_core_province = 1
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_swe.6.a
 		add_treasury = 100
@@ -363,6 +403,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = SWE
 			tag = SCA
 		}
@@ -371,9 +415,13 @@ country_event = {
 		owns_core_province = 2
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_swe.7.a
 		add_treasury = -150
@@ -415,7 +463,7 @@ country_event = {
 	option = {
 		name = event_rework_swe.7.c
 		add_treasury = 100
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_swe_old_levy
 			duration = -1
@@ -460,7 +508,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_swe.8.c
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_swe_home_defense
 			duration = -1
@@ -481,6 +529,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = SWE
 			tag = SCA
 		}
@@ -489,9 +541,13 @@ country_event = {
 		owns_core_province = 1
 	}
 	mean_time_to_happen = {
-		months = 12
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_swe.9.a
 		add_mil_power = 50
@@ -526,7 +582,7 @@ country_event = {
 	option = {
 		name = event_rework_swe.9.c
 		add_treasury = 100
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_swe_neutrality
 			duration = -1
@@ -561,7 +617,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_swe.10.b
-		add_stability = 1
+		add_treasury = 25
 		add_prestige = -10
 		add_country_modifier = {
 			name = er_swe_peace_terms
@@ -594,6 +650,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = SWE
 			tag = SCA
 		}
@@ -601,9 +661,13 @@ country_event = {
 		owns_core_province = 1
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_swe.11.a
 		add_treasury = -100
@@ -629,7 +693,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_swe.11.c
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_swe_clergy_censor
 			duration = -1
@@ -650,6 +714,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = SWE
 			tag = SCA
 		}
@@ -657,9 +725,13 @@ country_event = {
 		owns_core_province = 1
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_swe.12.a
 		add_absolutism = 5
@@ -674,7 +746,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_swe.12.b
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_swe_parliamentary_rule
 			duration = -1

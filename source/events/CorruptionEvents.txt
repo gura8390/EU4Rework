@@ -18,7 +18,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_corruption_event_1 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_corruption_event_1 }
+			had_country_flag = { flag = er_cd_corruption_event_1 days = 3650 }
+		}
 		NOT = { corruption = 1 }
 		NOT = { yearly_corruption_increase = 0.001 }
 		NOT = { has_country_modifier = trusted_merchants }
@@ -31,6 +34,7 @@ country_event = {
 			name = "trusted_merchants"
 			duration = 3650
 		}
+		clr_country_flag = er_cd_corruption_event_1
 		set_country_flag = er_cd_corruption_event_1
 	}
 }
@@ -45,7 +49,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_corruption_event_2 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_corruption_event_2 }
+			had_country_flag = { flag = eu4r_cd_corruption_event_2 days = 3650 }
+		}
 		NOT = { corruption = 1 }
 		NOT = { yearly_corruption_increase = 0.001 }
 		NOT = { has_country_modifier = honest_administrators }
@@ -58,6 +65,7 @@ country_event = {
 			name = "honest_administrators"
 			duration = 3650
 		}
+		clr_country_flag = eu4r_cd_corruption_event_2
 		set_country_flag = eu4r_cd_corruption_event_2
 	}
 }
@@ -72,7 +80,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_corruption_event_3 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_corruption_event_3 }
+			had_country_flag = { flag = eu4r_cd_corruption_event_3 days = 3650 }
+		}
 		stability = 3
 		NOT = { corruption = 1 }
 		NOT = { yearly_corruption_increase = 0.001 }
@@ -83,6 +94,7 @@ country_event = {
 		add_adm_power = 40
 		add_dip_power = 40
 		add_mil_power = 40
+		clr_country_flag = eu4r_cd_corruption_event_3
 		set_country_flag = eu4r_cd_corruption_event_3
 	}
 }
@@ -97,7 +109,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_corruption_event_4 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_corruption_event_4 }
+			had_country_flag = { flag = eu4r_cd_corruption_event_4 days = 3650 }
+		}
 		NOT = { corruption = 1 }
 		NOT = { yearly_corruption_increase = 0.001 }
 		stability = 3
@@ -108,6 +123,7 @@ country_event = {
 		add_prestige_or_monarch_power = {
 			amount = 20
 		}
+		clr_country_flag = eu4r_cd_corruption_event_4
 		set_country_flag = eu4r_cd_corruption_event_4
 	}
 }
@@ -122,7 +138,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_corruption_event_5 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_corruption_event_5 }
+			had_country_flag = { flag = eu4r_cd_corruption_event_5 days = 3650 }
+		}
 		NOT = { corruption = 1 }
 		NOT = { yearly_corruption_increase = 0.001 }
 		stability = 3
@@ -150,6 +169,7 @@ country_event = {
 				value = -25
 			}
 		}
+		clr_country_flag = eu4r_cd_corruption_event_5
 		set_country_flag = eu4r_cd_corruption_event_5
 	}
 }
@@ -166,7 +186,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_corruption_event_6 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_corruption_event_6 }
+			had_country_flag = { flag = eu4r_cd_corruption_event_6 days = 3650 }
+		}
 		corruption = 2
 		NOT = { corruption = 10 }
 	}
@@ -179,6 +202,7 @@ country_event = {
 		}
 		add_adm_power = -40
 		add_corruption = -0.25
+		clr_country_flag = eu4r_cd_corruption_event_6
 		set_country_flag = eu4r_cd_corruption_event_6
 	}
 
@@ -195,6 +219,7 @@ country_event = {
 			add_years_of_income = -0.25
 		}
 		add_stability = 1
+		clr_country_flag = eu4r_cd_corruption_event_6
 		set_country_flag = eu4r_cd_corruption_event_6
 	}
 }
@@ -209,7 +234,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_corruption_event_7 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_corruption_event_7 }
+			had_country_flag = { flag = eu4r_cd_corruption_event_7 days = 3650 }
+		}
 		corruption = 2
 		NOT = { corruption = 10 }
 		has_advisor = yes
@@ -256,6 +284,7 @@ country_event = {
 			advisor_events_mil = { kill_advisor_by_category_effect = { MIL = yes } }
 		}
 		add_prestige = -10
+		clr_country_flag = eu4r_cd_corruption_event_7
 		set_country_flag = eu4r_cd_corruption_event_7
 	}
 
@@ -277,6 +306,7 @@ country_event = {
 				add_mil_power = -50
 			}
 		}
+		clr_country_flag = eu4r_cd_corruption_event_7
 		set_country_flag = eu4r_cd_corruption_event_7
 	}
 
@@ -295,6 +325,7 @@ country_event = {
 				add_mil_power = -100
 			}
 		}
+		clr_country_flag = eu4r_cd_corruption_event_7
 		set_country_flag = eu4r_cd_corruption_event_7
 	}
 	
@@ -320,7 +351,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_corruption_event_8 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_corruption_event_8 }
+			had_country_flag = { flag = eu4r_cd_corruption_event_8 days = 3650 }
+		}
 		corruption = 2
 		NOT = { corruption = 10 }
 		NOT = { has_country_modifier = recruited_smugglers }
@@ -337,6 +371,7 @@ country_event = {
 		else = { # ER income cap
 			add_years_of_income = -0.1
 		}
+		clr_country_flag = eu4r_cd_corruption_event_8
 		set_country_flag = eu4r_cd_corruption_event_8
 	}
 
@@ -354,6 +389,7 @@ country_event = {
 		else = { # ER income cap
 			add_years_of_income = -0.1
 		}
+		clr_country_flag = eu4r_cd_corruption_event_8
 		set_country_flag = eu4r_cd_corruption_event_8
 	}
 
@@ -363,6 +399,7 @@ country_event = {
 			name = "smugglers_dominating"
 			duration = 3650
 		}
+		clr_country_flag = eu4r_cd_corruption_event_8
 		set_country_flag = eu4r_cd_corruption_event_8
 	}
 }
@@ -390,7 +427,10 @@ country_event = {
 	}
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_corruption_event_9 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_corruption_event_9 }
+			had_country_flag = { flag = eu4r_cd_corruption_event_9 days = 3650 }
+		}
 		corruption = 10
 		any_known_country = {
 			primary_culture = ROOT
@@ -408,6 +448,7 @@ country_event = {
 		event_target:culture_province = {
 			add_local_autonomy = 10
 		}
+		clr_country_flag = eu4r_cd_corruption_event_9
 		set_country_flag = eu4r_cd_corruption_event_9
 	}
 
@@ -417,6 +458,7 @@ country_event = {
 		event_target:culture_province = {
 			add_unrest = 4
 		}
+		clr_country_flag = eu4r_cd_corruption_event_9
 		set_country_flag = eu4r_cd_corruption_event_9
 	}
 }
@@ -431,7 +473,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_corruption_event_10 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_corruption_event_10 }
+			had_country_flag = { flag = eu4r_cd_corruption_event_10 days = 3650 }
+		}
 		corruption = 2
 		NOT = { corruption = 10 }
 		num_of_allies = 1
@@ -440,6 +485,7 @@ country_event = {
 	option = {
 		name = "corruption_event.10.a"
 		add_dip_power = -30
+		clr_country_flag = eu4r_cd_corruption_event_10
 		set_country_flag = eu4r_cd_corruption_event_10
 	}
 
@@ -451,6 +497,7 @@ country_event = {
 				modifier = corrupt_ambassador
 			}
 		}
+		clr_country_flag = eu4r_cd_corruption_event_10
 		set_country_flag = eu4r_cd_corruption_event_10
 	}
 }
@@ -467,7 +514,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_corruption_event_11 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_corruption_event_11 }
+			had_country_flag = { flag = er_cd_corruption_event_11 days = 3650 }
+		}
 		corruption = 10
 	}
 	
@@ -489,6 +539,7 @@ country_event = {
 				duration = 3650
 			}
 		}
+		clr_country_flag = er_cd_corruption_event_11
 		set_country_flag = er_cd_corruption_event_11
 	}
 }
@@ -503,7 +554,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_corruption_event_12 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_corruption_event_12 }
+			had_country_flag = { flag = er_cd_corruption_event_12 days = 3650 }
+		}
 		corruption = 10
 	}
 	
@@ -514,6 +568,7 @@ country_event = {
 		}
 		add_adm_power = -50
 		add_army_tradition = 10
+		clr_country_flag = er_cd_corruption_event_12
 		set_country_flag = er_cd_corruption_event_12
 	}
 
@@ -524,6 +579,7 @@ country_event = {
 		}
 		add_army_tradition = -10
 		add_stability = 1
+		clr_country_flag = er_cd_corruption_event_12
 		set_country_flag = er_cd_corruption_event_12
 	}
 }
@@ -538,7 +594,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_corruption_event_13 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_corruption_event_13 }
+			had_country_flag = { flag = er_cd_corruption_event_13 days = 3650 }
+		}
 		corruption = 10
 		any_owned_province = { has_port = yes }
 		navy_size = 1
@@ -551,6 +610,7 @@ country_event = {
 		}
 		add_adm_power = -50
 		add_navy_tradition = 10
+		clr_country_flag = er_cd_corruption_event_13
 		set_country_flag = er_cd_corruption_event_13
 	}
 
@@ -561,6 +621,7 @@ country_event = {
 		}
 		add_navy_tradition = -10
 		add_stability = 1
+		clr_country_flag = er_cd_corruption_event_13
 		set_country_flag = er_cd_corruption_event_13
 	}
 }
@@ -575,7 +636,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_corruption_event_14 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_corruption_event_14 }
+			had_country_flag = { flag = er_cd_corruption_event_14 days = 3650 }
+		}
 		corruption = 10
 		NOT = { has_country_modifier = distrusted_merchants }
 	}
@@ -586,6 +650,7 @@ country_event = {
 			name = "distrusted_merchants"
 			duration = 3650
 		}
+		clr_country_flag = er_cd_corruption_event_14
 		set_country_flag = er_cd_corruption_event_14
 	}
 }
@@ -600,7 +665,10 @@ country_event = {
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_corruption_event_15 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_corruption_event_15 }
+			had_country_flag = { flag = er_cd_corruption_event_15 days = 3650 }
+		}
 		corruption = 10
 	}
 	
@@ -612,6 +680,7 @@ country_event = {
 		add_adm_power = -50
 		add_corruption = -0.25
 		add_stability = 1
+		clr_country_flag = er_cd_corruption_event_15
 		set_country_flag = er_cd_corruption_event_15
 	}
 
@@ -623,6 +692,7 @@ country_event = {
 		add_stability = -1
 		add_treasury = 75
 		add_corruption = 0.25
+		clr_country_flag = er_cd_corruption_event_15
 		set_country_flag = er_cd_corruption_event_15
 	}
 }

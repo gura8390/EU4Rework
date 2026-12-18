@@ -60,12 +60,13 @@ country_event = {
 
 	immediate = {
 		hidden_effect = {
-			if = {
-				limit = { exists = PAP }
-				set_variable = { which = eu4r_papal_leader_score which = PAP }
-			}
-			else = {
-				set_variable = { which = eu4r_papal_leader_score value = 0 }
+			# The winning country keeps its own copy (set by the refresh effect),
+			# so ROOT copies it here; zeroing first would wipe it when ROOT wins.
+			every_country = {
+				limit = { has_country_flag = eu4r_curia_frontrunner }
+				ROOT = {
+					set_variable = { which = eu4r_papal_leader_score which = PREV }
+				}
 			}
 			set_variable = { which = eu4r_display_gap which = eu4r_papal_leader_score }
 			subtract_variable = { which = eu4r_display_gap which = eu4r_papal_score_total }
@@ -118,55 +119,7 @@ country_event = {
 		}
 		custom_tooltip = eu4r_papacy.20.a.tooltip
 		hidden_effect = {
-			add_curia_treasury = -500
-			add_papal_influence = 25
-			add_country_modifier = {
-				name = eu4r_papal_crusade_patron
-				duration = 1095
-			}
-			# 默认回退目标：本国
-			save_global_event_target_as = eu4r_crusade_target
-			set_variable = { which = eu4r_crusade_compare value = -9999 }
-
-			# 找出正在与非基督教徒交战、对我方好感最高的天主教国家
-			every_country = {
-				limit = {
-					religion = catholic
-					NOT = { tag = ROOT }
-					is_at_war = yes
-					at_war_with_religious_enemy = yes
-				}
-				eu4r_crusade_calc_opinion_effect = yes
-				set_variable = { which = eu4r_crusade_compare which = eu4r_crusade_opinion_value }
-				if = {
-					limit = {
-						check_variable = { which = eu4r_crusade_compare which = ROOT }
-					}
-					save_global_event_target_as = eu4r_crusade_target
-					ROOT = {
-						set_variable = { which = eu4r_crusade_compare which = PREV }
-					}
-				}
-			}
-
-			# 所有天主教国家对教廷金库调度者好感 +20
-			every_country = {
-				limit = {
-					religion = catholic
-					NOT = { tag = ROOT }
-				}
-				add_opinion = {
-					who = ROOT
-					modifier = eu4r_papal_gratitude_opinion
-				}
-			}
-			event_target:eu4r_crusade_target = {
-				add_treasury = 500
-				add_country_modifier = {
-					name = eu4r_crusade_fervor
-					duration = 730
-				}
-			}
+			eu4r_curia_fund_crusade_effect = yes
 		}
 		ai_chance = {
 			factor = 30
@@ -181,36 +134,7 @@ country_event = {
 		}
 		custom_tooltip = eu4r_papacy.20.b.tooltip
 		hidden_effect = {
-			add_curia_treasury = -400
-			eu4r_pick_cathedral_province_effect = yes
-			event_target:eu4r_cathedral_province = {
-				if = {
-					limit = {
-						NOT = { has_building = temple }
-					}
-					add_building = temple
-				}
-				else_if = {
-					limit = {
-						NOT = { has_building = cathedral }
-					}
-					add_building = cathedral
-				}
-				else = {
-					add_base_tax = 1
-					add_base_production = 1
-				}
-				# 永久 +1 基础税收
-				add_base_tax = 1
-				add_province_modifier = {
-					name = eu4r_papal_cathedral_province
-					duration = -1
-				}
-			}
-			add_country_modifier = {
-				name = eu4r_papal_cathedral_patron
-				duration = -1
-			}
+			eu4r_curia_build_cathedral_effect = yes
 		}
 		ai_chance = {
 			factor = 25
@@ -225,21 +149,7 @@ country_event = {
 		}
 		custom_tooltip = eu4r_papacy.20.c.tooltip
 		hidden_effect = {
-			add_curia_treasury = -300
-			every_country = {
-				limit = {
-					religion = catholic
-					capital_scope = {
-						continent = europe
-					}
-					NOT = { tag = ROOT }
-				}
-				add_aggressive_expansion = {
-					who = ROOT
-					value = -10
-					apply_calc = no
-				}
-			}
+			eu4r_curia_send_envoy_effect = yes
 		}
 		ai_chance = {
 			factor = 25
@@ -254,33 +164,7 @@ country_event = {
 		}
 		custom_tooltip = eu4r_papacy.20.d.tooltip
 		hidden_effect = {
-			add_curia_treasury = -500
-			add_treasury = 500
-			add_corruption = 1.5
-			add_reform_desire = 0.025
-			random = {
-				chance = 35
-				every_country = {
-					limit = {
-						religion = catholic
-						NOT = { tag = ROOT }
-						is_rival = ROOT
-					}
-					add_casus_belli = {
-						target = ROOT
-						type = cb_insult
-						months = 120
-					}
-					add_opinion = {
-						who = ROOT
-						modifier = eu4r_curia_scandal_opinion
-						years = 10
-					}
-				}
-				country_event = {
-					id = eu4r_papacy.21
-				}
-			}
+			eu4r_curia_embezzle_effect = yes
 		}
 		ai_chance = {
 			factor = 10
@@ -314,6 +198,182 @@ country_event = {
 	option = {
 		name = eu4r_papacy.21.a
 		add_stability = -1
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+
+# ===========================================================================
+# Curia native panel support (Harmony extension eu4r-curia-ui):
+# hidden events fired through the extension's script capability.
+# ===========================================================================
+
+# 静默刷新：核算全国枢机团支持度，并写入界面所需的展示变量。
+country_event = {
+	id = eu4r_papacy.90
+	title = eu4r_papacy.90.t
+	desc = eu4r_papacy.90.d
+	picture = RELIGION_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	option = {
+		name = eu4r_papacy.90.a
+		hidden_effect = {
+			eu4r_refresh_curia_scores_effect = yes
+			eu4r_calc_papal_score = yes
+			eu4r_ui_identify_curia_holders_effect = yes
+			set_variable = { which = eu4r_ui_treasury_tier value = 0 }
+			if = {
+				limit = { curia_treasury_size = 500 }
+				set_variable = { which = eu4r_ui_treasury_tier value = 3 }
+			}
+			else_if = {
+				limit = { curia_treasury_size = 400 }
+				set_variable = { which = eu4r_ui_treasury_tier value = 2 }
+			}
+			else_if = {
+				limit = { curia_treasury_size = 300 }
+				set_variable = { which = eu4r_ui_treasury_tier value = 1 }
+			}
+			change_variable = { which = eu4r_ui_refresh_serial value = 1 }
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+# 教廷金库调度（界面直接安排）：与 eu4r_papacy.20 共用同一组脚本效果。
+country_event = {
+	id = eu4r_papacy.30
+	title = eu4r_papacy.30.t
+	desc = eu4r_papacy.30.d
+	picture = RELIGION_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = actual_papal_controller
+		OR = {
+			NOT = { has_country_flag = eu4r_curia_treasury_cd }
+			had_country_flag = {
+				flag = eu4r_curia_treasury_cd
+				days = 1095
+			}
+		}
+		curia_treasury_size = 500
+	}
+
+	option = {
+		name = eu4r_papacy.30.a
+		hidden_effect = {
+			eu4r_curia_mark_treasury_used_effect = yes
+			eu4r_curia_fund_crusade_effect = yes
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_papacy.31
+	title = eu4r_papacy.31.t
+	desc = eu4r_papacy.31.d
+	picture = RELIGION_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = actual_papal_controller
+		OR = {
+			NOT = { has_country_flag = eu4r_curia_treasury_cd }
+			had_country_flag = {
+				flag = eu4r_curia_treasury_cd
+				days = 1095
+			}
+		}
+		curia_treasury_size = 400
+	}
+
+	option = {
+		name = eu4r_papacy.31.a
+		hidden_effect = {
+			eu4r_curia_mark_treasury_used_effect = yes
+			eu4r_curia_build_cathedral_effect = yes
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_papacy.32
+	title = eu4r_papacy.32.t
+	desc = eu4r_papacy.32.d
+	picture = RELIGION_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = actual_papal_controller
+		OR = {
+			NOT = { has_country_flag = eu4r_curia_treasury_cd }
+			had_country_flag = {
+				flag = eu4r_curia_treasury_cd
+				days = 1095
+			}
+		}
+		curia_treasury_size = 300
+	}
+
+	option = {
+		name = eu4r_papacy.32.a
+		hidden_effect = {
+			eu4r_curia_mark_treasury_used_effect = yes
+			eu4r_curia_send_envoy_effect = yes
+		}
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_papacy.33
+	title = eu4r_papacy.33.t
+	desc = eu4r_papacy.33.d
+	picture = RELIGION_eventPicture
+
+	hidden = yes
+	is_triggered_only = yes
+
+	trigger = {
+		has_country_flag = actual_papal_controller
+		OR = {
+			NOT = { has_country_flag = eu4r_curia_treasury_cd }
+			had_country_flag = {
+				flag = eu4r_curia_treasury_cd
+				days = 1095
+			}
+		}
+		curia_treasury_size = 500
+	}
+
+	option = {
+		name = eu4r_papacy.33.a
+		hidden_effect = {
+			eu4r_curia_mark_treasury_used_effect = yes
+			eu4r_curia_embezzle_effect = yes
+		}
 		ai_chance = {
 			factor = 100
 		}

@@ -1,0 +1,279 @@
+{
+  "passed": true,
+  "error_count": 0,
+  "files": 38,
+  "events": 604,
+  "options": 1812,
+  "mtth_events": 496,
+  "triggered_only_events": 108,
+  "shared_cooldown_events": 496,
+  "country_mtth_events": 336,
+  "random_mtth_events": 160,
+  "min_country_mtth_months": 60,
+  "min_random_mtth_months": 960,
+  "max_mtth_months": 1320,
+  "events_with_positive_stability": 102,
+  "options_with_positive_stability": 102,
+  "all_options_positive_stability_events": 0,
+  "positive_stability_guard_errors": 0,
+  "positive_stability_value_errors": 0,
+  "positive_stability_event_ids": [
+    "event_rework_ara.txt:event_rework_ara.8",
+    "event_rework_ayu.txt:event_rework_ayu.10",
+    "event_rework_ayu.txt:event_rework_ayu.11",
+    "event_rework_bra.txt:event_rework_bra.1",
+    "event_rework_bra.txt:event_rework_bra.2",
+    "event_rework_bra.txt:event_rework_bra.11",
+    "event_rework_bur.txt:event_rework_bur.10",
+    "event_rework_byz.txt:event_rework_byz.1",
+    "event_rework_byz.txt:event_rework_byz.10",
+    "event_rework_cas.txt:event_rework_cas.7",
+    "event_rework_cas.txt:event_rework_cas.11",
+    "event_rework_dai.txt:event_rework_dai.4",
+    "event_rework_dai.txt:event_rework_dai.5",
+    "event_rework_dai.txt:event_rework_dai.6",
+    "event_rework_dai.txt:event_rework_dai.7",
+    "event_rework_dai.txt:event_rework_dai.9",
+    "event_rework_dai.txt:event_rework_dai.10",
+    "event_rework_dai.txt:event_rework_dai.11",
+    "event_rework_eng.txt:event_rework_eng.1",
+    "event_rework_eng.txt:event_rework_eng.2",
+    "event_rework_eng.txt:event_rework_eng.5",
+    "event_rework_eng.txt:event_rework_eng.14",
+    "event_rework_eth.txt:event_rework_eth.7",
+    "event_rework_eth.txt:event_rework_eth.11",
+    "event_rework_fra.txt:event_rework_fra.15",
+    "event_rework_fra.txt:event_rework_fra.17",
+    "event_rework_hab.txt:event_rework_hab.5",
+    "event_rework_hab.txt:event_rework_hab.13",
+    "event_rework_hab.txt:event_rework_hab.14",
+    "event_rework_hab.txt:event_rework_hab.18",
+    "event_rework_lan.txt:event_rework_lan.2",
+    "event_rework_lan.txt:event_rework_lan.8",
+    "event_rework_lan.txt:event_rework_lan.10",
+    "event_rework_lan.txt:event_rework_lan.11",
+    "event_rework_mng.txt:event_rework_mng.18",
+    "event_rework_mos.txt:event_rework_mos.13",
+    "event_rework_nap.txt:event_rework_nap.1",
+    "event_rework_nap.txt:event_rework_nap.7",
+    "event_rework_nap.txt:event_rework_nap.8",
+    "event_rework_ned.txt:event_rework_ned.11",
+    "event_rework_pap.txt:event_rework_pap.7",
+    "event_rework_pap.txt:event_rework_pap.8",
+    "event_rework_pap.txt:event_rework_pap.9",
+    "event_rework_pol.txt:event_rework_pol.6",
+    "event_rework_pol.txt:event_rework_pol.7",
+    "event_rework_por.txt:event_rework_por.10",
+    "event_rework_qng.txt:event_rework_qng.9",
+    "event_rework_qng.txt:event_rework_qng.11",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.2",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.4",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.9",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.10",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.13",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.15",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.17",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.18",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.19",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.21",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.26",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.28",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.29",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.32",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.35",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.36",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.37",
+    "event_rework_rand_east_asia.txt:event_rework_rand_ea.38",
+    "event_rework_rand_europe.txt:event_rework_rand_eu.5",
+    "event_rework_rand_europe.txt:event_rework_rand_eu.11",
+    "event_rework_rand_europe.txt:event_rework_rand_eu.15",
+    "event_rework_rand_europe.txt:event_rework_rand_eu.17",
+    "event_rework_rand_europe.txt:event_rework_rand_eu.26",
+    "event_rework_rand_europe.txt:event_rework_rand_eu.30",
+    "event_rework_rand_global.txt:event_rework_rand_gl.2",
+    "event_rework_rand_global.txt:event_rework_rand_gl.6",
+    "event_rework_rand_global.txt:event_rework_rand_gl.8",
+    "event_rework_rand_global.txt:event_rework_rand_gl.12",
+    "event_rework_rand_global.txt:event_rework_rand_gl.15",
+    "event_rework_rand_global.txt:event_rework_rand_gl.18",
+    "event_rework_rand_global.txt:event_rework_rand_gl.20",
+    "event_rework_rand_global.txt:event_rework_rand_gl.23",
+    "event_rework_rand_global.txt:event_rework_rand_gl.24",
+    "event_rework_rand_global.txt:event_rework_rand_gl.25",
+    "event_rework_rand_global.txt:event_rework_rand_gl.29",
+    "event_rework_rand_global.txt:event_rework_rand_gl.33",
+    "event_rework_rand_global.txt:event_rework_rand_gl.34",
+    "event_rework_rand_global.txt:event_rework_rand_gl.37",
+    "event_rework_rand_global.txt:event_rework_rand_gl.38",
+    "event_rework_rand_global.txt:event_rework_rand_gl.39",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.2",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.5",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.6",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.11",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.17",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.22",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.24",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.28",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.37",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.39",
+    "event_rework_rand_islamic.txt:event_rework_rand_is.40",
+    "event_rework_tim.txt:event_rework_tim.6",
+    "event_rework_tur.txt:event_rework_tur.12",
+    "event_rework_ven.txt:event_rework_ven.12"
+  ],
+  "by_file": {
+    "event_rework_ara.txt": {
+      "events": 12,
+      "positive_stability_events": 1
+    },
+    "event_rework_ayu.txt": {
+      "events": 12,
+      "positive_stability_events": 2
+    },
+    "event_rework_boh.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_bra.txt": {
+      "events": 12,
+      "positive_stability_events": 3
+    },
+    "event_rework_bur.txt": {
+      "events": 12,
+      "positive_stability_events": 1
+    },
+    "event_rework_byz.txt": {
+      "events": 12,
+      "positive_stability_events": 2
+    },
+    "event_rework_cas.txt": {
+      "events": 12,
+      "positive_stability_events": 2
+    },
+    "event_rework_dai.txt": {
+      "events": 12,
+      "positive_stability_events": 7
+    },
+    "event_rework_dan.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_dlh.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_eng.txt": {
+      "events": 18,
+      "positive_stability_events": 4
+    },
+    "event_rework_eth.txt": {
+      "events": 12,
+      "positive_stability_events": 2
+    },
+    "event_rework_fra.txt": {
+      "events": 18,
+      "positive_stability_events": 2
+    },
+    "event_rework_hab.txt": {
+      "events": 18,
+      "positive_stability_events": 4
+    },
+    "event_rework_hun.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_jap.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_kor.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_lan.txt": {
+      "events": 12,
+      "positive_stability_events": 4
+    },
+    "event_rework_lit.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_mam.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_mng.txt": {
+      "events": 18,
+      "positive_stability_events": 1
+    },
+    "event_rework_mos.txt": {
+      "events": 18,
+      "positive_stability_events": 1
+    },
+    "event_rework_nap.txt": {
+      "events": 12,
+      "positive_stability_events": 3
+    },
+    "event_rework_ned.txt": {
+      "events": 12,
+      "positive_stability_events": 1
+    },
+    "event_rework_pap.txt": {
+      "events": 12,
+      "positive_stability_events": 3
+    },
+    "event_rework_per.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_pol.txt": {
+      "events": 12,
+      "positive_stability_events": 2
+    },
+    "event_rework_por.txt": {
+      "events": 12,
+      "positive_stability_events": 1
+    },
+    "event_rework_qng.txt": {
+      "events": 12,
+      "positive_stability_events": 2
+    },
+    "event_rework_rand_east_asia.txt": {
+      "events": 40,
+      "positive_stability_events": 18
+    },
+    "event_rework_rand_europe.txt": {
+      "events": 40,
+      "positive_stability_events": 6
+    },
+    "event_rework_rand_global.txt": {
+      "events": 40,
+      "positive_stability_events": 16
+    },
+    "event_rework_rand_islamic.txt": {
+      "events": 40,
+      "positive_stability_events": 11
+    },
+    "event_rework_swe.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    },
+    "event_rework_tim.txt": {
+      "events": 12,
+      "positive_stability_events": 1
+    },
+    "event_rework_tur.txt": {
+      "events": 18,
+      "positive_stability_events": 1
+    },
+    "event_rework_ven.txt": {
+      "events": 12,
+      "positive_stability_events": 1
+    },
+    "event_rework_vij.txt": {
+      "events": 12,
+      "positive_stability_events": 0
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,773 @@
+# EU4 Rework - 选举与竞选风味事件池（15 个）
+# 命名空间：eu4r_elec
+namespace = eu4r_elec
+
+country_event = {
+	id = eu4r_elec.1
+	title = eu4r_elec.1.t
+	desc = eu4r_elec.1.desc
+	picture = CORRUPTION_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_1 }
+			had_country_flag = { flag = eu4r_cd_elec_1 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_1
+		set_country_flag = eu4r_cd_elec_1
+	}
+
+	option = {
+		name = eu4r_elec.1.a
+		ai_chance = { factor = 40 }
+		add_republican_tradition = 2
+		add_corruption = -0.3
+		add_stability = -1
+		add_country_modifier = {
+			name = eu4r_ev_elec_clean_race
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.1.b
+		ai_chance = { factor = 35 }
+		add_manpower = 2
+		add_corruption = 0.15
+		add_republican_tradition = -1
+	}
+	option = {
+		name = eu4r_elec.1.c
+		ai_chance = { factor = 25 }
+		add_adm_power = -25
+		add_republican_tradition = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_clean_race
+			duration = 2555
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.2
+	title = eu4r_elec.2.t
+	desc = eu4r_elec.2.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_2 }
+			had_country_flag = { flag = eu4r_cd_elec_2 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_2
+		set_country_flag = eu4r_cd_elec_2
+	}
+
+	option = {
+		name = eu4r_elec.2.a
+		ai_chance = { factor = 45 }
+		add_treasury = -25
+		add_prestige = 5
+		add_country_modifier = {
+			name = eu4r_ev_elec_open_debate
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.2.b
+		ai_chance = { factor = 25 }
+		add_manpower = 2
+		add_republican_tradition = -1
+	}
+	option = {
+		name = eu4r_elec.2.c
+		ai_chance = { factor = 30 }
+		add_adm_power = -10
+		add_republican_tradition = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_open_debate
+			duration = 1825
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.3
+	title = eu4r_elec.3.t
+	desc = eu4r_elec.3.desc
+	picture = CITY_VIEW_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_3 }
+			had_country_flag = { flag = eu4r_cd_elec_3 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_3
+		set_country_flag = eu4r_cd_elec_3
+	}
+
+	option = {
+		name = eu4r_elec.3.a
+		ai_chance = { factor = 35 }
+		add_adm_power = -15
+		add_republican_tradition = -2
+		add_country_modifier = {
+			name = eu4r_ev_elec_redistrict
+			duration = 2555
+		}
+	}
+	option = {
+		name = eu4r_elec.3.b
+		ai_chance = { factor = 35 }
+		add_adm_power = -25
+		add_corruption = -0.2
+		add_republican_tradition = 2
+		add_country_modifier = {
+			name = eu4r_ev_elec_clean_race
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.3.c
+		ai_chance = { factor = 30 }
+		add_dip_power = 25
+		add_republican_tradition = -1
+	}
+}
+
+country_event = {
+	id = eu4r_elec.4
+	title = eu4r_elec.4.t
+	desc = eu4r_elec.4.desc
+	picture = LAND_MILITARY_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_4 }
+			had_country_flag = { flag = eu4r_cd_elec_4 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_4
+		set_country_flag = eu4r_cd_elec_4
+	}
+
+	option = {
+		name = eu4r_elec.4.a
+		ai_chance = { factor = 40 }
+		add_army_tradition = 5
+		add_republican_tradition = -1
+		add_country_modifier = {
+			name = eu4r_ev_elec_general_fame
+			duration = 1825
+		}
+	}
+	option = {
+		name = eu4r_elec.4.b
+		ai_chance = { factor = 35 }
+		add_republican_tradition = 2
+		add_army_tradition = -5
+	}
+	option = {
+		name = eu4r_elec.4.c
+		ai_chance = { factor = 25 }
+		add_prestige = -5
+		add_manpower = 2
+		add_country_modifier = {
+			name = eu4r_ev_elec_general_fame
+			duration = 1460
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.5
+	title = eu4r_elec.5.t
+	desc = eu4r_elec.5.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_5 }
+			had_country_flag = { flag = eu4r_cd_elec_5 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_5
+		set_country_flag = eu4r_cd_elec_5
+	}
+
+	option = {
+		name = eu4r_elec.5.a
+		ai_chance = { factor = 35 }
+		add_treasury = 60
+		add_corruption = 0.3
+		add_country_modifier = {
+			name = eu4r_ev_elec_merchant_funds
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.5.b
+		ai_chance = { factor = 40 }
+		add_treasury = -25
+		add_corruption = -0.2
+		add_republican_tradition = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_clean_race
+			duration = 2555
+		}
+	}
+	option = {
+		name = eu4r_elec.5.c
+		ai_chance = { factor = 25 }
+		add_republican_tradition = 2
+		add_stability = -1
+	}
+}
+
+country_event = {
+	id = eu4r_elec.6
+	title = eu4r_elec.6.t
+	desc = eu4r_elec.6.desc
+	picture = STREET_SPEECH_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_6 }
+			had_country_flag = { flag = eu4r_cd_elec_6 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_6
+		set_country_flag = eu4r_cd_elec_6
+	}
+
+	option = {
+		name = eu4r_elec.6.a
+		ai_chance = { factor = 35 }
+		add_republican_tradition = 3
+		add_stability = -1
+		add_country_modifier = {
+			name = eu4r_ev_elec_wider_suffrage
+			duration = 2555
+		}
+	}
+	option = {
+		name = eu4r_elec.6.b
+		ai_chance = { factor = 30 }
+		trigger = {
+			NOT = { stability = 3 }
+		}
+		add_stability = 1
+		add_republican_tradition = -2
+	}
+	option = {
+		name = eu4r_elec.6.c
+		ai_chance = { factor = 35 }
+		add_adm_power = -25
+		add_republican_tradition = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_wider_suffrage
+			duration = 1825
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.7
+	title = eu4r_elec.7.t
+	desc = eu4r_elec.7.desc
+	picture = ACCUSATION_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_7 }
+			had_country_flag = { flag = eu4r_cd_elec_7 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_7
+		set_country_flag = eu4r_cd_elec_7
+	}
+
+	option = {
+		name = eu4r_elec.7.a
+		ai_chance = { factor = 40 }
+		add_treasury = -20
+		add_republican_tradition = 2
+		add_stability = -1
+		add_country_modifier = {
+			name = eu4r_ev_elec_count_audit
+			duration = 2555
+		}
+	}
+	option = {
+		name = eu4r_elec.7.b
+		ai_chance = { factor = 30 }
+		add_navy_tradition = 2
+		add_corruption = 0.2
+		add_republican_tradition = -2
+	}
+	option = {
+		name = eu4r_elec.7.c
+		ai_chance = { factor = 30 }
+		add_adm_power = -25
+		add_corruption = -0.3
+		add_country_modifier = {
+			name = eu4r_ev_elec_count_audit
+			duration = 1460
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.8
+	title = eu4r_elec.8.t
+	desc = eu4r_elec.8.desc
+	picture = ELECTION_REPUBLICAN_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_8 }
+			had_country_flag = { flag = eu4r_cd_elec_8 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_8
+		set_country_flag = eu4r_cd_elec_8
+	}
+
+	option = {
+		name = eu4r_elec.8.a
+		ai_chance = { factor = 40 }
+		add_republican_tradition = 3
+		add_stability = -1
+		add_country_modifier = {
+			name = eu4r_ev_elec_term_debate
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.8.b
+		ai_chance = { factor = 25 }
+		add_prestige = 5
+		add_republican_tradition = -3
+	}
+	option = {
+		name = eu4r_elec.8.c
+		ai_chance = { factor = 35 }
+		add_adm_power = -25
+		add_republican_tradition = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_term_debate
+			duration = 1825
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.9
+	title = eu4r_elec.9.t
+	desc = eu4r_elec.9.desc
+	picture = STREET_SPEECH_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_9 }
+			had_country_flag = { flag = eu4r_cd_elec_9 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_9
+		set_country_flag = eu4r_cd_elec_9
+	}
+
+	option = {
+		name = eu4r_elec.9.a
+		ai_chance = { factor = 40 }
+		add_prestige = 5
+		add_stability = -1
+		add_country_modifier = {
+			name = eu4r_ev_elec_street_rally
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.9.b
+		ai_chance = { factor = 30 }
+		trigger = {
+			NOT = { stability = 3 }
+		}
+		add_stability = 1
+		add_republican_tradition = -2
+	}
+	option = {
+		name = eu4r_elec.9.c
+		ai_chance = { factor = 30 }
+		add_treasury = -25
+		add_republican_tradition = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_open_debate
+			duration = 1460
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.10
+	title = eu4r_elec.10.t
+	desc = eu4r_elec.10.desc
+	picture = COURT_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_10 }
+			had_country_flag = { flag = eu4r_cd_elec_10 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_10
+		set_country_flag = eu4r_cd_elec_10
+	}
+
+	option = {
+		name = eu4r_elec.10.a
+		ai_chance = { factor = 40 }
+		add_treasury = -25
+		add_army_tradition = 2
+		add_prestige = 5
+		add_country_modifier = {
+			name = eu4r_ev_elec_clean_race
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.10.b
+		ai_chance = { factor = 35 }
+		add_republican_tradition = 1
+	}
+	option = {
+		name = eu4r_elec.10.c
+		ai_chance = { factor = 25 }
+		add_corruption = -0.3
+		add_republican_tradition = -1
+		add_country_modifier = {
+			name = eu4r_ev_elec_count_audit
+			duration = 1460
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.11
+	title = eu4r_elec.11.t
+	desc = eu4r_elec.11.desc
+	picture = DIPLOMACY_SIGNING_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_11 }
+			had_country_flag = { flag = eu4r_cd_elec_11 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_11
+		set_country_flag = eu4r_cd_elec_11
+	}
+
+	option = {
+		name = eu4r_elec.11.a
+		ai_chance = { factor = 40 }
+		add_prestige = 5
+		add_republican_tradition = 2
+		add_country_modifier = {
+			name = eu4r_ev_elec_unity_slate
+			duration = 2555
+		}
+	}
+	option = {
+		name = eu4r_elec.11.b
+		ai_chance = { factor = 30 }
+		add_republican_tradition = 1
+		add_stability = -1
+	}
+	option = {
+		name = eu4r_elec.11.c
+		ai_chance = { factor = 30 }
+		add_adm_power = -25
+		add_country_modifier = {
+			name = eu4r_ev_elec_unity_slate
+			duration = 1825
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.12
+	title = eu4r_elec.12.t
+	desc = eu4r_elec.12.desc
+	picture = SPY_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_12 }
+			had_country_flag = { flag = eu4r_cd_elec_12 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_12
+		set_country_flag = eu4r_cd_elec_12
+	}
+
+	option = {
+		name = eu4r_elec.12.a
+		ai_chance = { factor = 40 }
+		add_prestige = 5
+		add_dip_power = -25
+		add_republican_tradition = 2
+		add_country_modifier = {
+			name = eu4r_ev_elec_clean_race
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.12.b
+		ai_chance = { factor = 25 }
+		add_treasury = 75
+		add_corruption = 0.3
+		add_republican_tradition = -2
+	}
+	option = {
+		name = eu4r_elec.12.c
+		ai_chance = { factor = 35 }
+		add_dip_power = -20
+		add_republican_tradition = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_count_audit
+			duration = 1460
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.13
+	title = eu4r_elec.13.t
+	desc = eu4r_elec.13.desc
+	picture = WAR_OF_THE_ROSES_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_13 }
+			had_country_flag = { flag = eu4r_cd_elec_13 days = 10950 }
+		}
+		is_at_war = yes
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_13
+		set_country_flag = eu4r_cd_elec_13
+	}
+
+	option = {
+		name = eu4r_elec.13.a
+		ai_chance = { factor = 30 }
+		trigger = {
+			NOT = { stability = 3 }
+		}
+		add_stability = 1
+		add_mil_power = 25
+		add_republican_tradition = -2
+	}
+	option = {
+		name = eu4r_elec.13.b
+		ai_chance = { factor = 45 }
+		add_republican_tradition = 3
+		add_stability = -1
+		add_country_modifier = {
+			name = eu4r_ev_elec_unity_slate
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.13.c
+		ai_chance = { factor = 25 }
+		add_treasury = -25
+		add_republican_tradition = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_count_audit
+			duration = 1460
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.14
+	title = eu4r_elec.14.t
+	desc = eu4r_elec.14.desc
+	picture = LIBERUM_VETO_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_14 }
+			had_country_flag = { flag = eu4r_cd_elec_14 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_14
+		set_country_flag = eu4r_cd_elec_14
+	}
+
+	option = {
+		name = eu4r_elec.14.a
+		ai_chance = { factor = 40 }
+		add_adm_power = -25
+		add_prestige = 5
+		add_country_modifier = {
+			name = eu4r_ev_elec_open_debate
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.14.b
+		ai_chance = { factor = 25 }
+		add_navy_tradition = 2
+	}
+	option = {
+		name = eu4r_elec.14.c
+		ai_chance = { factor = 35 }
+		add_republican_tradition = 2
+		add_dip_power = -15
+		add_country_modifier = {
+			name = eu4r_ev_elec_open_debate
+			duration = 1825
+		}
+	}
+}
+
+country_event = {
+	id = eu4r_elec.15
+	title = eu4r_elec.15.t
+	desc = eu4r_elec.15.desc
+	picture = ANGRY_MOB_eventPicture
+
+	trigger = {
+		government = republic
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_elec_15 }
+			had_country_flag = { flag = eu4r_cd_elec_15 days = 10950 }
+		}
+	}
+	mean_time_to_happen = {
+		months = 600
+	}
+
+	immediate = {
+		clr_country_flag = eu4r_cd_elec_15
+		set_country_flag = eu4r_cd_elec_15
+	}
+
+	option = {
+		name = eu4r_elec.15.a
+		ai_chance = { factor = 40 }
+		trigger = {
+			NOT = { stability = 3 }
+		}
+		add_treasury = -30
+		add_stability = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_unity_slate
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.15.b
+		ai_chance = { factor = 35 }
+		add_adm_power = -25
+		add_republican_tradition = 1
+		add_country_modifier = {
+			name = eu4r_ev_elec_count_audit
+			duration = 1460
+		}
+	}
+	option = {
+		name = eu4r_elec.15.c
+		ai_chance = { factor = 25 }
+		add_stability = -1
+		add_republican_tradition = -1
+	}
+}

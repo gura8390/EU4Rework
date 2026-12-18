@@ -400,7 +400,10 @@ country_event = {
 	desc = promoting_art_events.3.desc
 	picture = ARTWORK_eventPicture
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_promoting_art_events_3 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_promoting_art_events_3 }
+			had_country_flag = { flag = er_cd_promoting_art_events_3 days = 1825 }
+		}
 		has_government_mechanic = persian_influence_mechanic
 		has_country_modifier = promoting_art
 	}
@@ -421,6 +424,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_3
 		set_country_flag = er_cd_promoting_art_events_3
 	}
 	option = {
@@ -442,6 +446,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_3
 		set_country_flag = er_cd_promoting_art_events_3
 	}
 	option = {
@@ -466,6 +471,7 @@ country_event = {
 				years_of_income = 1
 			}
 		}
+		clr_country_flag = er_cd_promoting_art_events_3
 		set_country_flag = er_cd_promoting_art_events_3
 	}
 	after = {
@@ -482,7 +488,10 @@ country_event = {
 	desc = promoting_art_events.4.desc
 	picture = ARTWORK_eventPicture
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_promoting_art_events_4 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_promoting_art_events_4 }
+			had_country_flag = { flag = er_cd_promoting_art_events_4 days = 1825 }
+		}
 		has_government_mechanic = persian_influence_mechanic
 		has_country_modifier = promoting_art
 	}
@@ -500,6 +509,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_4
 		set_country_flag = er_cd_promoting_art_events_4
 	}
 	option = {
@@ -514,6 +524,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_4
 		set_country_flag = er_cd_promoting_art_events_4
 	}
 	option = {
@@ -522,6 +533,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_4
 		set_country_flag = er_cd_promoting_art_events_4
 	}
 	after = {
@@ -538,7 +550,10 @@ country_event = {
 	desc = promoting_art_events.5.desc
 	picture = ARTWORK_eventPicture
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_promoting_art_events_5 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_promoting_art_events_5 }
+			had_country_flag = { flag = er_cd_promoting_art_events_5 days = 1825 }
+		}
 		has_government_mechanic = persian_influence_mechanic
 		has_country_modifier = promoting_art
 	}
@@ -558,6 +573,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_5
 		set_country_flag = er_cd_promoting_art_events_5
 	}
 	option = {
@@ -573,6 +589,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_5
 		set_country_flag = er_cd_promoting_art_events_5
 	}
 	option = {
@@ -587,6 +604,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_5
 		set_country_flag = er_cd_promoting_art_events_5
 	}
 }
@@ -598,7 +616,10 @@ country_event = {
 	desc = promoting_art_events.6.desc
 	picture = ARTWORK_eventPicture
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_promoting_art_events_6 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_promoting_art_events_6 }
+			had_country_flag = { flag = er_cd_promoting_art_events_6 days = 1825 }
+		}
 		has_government_mechanic = persian_influence_mechanic
 		has_country_modifier = promoting_art
 		any_neighbor_country = {
@@ -637,6 +658,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_6
 		set_country_flag = er_cd_promoting_art_events_6
 	}
 	option = {
@@ -652,6 +674,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_6
 		set_country_flag = er_cd_promoting_art_events_6
 	}
 	option = {
@@ -666,6 +689,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_6
 		set_country_flag = er_cd_promoting_art_events_6
 	}
 	option = {
@@ -684,6 +708,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_6
 		set_country_flag = er_cd_promoting_art_events_6
 	}
 	after = {
@@ -700,7 +725,10 @@ country_event = {
 	desc = promoting_art_events.7.desc
 	picture = ARTWORK_eventPicture
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_promoting_art_events_7 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_promoting_art_events_7 }
+			had_country_flag = { flag = er_cd_promoting_art_events_7 days = 1825 }
+		}
 		has_government_mechanic = persian_influence_mechanic
 		has_country_modifier = promoting_art
 	}
@@ -723,6 +751,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_7
 		set_country_flag = er_cd_promoting_art_events_7
 	}
 	option = {
@@ -740,6 +769,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_7
 		set_country_flag = er_cd_promoting_art_events_7
 	}
 	option = {
@@ -752,6 +782,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_promoting_art_events_7
 		set_country_flag = er_cd_promoting_art_events_7
 	}
 	after = {

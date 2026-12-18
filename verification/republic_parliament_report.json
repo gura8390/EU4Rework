@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "error_count": 0,
+  "check_count": 1860,
+  "failed_checks": [],
+  "errors": [],
+  "summary": {
+    "elections_events": [
+      "700",
+      "701"
+    ],
+    "republic_events": [
+      "eu4r_rep.1",
+      "eu4r_rep.2",
+      "eu4r_rep.3",
+      "eu4r_rep.4",
+      "eu4r_rep.5",
+      "eu4r_rep.10",
+      "eu4r_rep.11"
+    ],
+    "republic_modifiers": 8,
+    "parliament_issues": 16,
+    "bribe_entries": 111,
+    "reforms_boosted": 14,
+    "triggered_modifiers": 6,
+    "flavor_events": 40,
+    "flavor_modifiers": 31,
+    "new_loc_keys": 101
+  }
+}

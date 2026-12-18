@@ -14,6 +14,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = PER
 			tag = AQQ
 			tag = QAR
@@ -23,9 +27,13 @@ country_event = {
 		NOT = { is_year = 1525 }
 	}
 	mean_time_to_happen = {
-		months = 24
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_per.1.a
 		add_manpower = 3
@@ -69,7 +77,7 @@ country_event = {
 	option = {
 		name = event_rework_per.1.c
 		add_treasury = 50
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_per_cautious_redoubt
 			duration = -1
@@ -122,7 +130,7 @@ country_event = {
 	option = {
 		name = event_rework_per.2.c
 		add_prestige = 5
-		add_stability = 1
+		add_adm_power = 25
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = -10
@@ -147,6 +155,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = PER
 			tag = AQQ
 			tag = QAR
@@ -157,9 +169,13 @@ country_event = {
 		owns_core_province = 416
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_per.3.a
 		add_treasury = -75
@@ -216,6 +232,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = PER
 			tag = AQQ
 			tag = QAR
@@ -226,9 +246,13 @@ country_event = {
 		owns_core_province = 429
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_per.4.a
 		add_treasury = -125
@@ -326,7 +350,7 @@ country_event = {
 	option = {
 		name = event_rework_per.5.c
 		add_treasury = 50
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_per_guilded_bazaar
 			duration = -1
@@ -347,6 +371,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = PER
 			tag = AQQ
 			tag = QAR
@@ -360,9 +388,13 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_per.6.a
 		add_treasury = 100
@@ -419,6 +451,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = PER
 			tag = AQQ
 			tag = QAR
@@ -428,9 +464,13 @@ country_event = {
 		NOT = { is_year = 1660 }
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_per.7.a
 		add_treasury = -100
@@ -464,7 +504,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_per.7.c
-		add_stability = 1
+		add_navy_tradition = 2
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 15
@@ -489,6 +529,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = PER
 			tag = AQQ
 			tag = QAR
@@ -499,9 +543,13 @@ country_event = {
 		owns_core_province = 429
 	}
 	mean_time_to_happen = {
-		months = 54
+		months = 135
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_per.8.a
 		add_treasury = -75
@@ -518,7 +566,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_per.8.b
-		add_stability = 1
+		add_army_tradition = 2
 		add_estate_loyalty = {
 			estate = estate_burghers
 			loyalty = 5
@@ -558,6 +606,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = PER
 			tag = AQQ
 			tag = QAR
@@ -567,12 +619,16 @@ country_event = {
 		NOT = { is_year = 1712 }
 	}
 	mean_time_to_happen = {
-		months = 54
+		months = 135
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_per.9.a
-		add_stability = 1
+		add_navy_tradition = 2
 		add_estate_loyalty = {
 			estate = estate_church
 			loyalty = 15
@@ -604,7 +660,7 @@ country_event = {
 	option = {
 		name = event_rework_per.9.c
 		add_adm_power = 50
-		add_stability = 1
+		add_mil_power = 25
 		add_estate_loyalty = {
 			estate = estate_church
 			loyalty = 5
@@ -629,6 +685,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = PER
 			tag = AQQ
 			tag = QAR
@@ -638,9 +698,13 @@ country_event = {
 		NOT = { is_year = 1770 }
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_per.10.a
 		add_treasury = -100
@@ -677,7 +741,7 @@ country_event = {
 	option = {
 		name = event_rework_per.10.c
 		add_treasury = 100
-		add_stability = 1
+		add_adm_power = 25
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 10
@@ -764,6 +828,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = PER
 			tag = AQQ
 			tag = QAR
@@ -774,9 +842,13 @@ country_event = {
 		owns_core_province = 428
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_per.12.a
 		add_treasury = -100
@@ -813,7 +885,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_per.12.c
-		add_stability = 1
+		add_dip_power = 25
 		add_estate_loyalty = {
 			estate = estate_church
 			loyalty = 10

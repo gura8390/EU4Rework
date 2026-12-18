@@ -15,6 +15,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -23,9 +27,13 @@ country_event = {
 		owns_core_province = 219
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.1.a
 		add_treasury = -100
@@ -40,7 +48,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_cas.1.b
-		add_stability = 1
+		add_manpower = 2
 		add_estate_loyalty = {
 			estate = estate_church
 			loyalty = 10
@@ -73,6 +81,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -81,9 +93,13 @@ country_event = {
 		owns_core_province = 224
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.2.a
 		add_treasury = 200
@@ -185,6 +201,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -193,9 +213,13 @@ country_event = {
 		owns_core_province = 217
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.4.a
 		add_treasury = -150
@@ -224,7 +248,7 @@ country_event = {
 	option = {
 		name = event_rework_cas.4.c
 		add_treasury = 100
-		add_stability = 1
+		add_adm_power = 25
 		ai_chance = {
 			factor = 25
 		}
@@ -241,6 +265,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -249,9 +277,13 @@ country_event = {
 		owns_core_province = 219
 	}
 	mean_time_to_happen = {
-		months = 84
+		months = 210
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.5.a
 		add_adm_power = 50
@@ -266,7 +298,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_cas.5.b
-		add_stability = 1
+		add_army_tradition = 2
 		add_estate_loyalty = {
 			estate = estate_church
 			loyalty = 10
@@ -299,6 +331,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -307,9 +343,13 @@ country_event = {
 		owns_core_province = 224
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.6.a
 		add_treasury = 100
@@ -377,6 +417,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_cas.7.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -100
 		add_stability = 1
 		add_country_modifier = {
@@ -408,6 +451,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -416,12 +463,16 @@ country_event = {
 		owns_core_province = 217
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.8.a
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_cas_censorship
 			duration = -1
@@ -466,6 +517,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -473,9 +528,13 @@ country_event = {
 		owns_core_province = 224
 	}
 	mean_time_to_happen = {
-		months = 84
+		months = 210
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.9.a
 		add_treasury = -150
@@ -523,6 +582,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -530,9 +593,13 @@ country_event = {
 		owns_core_province = 217
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.10.a
 		add_absolutism = 5
@@ -548,7 +615,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_cas.10.b
-		add_stability = 1
+		add_manpower = 2
 		add_treasury = 100
 		add_country_modifier = {
 			name = er_cas_fiscal_pact
@@ -560,7 +627,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_cas.10.c
-		add_stability = 1
+		add_mil_power = 25
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 5
@@ -585,6 +652,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -592,9 +663,13 @@ country_event = {
 		owns_core_province = 217
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.11.a
 		add_treasury = 100
@@ -621,6 +696,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_cas.11.c
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_prestige = -5
 		ai_chance = {
@@ -639,6 +717,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = CAS
 			tag = SPA
 		}
@@ -646,9 +728,13 @@ country_event = {
 		owns_core_province = 224
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_cas.12.a
 		add_treasury = 200
@@ -664,7 +750,7 @@ country_event = {
 	option = {
 		name = event_rework_cas.12.b
 		add_treasury = 100
-		add_stability = 1
+		add_manpower = 2
 		ai_chance = {
 			factor = 30
 		}

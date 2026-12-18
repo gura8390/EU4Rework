@@ -1,0 +1,198 @@
+# EU4 Rework - 支柱四：无议会旧制度的时代宪政压力系统
+# 六档互斥递进 triggered_modifiers：
+#   - 宗教改革时代预警
+#   - 专制主义时代压力（并覆盖非欧洲在启蒙诞生后、本土尚未传入启蒙的过渡状态）
+#   - 启蒙运动旧制度宪政危机：欧洲立即 100% 满值；非欧洲按启蒙省份发展占比 25/50/75/100% 分档
+# 开议会（has_parliament = yes）或转型共和制（government = republic）瞬间解除；
+# 共和制在 potential 与 trigger 中双重豁免，原始国/部落/土著豁免。
+# 地理大发现时代（1444-1530）不匹配任何一档，无任何惩罚。
+
+eu4r_no_parl_reformation = {
+	potential = {
+		is_primitive = no
+		NOT = { government = tribal }
+		NOT = { government = native }
+		NOT = { government = republic }
+	}
+
+	trigger = {
+		has_parliament = no
+		NOT = { government = republic }
+		current_age = age_of_reformation
+		NOT = { is_institution_enabled = enlightenment }
+	}
+
+	reform_progress_growth = -0.05
+	global_institution_spread = -0.05
+}
+
+eu4r_no_parl_absolutism = {
+	potential = {
+		is_primitive = no
+		NOT = { government = tribal }
+		NOT = { government = native }
+		NOT = { government = republic }
+	}
+
+	trigger = {
+		has_parliament = no
+		NOT = { government = republic }
+		OR = {
+			AND = {
+				current_age = age_of_absolutism
+				NOT = { is_institution_enabled = enlightenment }
+			}
+			AND = {
+				NOT = { capital_scope = { continent = europe } }
+				is_institution_enabled = enlightenment
+				NOT = { has_institution = enlightenment }
+				NOT = { any_owned_province = { enlightenment = 100 } }
+			}
+		}
+	}
+
+	global_unrest = 1.5
+	stability_cost_modifier = 0.20
+	technology_cost = 0.05
+	global_institution_spread = -0.15
+	yearly_corruption = 0.05
+}
+
+eu4r_no_parl_enlightenment_25 = {
+	potential = {
+		is_primitive = no
+		NOT = { government = tribal }
+		NOT = { government = native }
+		NOT = { government = republic }
+	}
+
+	trigger = {
+		has_parliament = no
+		NOT = { government = republic }
+		is_institution_enabled = enlightenment
+		NOT = { capital_scope = { continent = europe } }
+		NOT = { has_institution = enlightenment }
+		any_owned_province = { enlightenment = 100 }
+		NOT = {
+			check_variable = {
+				which = eu4r_enlightenment_dev_ratio
+				value = 0.25
+			}
+		}
+	}
+
+	global_unrest = 0.75
+	stability_cost_modifier = 0.09
+	technology_cost = 0.03
+	idea_cost = 0.025
+	global_institution_spread = -0.06
+	yearly_corruption = 0.025
+	all_estate_loyalty_equilibrium = -0.0125
+}
+
+eu4r_no_parl_enlightenment_50 = {
+	potential = {
+		is_primitive = no
+		NOT = { government = tribal }
+		NOT = { government = native }
+		NOT = { government = republic }
+	}
+
+	trigger = {
+		has_parliament = no
+		NOT = { government = republic }
+		is_institution_enabled = enlightenment
+		NOT = { capital_scope = { continent = europe } }
+		NOT = { has_institution = enlightenment }
+		any_owned_province = { enlightenment = 100 }
+		check_variable = {
+			which = eu4r_enlightenment_dev_ratio
+			value = 0.25
+		}
+		NOT = {
+			check_variable = {
+				which = eu4r_enlightenment_dev_ratio
+				value = 0.50
+			}
+		}
+	}
+
+	global_unrest = 1.5
+	stability_cost_modifier = 0.175
+	technology_cost = 0.06
+	idea_cost = 0.05
+	global_institution_spread = -0.125
+	yearly_corruption = 0.05
+	all_estate_loyalty_equilibrium = -0.025
+}
+
+eu4r_no_parl_enlightenment_75 = {
+	potential = {
+		is_primitive = no
+		NOT = { government = tribal }
+		NOT = { government = native }
+		NOT = { government = republic }
+	}
+
+	trigger = {
+		has_parliament = no
+		NOT = { government = republic }
+		is_institution_enabled = enlightenment
+		NOT = { capital_scope = { continent = europe } }
+		NOT = { has_institution = enlightenment }
+		any_owned_province = { enlightenment = 100 }
+		check_variable = {
+			which = eu4r_enlightenment_dev_ratio
+			value = 0.50
+		}
+		NOT = {
+			check_variable = {
+				which = eu4r_enlightenment_dev_ratio
+				value = 0.75
+			}
+		}
+	}
+
+	global_unrest = 2.25
+	stability_cost_modifier = 0.26
+	technology_cost = 0.09
+	idea_cost = 0.075
+	global_institution_spread = -0.19
+	yearly_corruption = 0.075
+	all_estate_loyalty_equilibrium = -0.0375
+}
+
+eu4r_no_parl_enlightenment_full = {
+	potential = {
+		is_primitive = no
+		NOT = { government = tribal }
+		NOT = { government = native }
+		NOT = { government = republic }
+	}
+
+	trigger = {
+		has_parliament = no
+		NOT = { government = republic }
+		is_institution_enabled = enlightenment
+		OR = {
+			capital_scope = { continent = europe }
+			has_institution = enlightenment
+			AND = {
+				NOT = { capital_scope = { continent = europe } }
+				any_owned_province = { enlightenment = 100 }
+				check_variable = {
+					which = eu4r_enlightenment_dev_ratio
+					value = 0.75
+				}
+			}
+		}
+	}
+
+	global_unrest = 3.0
+	stability_cost_modifier = 0.35
+	technology_cost = 0.12
+	idea_cost = 0.10
+	global_institution_spread = -0.25
+	yearly_corruption = 0.10
+	all_estate_loyalty_equilibrium = -0.05
+}

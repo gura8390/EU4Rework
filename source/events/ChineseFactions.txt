@@ -2771,7 +2771,10 @@ country_event = {
 	picture = ANGRY_MOB_eventPicture
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_china_events_47 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_china_events_47 }
+			had_country_flag = { flag = er_cd_china_events_47 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = the_mandate_of_heaven_lost
 			has_country_modifier = lost_mandate_of_heaven
@@ -2795,6 +2798,7 @@ country_event = {
 			name = "chi_military_protecting_traders"
 			duration = 3650
 		}
+		clr_country_flag = er_cd_china_events_47
 		set_country_flag = er_cd_china_events_47
 	}
 	
@@ -2804,6 +2808,7 @@ country_event = {
 			name = "chi_no_law_and_order"
 			duration = 3650
 		}
+		clr_country_flag = er_cd_china_events_47
 		set_country_flag = er_cd_china_events_47
 	}
 }
@@ -2965,7 +2970,10 @@ country_event = {
 	picture = BAD_WITH_MONARCH_eventPicture
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_china_events_51 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_china_events_51 }
+			had_country_flag = { flag = er_cd_china_events_51 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = the_mandate_of_heaven_lost
 			has_country_modifier = lost_mandate_of_heaven
@@ -3002,6 +3010,7 @@ country_event = {
 			}
 			add_liberty_desire = 20
 		}
+		clr_country_flag = er_cd_china_events_51
 		set_country_flag = er_cd_china_events_51
 	}
 }
@@ -3133,7 +3142,10 @@ country_event = {
 	picture = NEW_HEIR_eventPicture
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_china_events_54 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_china_events_54 }
+			had_country_flag = { flag = er_cd_china_events_54 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = the_mandate_of_heaven_lost
 			has_country_modifier = lost_mandate_of_heaven
@@ -3164,6 +3176,7 @@ country_event = {
 			max_random_mil = 4
 		}
 		add_stability = -1
+		clr_country_flag = er_cd_china_events_54
 		set_country_flag = er_cd_china_events_54
 	}
 }
@@ -3381,7 +3394,10 @@ country_event = {
 	picture = BAD_WITH_MONARCH_eventPicture
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_china_events_57 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_china_events_57 }
+			had_country_flag = { flag = er_cd_china_events_57 days = 3650 }
+		}
 		OR = {
 			has_country_modifier = the_mandate_of_heaven_lost
 			has_country_modifier = lost_mandate_of_heaven
@@ -3528,6 +3544,7 @@ country_event = {
 				clr_province_flag = low_mandate_separatism_3
 			}
 		}
+		clr_country_flag = er_cd_china_events_57
 		set_country_flag = er_cd_china_events_57
 	}
 }
@@ -3540,7 +3557,10 @@ country_event = {
 	picture = ADVISOR_eventPicture
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_china_events_58 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_china_events_58 }
+			had_country_flag = { flag = er_cd_china_events_58 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = the_mandate_of_heaven_lost
 			has_country_modifier = lost_mandate_of_heaven
@@ -3570,6 +3590,7 @@ country_event = {
 			}
 			add_legitimacy = -15
 		}
+		clr_country_flag = er_cd_china_events_58
 		set_country_flag = er_cd_china_events_58
 	}
 	
@@ -3585,6 +3606,7 @@ country_event = {
 			}
 			add_stability = -1
 		}
+		clr_country_flag = er_cd_china_events_58
 		set_country_flag = er_cd_china_events_58
 	}
 }
@@ -3639,7 +3661,10 @@ country_event = {
 	picture = BAD_WITH_MONARCH_eventPicture
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_china_events_60 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_china_events_60 }
+			had_country_flag = { flag = er_cd_china_events_60 days = 2920 }
+		}
 		NOT = { has_country_modifier = chi_false_edicts_modifier }
 		OR = {
 			has_country_modifier = the_mandate_of_heaven_lost
@@ -3664,6 +3689,7 @@ country_event = {
 			name = chi_false_edicts_modifier
 			duration = 3650
 		}
+		clr_country_flag = er_cd_china_events_60
 		set_country_flag = er_cd_china_events_60
 	}
 	
@@ -3679,6 +3705,7 @@ country_event = {
 			}
 			add_legitimacy = -10
 		}
+		clr_country_flag = er_cd_china_events_60
 		set_country_flag = er_cd_china_events_60
 	}
 }

@@ -15,6 +15,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = TIM
 			tag = MUG
 		}
@@ -23,9 +27,13 @@ country_event = {
 		owns_core_province = 454
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tim.1.a
 		add_treasury = -100
@@ -125,6 +133,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = TIM
 			tag = MUG
 		}
@@ -133,9 +145,13 @@ country_event = {
 		owns_core_province = 446
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tim.3.a
 		add_prestige = 10
@@ -162,7 +178,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tim.3.c
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_tim_orthodox_clerics
 			duration = -1
@@ -183,6 +199,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = TIM
 			tag = MUG
 		}
@@ -190,9 +210,13 @@ country_event = {
 		NOT = { is_year = 1565 }
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tim.4.a
 		add_mil_power = 50
@@ -290,6 +314,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = TIM
 			tag = MUG
 		}
@@ -297,11 +325,18 @@ country_event = {
 		NOT = { is_year = 1605 }
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tim.6.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_country_modifier = {
 			name = er_tim_sulh_i_kul
@@ -345,6 +380,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = TIM
 			tag = MUG
 		}
@@ -352,9 +391,13 @@ country_event = {
 		NOT = { is_year = 1680 }
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tim.7.a
 		add_treasury = -100
@@ -400,6 +443,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = TIM
 			tag = MUG
 		}
@@ -407,9 +454,13 @@ country_event = {
 		NOT = { is_year = 1650 }
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tim.8.a
 		add_adm_power = 50
@@ -434,7 +485,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tim.8.c
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_tim_hereditary_ranks
 			duration = -1
@@ -455,6 +506,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = TIM
 			tag = MUG
 		}
@@ -462,9 +517,13 @@ country_event = {
 		NOT = { is_year = 1660 }
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tim.9.a
 		add_treasury = -150
@@ -511,6 +570,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = TIM
 			tag = MUG
 		}
@@ -518,9 +581,13 @@ country_event = {
 		NOT = { is_year = 1760 }
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tim.10.a
 		add_mil_power = 50
@@ -598,7 +665,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tim.11.c
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_tim_tax_relief
 			duration = -1
@@ -619,6 +686,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = TIM
 			tag = MUG
 		}
@@ -626,9 +697,13 @@ country_event = {
 		NOT = { is_year = 1810 }
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tim.12.a
 		add_treasury = -100
@@ -655,7 +730,7 @@ country_event = {
 	option = {
 		name = event_rework_tim.12.c
 		add_mil_power = 50
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_tim_cavalry_tradition
 			duration = -1

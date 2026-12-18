@@ -1,0 +1,2034 @@
+{
+  "passed": true,
+  "error_count": 0,
+  "files_scanned": 225,
+  "cooldown_flags": 253,
+  "inverted_triggers": 0,
+  "flags": {
+    "er_cd_china_events_47": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_china_events_51": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_china_events_54": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_china_events_57": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_china_events_58": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_china_events_60": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_corruption_event_1": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_corruption_event_11": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_corruption_event_12": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_corruption_event_13": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_corruption_event_14": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_corruption_event_15": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_estate_privileges_and_agendas_events_4": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_estate_privileges_and_agendas_events_5": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_flavor_gbr_103": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_flavor_gbr_104": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_flavor_gbr_105": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_flavor_gbr_106": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_flavor_gbr_107": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_flavor_gbr_108": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_flavor_gbr_109": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_flavor_gbr_110": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_flavor_gbr_111": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_cd_kalmar_union_events_7": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_kalmar_union_events_8": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "er_cd_promoting_art_events_3": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 3,
+      "clear_count": 3,
+      "missing_clear": []
+    },
+    "er_cd_promoting_art_events_4": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 3,
+      "clear_count": 3,
+      "missing_clear": []
+    },
+    "er_cd_promoting_art_events_5": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 3,
+      "clear_count": 3,
+      "missing_clear": []
+    },
+    "er_cd_promoting_art_events_6": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 4,
+      "clear_count": 4,
+      "missing_clear": []
+    },
+    "er_cd_promoting_art_events_7": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 3,
+      "clear_count": 3,
+      "missing_clear": []
+    },
+    "er_custom_mtth_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 496,
+      "clear_count": 496,
+      "missing_clear": []
+    },
+    "er_rea_10_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_11_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_12_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_13_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_14_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_15_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_16_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_17_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_18_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_19_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_1_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_20_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_21_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_22_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_23_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_24_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_25_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_26_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_27_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_28_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_29_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_2_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_30_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_31_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_32_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_33_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_34_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_35_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_36_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_37_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_38_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_39_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_3_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_40_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_4_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_5_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_6_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_7_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_8_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rea_9_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_10_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_11_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_12_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_13_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_14_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_15_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_16_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_17_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_18_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_19_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_1_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_20_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_21_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_22_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_23_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_24_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_25_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_26_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_27_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_28_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_29_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_2_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_30_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_31_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_32_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_33_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_34_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_35_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_36_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_37_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_38_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_39_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_3_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_40_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_4_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_5_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_6_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_7_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_8_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_reu_9_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_10_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_11_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_12_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_13_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_14_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_15_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_16_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_17_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_18_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_19_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_1_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_20_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_21_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_22_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_23_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_24_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_25_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_26_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_27_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_28_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_29_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_2_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_30_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_31_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_32_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_33_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_34_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_35_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_36_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_37_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_38_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_39_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_3_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_40_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_4_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_5_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_6_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_7_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_8_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_rgl_9_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_10_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_11_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_12_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_13_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_14_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_15_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_16_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_17_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_18_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_19_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_1_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_20_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_21_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_22_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_23_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_24_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_25_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_26_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_27_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_28_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_29_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_2_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_30_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_31_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_32_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_33_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_34_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_35_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_36_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_37_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_38_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_39_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_3_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_40_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_4_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_5_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_6_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_7_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_8_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "er_ris_9_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_corruption_event_10": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "eu4r_cd_corruption_event_2": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_corruption_event_3": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_corruption_event_4": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_corruption_event_5": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_corruption_event_6": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "eu4r_cd_corruption_event_7": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 3,
+      "clear_count": 3,
+      "missing_clear": []
+    },
+    "eu4r_cd_corruption_event_8": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 3,
+      "clear_count": 3,
+      "missing_clear": []
+    },
+    "eu4r_cd_corruption_event_9": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_1": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_10": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_11": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_12": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_13": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_14": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_15": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_2": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_3": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_4": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_5": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_6": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_7": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_8": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_elec_9": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_estate_regency_events_2": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 3,
+      "clear_count": 3,
+      "missing_clear": []
+    },
+    "eu4r_cd_estate_regency_events_3": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "eu4r_cd_estate_regency_events_4": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_estate_regency_events_5": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_estate_regency_events_6": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_estate_regency_events_7": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_estate_regency_events_9": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_1": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_10": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_11": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_12": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_13": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_14": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_15": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_2": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_3": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_4": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_5": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_6": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_7": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_8": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_parl_9": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_2": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_3": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_4": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_5": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 2,
+      "clear_count": 2,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_1": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_10": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_2": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_3": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_4": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_5": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_6": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_7": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_8": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_cd_rep_ev_9": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_curia_treasury_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    },
+    "eu4r_rep_wartime_cd": {
+      "or_trigger": true,
+      "not_has_trigger": true,
+      "had_flag_trigger": true,
+      "set_count": 1,
+      "clear_count": 1,
+      "missing_clear": []
+    }
+  },
+  "errors": []
+}

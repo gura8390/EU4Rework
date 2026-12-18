@@ -13,15 +13,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POR
 		is_year = 1444
 		NOT = { is_year = 1480 }
 		owns_core_province = 227
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_por.1.a
 		add_treasury = -100
@@ -120,15 +128,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POR
 		is_year = 1500
 		NOT = { is_year = 1560 }
 		owns_core_province = 227
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_por.3.a
 		add_treasury = 150
@@ -174,15 +190,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POR
 		is_year = 1530
 		NOT = { is_year = 1600 }
 		owns_core_province = 227
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_por.4.a
 		add_treasury = -150
@@ -282,15 +306,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POR
 		is_year = 1540
 		NOT = { is_year = 1610 }
 		owns_core_province = 231
 	}
 	mean_time_to_happen = {
-		months = 84
+		months = 210
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_por.6.a
 		add_treasury = 100
@@ -337,14 +369,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POR
 		is_year = 1620
 		owns_core_province = 228
 	}
 	mean_time_to_happen = {
-		months = 84
+		months = 210
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_por.7.a
 		add_treasury = 100
@@ -391,14 +431,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POR
 		is_year = 1695
 		owns_core_province = 227
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_por.8.a
 		add_treasury = 200
@@ -444,15 +492,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POR
 		is_year = 1706
 		NOT = { is_year = 1770 }
 		owns_core_province = 227
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_por.9.a
 		add_treasury = -200
@@ -499,14 +555,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POR
 		is_year = 1755
 		owns_core_province = 227
 	}
 	mean_time_to_happen = {
-		months = 6
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_por.10.a
 		add_treasury = -150
@@ -525,6 +589,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_por.10.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_country_modifier = {
 			name = er_por_church_relief
@@ -586,7 +653,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_por.11.c
-		add_stability = 1
+		add_treasury = 25
 		add_country_modifier = {
 			name = er_por_anti_speculation
 			duration = -1
@@ -606,14 +673,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POR
 		is_year = 1807
 		owns_core_province = 227
 	}
 	mean_time_to_happen = {
-		months = 12
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_por.12.a
 		add_treasury = 200
@@ -628,7 +703,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_por.12.b
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_por_rio_court
 			duration = -1

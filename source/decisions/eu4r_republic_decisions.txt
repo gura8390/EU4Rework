@@ -1,0 +1,65 @@
+# EU4 Rework - 共和制与议会系统决议（支柱一 / 支柱二）
+# 1. eu4r_rep_cabinet_counsel：元老院专家委员会 / 内阁辅政（每届执政官限用一次）
+# 2. eu4r_rep_wartime_powers：战时特别全权法案（10 年冷却，战后触发还政事件链）
+
+country_decisions = {
+
+	# 元老院专家委员会 / 内阁辅政：费用与定向强化在事件 eu4r_rep.1 中结算，
+	# 选择“暂不召开”不会消耗资源，也不会标记本届已使用。
+	eu4r_rep_cabinet_counsel = {
+		potential = {
+			government = republic
+			NOT = { has_ruler_flag = eu4r_rep_cabinet_used }
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			custom_tooltip = eu4r_rep_cabinet_counsel_tt
+			hidden_effect = {
+				country_event = {
+					id = eu4r_rep.1
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 20
+		}
+		ai_importance = 40
+	}
+
+	# 战时特别全权法案：仅在共和制、设有议会且处于战争时可用，10 年冷却。
+	eu4r_rep_wartime_powers = {
+		potential = {
+			government = republic
+			has_parliament = yes
+			is_at_war = yes
+			NOT = { has_country_flag = eu4r_rep_has_wartime_powers }
+			OR = {
+				NOT = { has_country_flag = eu4r_rep_wartime_cd }
+				had_country_flag = { flag = eu4r_rep_wartime_cd days = 3650 }
+			}
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			custom_tooltip = eu4r_rep_wartime_powers_tt
+			hidden_effect = {
+				clr_country_flag = eu4r_rep_wartime_cd
+				set_country_flag = eu4r_rep_wartime_cd
+				country_event = {
+					id = eu4r_rep.10
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 30
+			modifier = {
+				factor = 2
+				war_exhaustion = 5
+			}
+		}
+		ai_importance = 60
+	}
+}

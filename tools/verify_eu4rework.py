@@ -139,7 +139,8 @@ check(bool(on_md) and re.search(r"tag\s*=\s*PAP\b", on_md) is not None and "eu4r
       "papacy_on_monarch_death_hook", "on_monarch_death must trigger eu4r_papacy.1 only for tag = PAP")
 
 # required events and option counts
-required_events = ["eu4r_papacy.1", "eu4r_papacy.2", "eu4r_papacy.10", "eu4r_papacy.11", "eu4r_papacy.20", "eu4r_papacy.21"]
+required_events = ["eu4r_papacy.1", "eu4r_papacy.2", "eu4r_papacy.10", "eu4r_papacy.11", "eu4r_papacy.20", "eu4r_papacy.21",
+                   "eu4r_papacy.30", "eu4r_papacy.31", "eu4r_papacy.32", "eu4r_papacy.33", "eu4r_papacy.90"]
 event_ids = set(re.findall(r"(?m)^\s*id\s*=\s*(eu4r_papacy\.\d+)\b", pap_events_text))
 check(set(required_events) <= event_ids, "papacy_event_ids_present", f"missing={sorted(set(required_events)-event_ids)}")
 
@@ -174,17 +175,20 @@ for eid in ["eu4r_papacy.20"]:
         op = pap_events_text.find("{", st)
         ev20_block = pap_events_text[op + 1:lib.match_brace(pap_events_text, op)]
 check(len(re.findall(r"(?m)^\s*option\s*=\s*\{", ev20_block)) == 5, "papacy_treasury_event_5_options", "expected 4 choices + 1 fallback")
+# The option mechanics live in the shared scripted effects, called by both
+# the event panel and the Harmony UI's hidden events (eu4r_papacy.30..33).
+pap_treasury_text = ev20_block + "\n" + pap_eff_text
 for token in ["curia_treasury_size = 500", "curia_treasury_size = 400", "curia_treasury_size = 300",
               "add_curia_treasury = -500", "add_curia_treasury = -400", "add_curia_treasury = -300",
               "add_papal_influence = 25", "add_treasury = 500", "add_corruption = 1.5",
               "add_reform_desire = 0.025", "random = {", "chance = 35", "cb_insult",
               "eu4r_crusade_fervor", "eu4r_papal_crusade_patron", "add_aggressive_expansion"]:
-    check(token in ev20_block, "papacy_treasury_contains:" + token, "missing in eu4r_papacy.20")
+    check(token in pap_treasury_text, "papacy_treasury_contains:" + token, "missing in eu4r_papacy.20 / shared effects")
 check("land_morale = 0.10" in pap_mod_text and "diplomatic_reputation = 1" in pap_mod_text,
       "papacy_treasury_modifier_values", "crusade fervor patrol morale / patron diplo rep")
-check("add_building = temple" in ev20_block and "add_building = cathedral" in ev20_block and "add_base_tax = 1" in ev20_block,
+check("add_building = temple" in pap_treasury_text and "add_building = cathedral" in pap_treasury_text and "add_base_tax = 1" in pap_treasury_text,
       "papacy_treasury_cathedral_mechanics", "temple->cathedral->base tax fallback")
-check("eu4r_papal_cathedral_province" in ev20_block and "eu4r_papal_cathedral_patron" in ev20_block,
+check("eu4r_papal_cathedral_province" in pap_treasury_text and "eu4r_papal_cathedral_patron" in pap_treasury_text,
       "papacy_treasury_cathedral_modifiers", "")
 
 # decisions
@@ -200,7 +204,8 @@ check(re.search(r"ai_will_do\s*=\s*\{\s*factor\s*=\s*0\b", chk_dec) is not None,
 seize_dec = find_block_after(dec_body, r"eu4r_seize_papal_regency\s*=\s*\{")
 for token in ["religion = catholic", "NOT = { tag = PAP }", "NOT = { has_country_flag = actual_papal_controller }",
               "is_at_war = yes", "118 = {", "controlled_by = ROOT", "eu4r_usurped_papacy_opinion",
-              "years = 20", "value = 35", "apply_calc = no", "eu4r_actual_papal_controller_mod", "eu4r_papacy.11"]:
+              "years = 20", "value = 35", "apply_calc = no", "eu4r_actual_papal_controller_mod",
+              "eu4r_has_actual_controller", "eu4r_papacy.11"]:
     check(token in seize_dec, "papacy_seize_contains:" + token, "")
 treasury_dec = find_block_after(dec_body, r"eu4r_manage_curia_treasury\s*=\s*\{")
 for token in ["has_country_flag = actual_papal_controller", "eu4r_curia_treasury_cd", "days = 1095", "eu4r_papacy.20"]:
@@ -209,7 +214,9 @@ for token in ["has_country_flag = actual_papal_controller", "eu4r_curia_treasury
 # scripted effects
 effect_names = set(re.findall(r"(?m)^([A-Za-z0-9_]+)\s*=\s*\{", pap_eff_text))
 for name in ["eu4r_calc_papal_score", "eu4r_refresh_curia_scores_effect", "eu4r_assign_actual_controller_effect",
-             "eu4r_hold_papal_conclave_effect", "eu4r_pick_cathedral_province_effect", "eu4r_crusade_calc_opinion_effect"]:
+             "eu4r_hold_papal_conclave_effect", "eu4r_pick_cathedral_province_effect", "eu4r_crusade_calc_opinion_effect",
+             "eu4r_curia_mark_treasury_used_effect", "eu4r_curia_fund_crusade_effect",
+             "eu4r_curia_build_cathedral_effect", "eu4r_curia_send_envoy_effect", "eu4r_curia_embezzle_effect"]:
     check(name in effect_names, "papacy_effect_present:" + name, "")
 calc_eff = find_block_after(pap_eff_text, r"eu4r_calc_papal_score\s*=\s*\{")
 calc_tokens = ["trigger_value:num_of_cardinals", "which = eu4r_score_cardinals", "value = 15",
@@ -220,11 +227,26 @@ calc_tokens = ["trigger_value:num_of_cardinals", "which = eu4r_score_cardinals",
                "which = eu4r_score_hre_ally", "value = 15", "eu4r_opinion_positive_step",
                "eu4r_opinion_negative_step",
                "trigger_value:diplomatic_reputation", "religious_unity = 0.9", "value = 10",
-               "which = eu4r_score_diplo_piety", "which = eu4r_papal_score_total"]
+               "which = eu4r_score_diplo_piety", "which = eu4r_papal_score_total",
+               "tag = ITA"]
 for token in calc_tokens:
     check(token in calc_eff, "papacy_calc_score_contains:" + token, "")
+check(
+    re.search(r"NOT\s*=\s*\{\s*capital_scope\s*=\s*\{\s*region\s*=\s*italy_region", calc_eff) is not None,
+    "papacy_italy_bonus_excludes_italian_capitals",
+    "",
+)
 check("reverse_has_opinion" in pap_eff_text and "eu4r_opinion_negative_step" in pap_eff_text,
       "papacy_calc_score_opinion_ladder", "")
+refresh_eff = find_block_after(pap_eff_text, r"eu4r_refresh_curia_scores_effect\s*=\s*\{")
+assign_eff = find_block_after(pap_eff_text, r"eu4r_assign_actual_controller_effect\s*=\s*\{")
+check("NOT = { has_global_flag = eu4r_has_actual_controller }" in refresh_eff
+      and "set_global_flag = eu4r_has_actual_controller" in assign_eff
+      and "clr_global_flag = eu4r_has_actual_controller" in assign_eff,
+      "papacy_curia_controller_global_flag", "controller assignment avoids any_country")
+for token in ["PAP = { total_development = 201 }", "total_development = PREV",
+              "NOT = { PAP = { total_development = 201 } }", "total_development = 201"]:
+    check(token in refresh_eff, "papacy_election_dev_filter_contains:" + token, "")
 check("eu4r_hold_papal_conclave_effect" in pap_on_text or True, "papacy_conclave_effect_link", "")
 conclave_eff = find_block_after(pap_eff_text, r"eu4r_hold_papal_conclave_effect\s*=\s*\{")
 for token in ["eu4r_refresh_curia_scores_effect", "eu4r_assign_actual_controller_effect",
@@ -237,6 +259,78 @@ if m:
     op = pap_events_text.find("{", st)
     ev1_block = pap_events_text[op + 1:lib.match_brace(pap_events_text, op)]
 check("eu4r_hold_papal_conclave_effect = yes" in ev1_block, "papacy_event1_calls_conclave", "")
+
+# Harmony native Curia panel (eu4-harmony extension)
+for eff_name in ["eu4r_curia_fund_crusade_effect", "eu4r_curia_build_cathedral_effect",
+                 "eu4r_curia_send_envoy_effect", "eu4r_curia_embezzle_effect"]:
+    check(eff_name + " = yes" in ev20_block, "papacy_treasury_event_shared_effect:" + eff_name, "")
+
+
+def _pap_event_block(eid: str) -> str:
+    hit = re.search(r"(?m)^\s*id\s*=\s*" + re.escape(eid) + r"\b", pap_events_text)
+    if not hit:
+        return ""
+    start = pap_events_text.rfind("country_event", 0, hit.start())
+    brace = pap_events_text.find("{", start)
+    return pap_events_text[brace + 1:lib.match_brace(pap_events_text, brace)]
+
+
+for eid, cost, eff_name in [("eu4r_papacy.30", 500, "eu4r_curia_fund_crusade_effect"),
+                            ("eu4r_papacy.31", 400, "eu4r_curia_build_cathedral_effect"),
+                            ("eu4r_papacy.32", 300, "eu4r_curia_send_envoy_effect"),
+                            ("eu4r_papacy.33", 500, "eu4r_curia_embezzle_effect")]:
+    blk = _pap_event_block(eid)
+    for token in ["hidden = yes", "is_triggered_only = yes", "has_country_flag = actual_papal_controller",
+                  "days = 1095", f"curia_treasury_size = {cost}",
+                  "eu4r_curia_mark_treasury_used_effect = yes", eff_name + " = yes"]:
+        check(token in blk, f"papacy_ui_treasury_event:{eid}:{token}", "")
+refresh_ui_blk = _pap_event_block("eu4r_papacy.90")
+for token in ["hidden = yes", "eu4r_refresh_curia_scores_effect = yes", "eu4r_ui_identify_curia_holders_effect = yes",
+              "eu4r_ui_treasury_tier", "eu4r_ui_refresh_serial"]:
+    check(token in refresh_ui_blk, "papacy_ui_refresh_event:" + token, "")
+ev10_ui_blk = _pap_event_block("eu4r_papacy.10")
+check("which = eu4r_papal_leader_score which = PREV" in ev10_ui_blk
+      and "set_variable = { which = eu4r_papal_leader_score which = eu4r_papal_score_total }" in pap_eff_text,
+      "papacy_leader_score_display", "event .10 reads the winner's own copy")
+check("set_country_flag = eu4r_curia_candidate" in refresh_eff and "clr_country_flag = eu4r_curia_candidate" in refresh_eff,
+      "papacy_curia_candidate_flag", "")
+
+harmony_dir = SRC / "eu4-harmony"
+harmony_ui_files = [
+    "manifest.toml",
+    "lua/main.lua",
+    "lua/tags.lua",
+    "localisation/eu4r_curia_ui_l_english.yml",
+    "localisation/eu4r_curia_ui_l_simp_chinese.yml",
+]
+for rel in harmony_ui_files:
+    check((harmony_dir / rel).is_file(), "curia_harmony_file:" + rel, "")
+check((SRC / "gfx" / "interface" / "eu4r_curia_entry.tga").is_file(), "curia_harmony_entry_icon", "")
+curia_ids_path = SRC / "common" / "scripted_effects" / "eu4r_curia_ui_ids.txt"
+check(curia_ids_path.is_file(), "curia_harmony_ids_effect_file", "")
+if curia_ids_path.is_file():
+    curia_ids_text = read_rel(curia_ids_path)
+    for token in ["eu4r_ui_identify_curia_holders_effect = {", "which = eu4r_ui_frontrunner_id",
+                  "which = eu4r_ui_controller_id", "has_country_flag = eu4r_curia_frontrunner",
+                  "has_country_flag = actual_papal_controller"]:
+        check(token in curia_ids_text, "curia_harmony_ids:" + token, "")
+harmony_manifest = read_rel(harmony_dir / "manifest.toml") if (harmony_dir / "manifest.toml").is_file() else ""
+check('id = "eu4r-curia-ui"' in harmony_manifest and 'api_version = "0.3"' in harmony_manifest,
+      "curia_harmony_manifest", "")
+if (harmony_dir / "lua" / "main.lua").is_file():
+    harmony_lua = read_rel(harmony_dir / "lua" / "main.lua")
+    harmony_events = set(re.findall(r"eu4r_papacy\.\d+", harmony_lua))
+    check(harmony_events <= event_ids, "curia_harmony_event_refs_resolve", f"missing={sorted(harmony_events - event_ids)}")
+    harmony_loc_text = read_rel(harmony_dir / "localisation" / "eu4r_curia_ui_l_english.yml")
+    harmony_loc_keys = set(re.findall(r"(?m)^\s*(EU4R_CURIA_[A-Z0-9_]+):", harmony_loc_text))
+    harmony_used_keys = {k for k in re.findall(r'"(EU4R_CURIA_[A-Z0-9_]+)"', harmony_lua) if not k.endswith("_")}
+    check(harmony_used_keys <= harmony_loc_keys, "curia_harmony_loc_keys",
+          f"missing={sorted(harmony_used_keys - harmony_loc_keys)[:10]}")
+    for prefix in ("EU4R_CURIA_UI_TREASURY_TIER_", "EU4R_CURIA_UI_TIER_SHORT_"):
+        for tier in ("0", "1", "2", "3"):
+            check(prefix + tier in harmony_loc_keys, "curia_harmony_loc_dynamic:" + prefix + tier, "")
+    check("EU4R_CURIA_TAG_" in harmony_lua and any(k.startswith("EU4R_CURIA_TAG_") for k in harmony_loc_keys),
+          "curia_harmony_tag_names", "")
 
 # modifiers defined & localised
 mod_defs = set(re.findall(r"(?m)^([A-Za-z0-9_]+)\s*=\s*\{", pap_mod_text))

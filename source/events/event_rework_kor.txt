@@ -13,15 +13,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = KOR
 		is_year = 1444
 		NOT = { is_year = 1460 }
 		owns_core_province = 735
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_kor.1.a
 		add_adm_power = 50
@@ -54,7 +62,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_kor.1.c
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_kor_chinese_classics
 			duration = -1
@@ -100,7 +108,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_kor.2.c
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_kor_hangul_restrict
 			duration = -1
@@ -120,14 +128,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = KOR
 		is_year = 1450
 		NOT = { is_year = 1500 }
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_kor.3.a
 		add_mil_power = 50
@@ -172,15 +188,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = KOR
 		is_year = 1530
 		NOT = { is_year = 1590 }
 		owns_core_province = 736
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_kor.4.a
 		add_adm_power = 50
@@ -207,7 +231,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_kor.4.c
-		add_stability = 1
+		add_treasury = 25
 		add_country_modifier = {
 			name = er_kor_hungu
 			duration = -1
@@ -227,15 +251,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = KOR
 		is_year = 1592
 		NOT = { is_year = 1598 }
 		owns_core_province = 735
 	}
 	mean_time_to_happen = {
-		months = 12
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_kor.5.a
 		add_treasury = -100
@@ -333,15 +365,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = KOR
 		is_year = 1610
 		NOT = { is_year = 1670 }
 		owns_core_province = 737
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_kor.7.a
 		add_adm_power = 50
@@ -388,15 +428,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = KOR
 		is_year = 1633
 		NOT = { is_year = 1680 }
 		owns_core_province = 735
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_kor.8.a
 		add_mercantilism = 3
@@ -410,7 +458,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_kor.8.b
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_kor_granary
 			duration = -1
@@ -441,14 +489,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = KOR
 		is_year = 1650
 		NOT = { is_year = 1700 }
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_kor.9.a
 		add_mil_power = 50
@@ -473,7 +529,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_kor.9.c
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_kor_tax_relief
 			duration = -1
@@ -493,15 +549,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = KOR
 		is_year = 1776
 		NOT = { is_year = 1800 }
 		owns_core_province = 735
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_kor.10.a
 		add_adm_power = 50
@@ -598,15 +662,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = KOR
 		is_year = 1801
 		NOT = { is_year = 1820 }
 		owns_core_province = 735
 	}
 	mean_time_to_happen = {
-		months = 24
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_kor.12.a
 		add_adm_power = 50
@@ -620,7 +692,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_kor.12.b
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_kor_persecution
 			duration = -1

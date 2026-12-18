@@ -14,6 +14,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -23,9 +27,13 @@ country_event = {
 		owns_core_province = 116
 	}
 	mean_time_to_happen = {
-		months = 42
+		months = 105
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.1.a
 		add_treasury = -50
@@ -68,7 +76,7 @@ country_event = {
 	option = {
 		name = event_rework_lan.1.c
 		add_treasury = 75
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_lan_conservative_bank
 			duration = -1
@@ -119,6 +127,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_lan.2.c
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -50
 		add_stability = 1
 		add_estate_loyalty = {
@@ -145,6 +156,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -154,13 +169,17 @@ country_event = {
 		owns_core_province = 116
 	}
 	mean_time_to_happen = {
-		months = 30
+		months = 75
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.3.a
 		add_treasury = -100
-		add_stability = 1
+		add_manpower = 2
 		add_estate_loyalty = {
 			estate = estate_church
 			loyalty = 10
@@ -205,7 +224,7 @@ country_event = {
 		name = event_rework_lan.3.c
 		add_treasury = -50
 		add_dip_power = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_estate_loyalty = {
 			estate = estate_church
 			loyalty = 10
@@ -230,6 +249,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -239,9 +262,13 @@ country_event = {
 		owns_core_province = 116
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.4.a
 		add_treasury = -100
@@ -295,6 +322,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -304,9 +335,13 @@ country_event = {
 		owns_core_province = 116
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.5.a
 		add_absolutism = 5
@@ -339,7 +374,7 @@ country_event = {
 	option = {
 		name = event_rework_lan.5.c
 		add_treasury = -50
-		add_stability = 1
+		add_army_tradition = 2
 		add_estate_loyalty = {
 			estate = estate_church
 			loyalty = 10
@@ -364,6 +399,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -376,9 +415,13 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 42
+		months = 105
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.6.a
 		add_treasury = -75
@@ -410,7 +453,7 @@ country_event = {
 	option = {
 		name = event_rework_lan.6.c
 		add_treasury = 75
-		add_stability = 1
+		add_dip_power = 25
 		add_estate_loyalty = {
 			estate = estate_burghers
 			loyalty = 5
@@ -435,6 +478,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -444,9 +491,13 @@ country_event = {
 		owns_core_province = 116
 	}
 	mean_time_to_happen = {
-		months = 30
+		months = 75
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.7.a
 		add_treasury = -75
@@ -482,7 +533,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_lan.7.c
-		add_stability = 1
+		add_adm_power = 25
 		add_estate_loyalty = {
 			estate = estate_church
 			loyalty = 10
@@ -534,6 +585,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_lan.8.c
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_estate_loyalty = {
 			estate = estate_church
@@ -559,6 +613,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -568,9 +626,13 @@ country_event = {
 		owns_core_province = 117
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.9.a
 		add_treasury = -75
@@ -625,6 +687,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -634,9 +700,13 @@ country_event = {
 		owns_core_province = 116
 	}
 	mean_time_to_happen = {
-		months = 42
+		months = 105
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.10.a
 		add_prestige = 10
@@ -659,6 +729,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_lan.10.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_adm_power = 25
 		add_country_modifier = {
@@ -671,7 +744,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_lan.10.c
-		add_stability = 1
+		add_manpower = 2
 		add_mil_power = 25
 		add_estate_loyalty = {
 			estate = estate_church
@@ -701,6 +774,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -713,9 +790,13 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.11.a
 		add_stability = -1
@@ -745,6 +826,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_lan.11.c
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_estate_loyalty = {
 			estate = estate_church
@@ -770,6 +854,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = LAN
 			tag = TUS
 			tag = ITA
@@ -781,9 +869,13 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_lan.12.a
 		add_treasury = -50
@@ -801,7 +893,7 @@ country_event = {
 		name = event_rework_lan.12.b
 		add_treasury = 50
 		add_mil_power = 50
-		add_stability = 1
+		add_manpower = 2
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 10
@@ -821,7 +913,7 @@ country_event = {
 	option = {
 		name = event_rework_lan.12.c
 		add_treasury = -75
-		add_stability = 1
+		add_manpower = 2
 		add_estate_loyalty = {
 			estate = estate_burghers
 			loyalty = 10

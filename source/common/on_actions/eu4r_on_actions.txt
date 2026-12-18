@@ -1,5 +1,7 @@
-# EU4 Rework - 教廷系统 on_actions 挂载
-# 1.36+ 版本多个文件的同名 on_action 会合并，因此这里只追加我们的结算钩子，不覆盖原版。
+# EU4 Rework - on_actions 挂载
+# 1.36+ 版本多个文件的同名 on_action 会合并，因此这里只追加我们的钩子，不覆盖原版。
+
+# 教廷系统：教宗逝世时重选实际教监
 on_monarch_death = {
 	if = {
 		limit = {
@@ -9,4 +11,9 @@ on_monarch_death = {
 			id = eu4r_papacy.1
 		}
 	}
+}
+
+# 支柱四：每年刷新非欧洲无议会国家的启蒙发展度占比变量
+on_yearly_pulse = {
+	eu4r_calc_enlightenment_dev_ratio = yes
 }

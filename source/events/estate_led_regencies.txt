@@ -207,7 +207,10 @@ country_event = { #Estate in power wants to add a privilege
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_estate_regency_events_2 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_estate_regency_events_2 }
+			had_country_flag = { flag = eu4r_cd_estate_regency_events_2 days = 1825 }
+		}
 		has_estate_led_regency = {
 			estate = any
 			duration = 2
@@ -264,6 +267,7 @@ country_event = { #Estate in power wants to add a privilege
 			}
 		}
 		set_estate_led_regency_privilege = random
+		clr_country_flag = eu4r_cd_estate_regency_events_2
 		set_country_flag = eu4r_cd_estate_regency_events_2
 	}
 	option = {
@@ -316,6 +320,7 @@ country_event = { #Estate in power wants to add a privilege
 		}
 		add_treasury = -100
 		add_corruption = 2.5 # ER tame
+		clr_country_flag = eu4r_cd_estate_regency_events_2
 		set_country_flag = eu4r_cd_estate_regency_events_2
 	}
 	option = {
@@ -403,6 +408,7 @@ country_event = { #Estate in power wants to add a privilege
 				duration = 7300
 			}
 		}
+		clr_country_flag = eu4r_cd_estate_regency_events_2
 		set_country_flag = eu4r_cd_estate_regency_events_2
 	}
 }
@@ -416,7 +422,10 @@ country_event = { #Estate in power attacks rivals
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_estate_regency_events_3 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_estate_regency_events_3 }
+			had_country_flag = { flag = eu4r_cd_estate_regency_events_3 days = 1825 }
+		}
 		has_estate_led_regency = {
 			estate = any
 			duration = 2
@@ -545,6 +554,7 @@ country_event = { #Estate in power attacks rivals
 				duration = 7300
 			}
 		}
+		clr_country_flag = eu4r_cd_estate_regency_events_3
 		set_country_flag = eu4r_cd_estate_regency_events_3
 	}
 	option = {
@@ -595,6 +605,7 @@ country_event = { #Estate in power attacks rivals
 				duration = 7300
 			}
 		}
+		clr_country_flag = eu4r_cd_estate_regency_events_3
 		set_country_flag = eu4r_cd_estate_regency_events_3
 	}
 }
@@ -608,7 +619,10 @@ country_event = { #Nobles offer the crown
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_estate_regency_events_4 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_estate_regency_events_4 }
+			had_country_flag = { flag = eu4r_cd_estate_regency_events_4 days = 1825 }
+		}
 		has_heir = yes
 		has_estate_led_regency = {
 			estate = estate_nobles
@@ -676,6 +690,7 @@ country_event = { #Nobles offer the crown
 				}
 			}
 		}
+		clr_country_flag = eu4r_cd_estate_regency_events_4
 		set_country_flag = eu4r_cd_estate_regency_events_4
 	}
 }
@@ -689,7 +704,10 @@ country_event = { #Burghers try to smuggle
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_estate_regency_events_5 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_estate_regency_events_5 }
+			had_country_flag = { flag = eu4r_cd_estate_regency_events_5 days = 1825 }
+		}
 		has_estate_led_regency = {
 			estate = estate_burghers
 			duration = 2
@@ -731,6 +749,7 @@ country_event = { #Burghers try to smuggle
 				months = 12
 			}
 		}
+		clr_country_flag = eu4r_cd_estate_regency_events_5
 		set_country_flag = eu4r_cd_estate_regency_events_5
 	}
 }
@@ -744,7 +763,10 @@ country_event = { #Clerical fanaticism
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_estate_regency_events_6 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_estate_regency_events_6 }
+			had_country_flag = { flag = eu4r_cd_estate_regency_events_6 days = 1825 }
+		}
 		has_estate_led_regency = {
 			estate = estate_church
 			duration = 2
@@ -773,6 +795,7 @@ country_event = { #Clerical fanaticism
 			desc = estate_regency_mod_desc_tt
 		}
 		custom_tooltip = religious_intolerance_tooltip
+		clr_country_flag = eu4r_cd_estate_regency_events_6
 		set_country_flag = eu4r_cd_estate_regency_events_6
 	}
 }
@@ -784,7 +807,10 @@ country_event = { #Estate's leader is a loyalist
 	picture = CONQUEST_eventPicture
 	is_triggered_only = yes
 	trigger = { 
-		NOT = { had_country_flag = { flag = eu4r_cd_estate_regency_events_7 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_estate_regency_events_7 }
+			had_country_flag = { flag = eu4r_cd_estate_regency_events_7 days = 1825 }
+		}
 		has_regency = yes 
 		NOT = { has_ruler_modifier = loyalist_leader_mod }
 	}
@@ -800,6 +826,7 @@ country_event = { #Estate's leader is a loyalist
 			desc = estate_regency_mod_desc_tt
 		}
 		custom_tooltip = loyalist_leader_tooltip
+		clr_country_flag = eu4r_cd_estate_regency_events_7
 		set_country_flag = eu4r_cd_estate_regency_events_7
 	}
 }
@@ -916,7 +943,10 @@ country_event = { #Estate Leader is a Great Influence
 	is_triggered_only = yes
 	
 	trigger = {
-		NOT = { had_country_flag = { flag = eu4r_cd_estate_regency_events_9 days = 1825 } }
+		OR = {
+			NOT = { has_country_flag = eu4r_cd_estate_regency_events_9 }
+			had_country_flag = { flag = eu4r_cd_estate_regency_events_9 days = 1825 }
+		}
 		has_heir = yes
 		heir_age = 8
 		NOT = { heir_age = 15 }
@@ -949,6 +979,7 @@ country_event = { #Estate Leader is a Great Influence
 				change_heir_mil = 1
 			}
 		}
+		clr_country_flag = eu4r_cd_estate_regency_events_9
 		set_country_flag = eu4r_cd_estate_regency_events_9
 	}
 }

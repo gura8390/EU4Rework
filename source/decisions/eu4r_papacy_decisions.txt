@@ -55,6 +55,7 @@ country_decisions = {
 
 			# 授予本国实际教监身份
 			set_country_flag = actual_papal_controller
+			set_global_flag = eu4r_has_actual_controller
 			add_country_modifier = {
 				name = eu4r_actual_papal_controller_mod
 				duration = -1

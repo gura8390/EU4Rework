@@ -21,7 +21,7 @@ l_english:
  eu4r_papacy.2.a:0 "圣座之钥已交付于我。"
 
  eu4r_papacy.10.t:0 "枢机团支持度评估"
- eu4r_papacy.10.desc:0 "教廷书吏呈上最新的枢机团支持度评估：\n本国得分：总分 [Root.eu4r_papal_score_total.GetValue]\n· 红衣主教基本盘：[Root.eu4r_score_cardinals.GetValue]\n· 意大利核心地缘（首都）：[Root.eu4r_score_italy_cap.GetValue]\n· 意大利领土渗透（最多 10 省）：[Root.eu4r_score_italy_prov.GetValue]\n· 与教皇国陆地接壤：[Root.eu4r_score_neighbor.GetValue]\n· 罗马政治控制（教皇国为附庸）：[Root.eu4r_score_subject.GetValue]\n· 神罗与同盟：[Root.eu4r_score_hre_ally.GetValue]\n· 外交与虔诚：[Root.eu4r_score_diplo_piety.GetValue]\n\n当前领跑者：[eu4r_curia_leader.GetName]，其得分 [Root.eu4r_papal_leader_score.GetValue]；本国与领跑者的差距为 [Root.eu4r_display_gap.GetValue] 分。\n现任实际教监：[eu4r_actual_controller.GetName]。"
+ eu4r_papacy.10.desc:0 "教廷书吏呈上最新的枢机团支持度评估：\n本国得分：总分 [Root.eu4r_papal_score_total.GetValue]\n· 红衣主教基本盘：[Root.eu4r_score_cardinals.GetValue]\n· 意大利核心地缘（首都）：[Root.eu4r_score_italy_cap.GetValue]\n· 意大利领土渗透（仅首都不在意大利地区，或为意大利 ITA；最多 10 省）：[Root.eu4r_score_italy_prov.GetValue]\n· 与教皇国陆地接壤：[Root.eu4r_score_neighbor.GetValue]\n· 罗马政治控制（教皇国为附庸）：[Root.eu4r_score_subject.GetValue]\n· 神罗与同盟：[Root.eu4r_score_hre_ally.GetValue]\n· 外交与虔诚：[Root.eu4r_score_diplo_piety.GetValue]\n\n参选资格：须为天主教国家、非教皇国，且发展度满足门槛——教皇国发展度高于 200 时，本国发展度须高于教皇国；教皇国发展度不高于 200 时，本国发展度须高于 200。\n当前领跑者：[eu4r_curia_leader.GetName]，其得分 [Root.eu4r_papal_leader_score.GetValue]；本国与领跑者的差距为 [Root.eu4r_display_gap.GetValue] 分。\n现任实际教监：[eu4r_actual_controller.GetName]。"
  eu4r_papacy.10.a:0 "把这些数字记入密档。"
 
  eu4r_papacy.11.t:0 "罗马传来惊雷"
@@ -61,3 +61,19 @@ l_english:
  eu4r_papal_gratitude_opinion_desc:0 "教廷金库慷慨资助圣战，天主教各国心怀感激（+20 好感）。"
  eu4r_curia_scandal_opinion:0 "金库丑闻"
  eu4r_curia_scandal_opinion_desc:0 "实际教监秘密截留教廷金库公款，引发天主教宿敌的鄙夷（-30 好感）。"
+ # ===== 教廷界面（Harmony 扩展）：静默刷新与金库直达事件 =====
+ eu4r_papacy.90.t:0 "枢机团支持度静默核算"
+ eu4r_papacy.90.d:0 "教廷书吏在幕后重新核算各国枢机团支持度，并记录实际教监与金库状况。"
+ eu4r_papacy.90.a:0 "记入密档。"
+ eu4r_papacy.30.t:0 "调度教廷金库：资助圣战"
+ eu4r_papacy.30.d:0 "实际教监从教廷金库拨款 500 金币资助圣战。"
+ eu4r_papacy.30.a:0 "愿圣战得胜。"
+ eu4r_papacy.31.t:0 "调度教廷金库：兴建宗座大教堂"
+ eu4r_papacy.31.d:0 "实际教监从教廷金库拨款 400 金币兴建宗座大教堂。"
+ eu4r_papacy.31.a:0 "愿圣座荣耀长存。"
+ eu4r_papacy.32.t:0 "调度教廷金库：派遣宗座特使团"
+ eu4r_papacy.32.d:0 "实际教监从教廷金库拨款 300 金币派遣宗座特使团。"
+ eu4r_papacy.32.a:0 "愿使节不辱使命。"
+ eu4r_papacy.33.t:0 "调度教廷金库：秘密截留公款"
+ eu4r_papacy.33.d:0 "实际教监从教廷金库中秘密截留 500 金币。"
+ eu4r_papacy.33.a:0 "账目由我经手。"

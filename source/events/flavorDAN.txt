@@ -5178,7 +5178,10 @@ country_event = {
 		capital_scope = { region = scandinavia_region }
 	}
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_kalmar_union_events_7 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_kalmar_union_events_7 }
+			had_country_flag = { flag = er_cd_kalmar_union_events_7 days = 3650 }
+		}
 		has_government_attribute = kalmar_union_succession
 		any_subject_country = {
 			is_subject_of_type = personal_union
@@ -5236,6 +5239,7 @@ country_event = {
 				years_of_income = 1
 			}
 		}
+		clr_country_flag = er_cd_kalmar_union_events_7
 		set_country_flag = er_cd_kalmar_union_events_7
 	}
 
@@ -5275,6 +5279,7 @@ country_event = {
 				NOT = { years_of_income = 1 }
 			}
 		}
+		clr_country_flag = er_cd_kalmar_union_events_7
 		set_country_flag = er_cd_kalmar_union_events_7
 	}
 }
@@ -5293,7 +5298,10 @@ country_event = {
 		capital_scope = { region = scandinavia_region }
 	}
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_kalmar_union_events_8 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_kalmar_union_events_8 }
+			had_country_flag = { flag = er_cd_kalmar_union_events_8 days = 3650 }
+		}
 		has_government_attribute = kalmar_union_succession
 		any_subject_country = {
 			is_subject_of_type = personal_union
@@ -5353,6 +5361,7 @@ country_event = {
 				current_age = age_of_discovery
 			}
 		}
+		clr_country_flag = er_cd_kalmar_union_events_8
 		set_country_flag = er_cd_kalmar_union_events_8
 	}
 
@@ -5383,6 +5392,7 @@ country_event = {
 				NOT = { current_age = age_of_discovery }
 			}
 		}
+		clr_country_flag = er_cd_kalmar_union_events_8
 		set_country_flag = er_cd_kalmar_union_events_8
 	}
 }

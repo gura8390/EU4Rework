@@ -11,18 +11,26 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POL
 		is_year = 1500
 		owns_core_province = 43
 	}
 	mean_time_to_happen = {
-		months = 96
+		months = 240
 		modifier = {
 			factor = 0.9
 			treasury = 800
 		}
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_pol.1.a
 		add_treasury = -100
@@ -99,7 +107,7 @@ country_event = {
 	option = {
 		name = event_rework_pol.2.b
 		add_treasury = 100
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_pol_gdansk_privilege
 			duration = 7300
@@ -131,14 +139,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POL
 		is_year = 1510
 		owns_core_province = 262
 	}
 	mean_time_to_happen = {
-		months = 108
+		months = 270
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_pol.3.a
 		add_treasury = -100
@@ -154,7 +170,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_pol.3.b
-		add_stability = 1
+		add_mil_power = 25
 		add_adm_power = 25
 		add_prestige = -5
 		add_estate_loyalty = {
@@ -186,14 +202,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POL
 		is_year = 1505
 		owns_core_province = 257
 	}
 	mean_time_to_happen = {
-		months = 114
+		months = 285
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_pol.4.a
 		add_treasury = 150
@@ -226,7 +250,7 @@ country_event = {
 	option = {
 		name = event_rework_pol.4.c
 		add_treasury = -50
-		add_stability = 1
+		add_mil_power = 25
 		add_prestige = 10
 		add_estate_loyalty = {
 			estate = estate_nobles
@@ -251,14 +275,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POL
 		is_year = 1520
 		owns_core_province = 262
 	}
 	mean_time_to_happen = {
-		months = 120
+		months = 300
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_pol.5.a
 		add_treasury = -200
@@ -306,14 +338,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POL
 		is_year = 1500
 		owns_core_province = 262
 	}
 	mean_time_to_happen = {
-		months = 126
+		months = 315
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_pol.6.a
 		add_treasury = 150
@@ -330,6 +370,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_pol.6.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -50
 		add_stability = 1
 		add_manpower = 3
@@ -366,15 +409,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POL
 		is_year = 1655
 		NOT = { is_year = 1700 }
 		owns_core_province = 257
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_pol.7.a
 		add_treasury = -150
@@ -394,6 +445,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_pol.7.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -100
 		add_stability = 1
 		add_manpower = 3
@@ -451,7 +505,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_pol.8.b
-		add_stability = 1
+		add_mil_power = 25
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 10
@@ -488,15 +542,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POL
 		is_year = 1683
 		NOT = { is_year = 1720 }
 		owns_core_province = 262
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_pol.9.a
 		add_treasury = -150
@@ -514,7 +576,7 @@ country_event = {
 	option = {
 		name = event_rework_pol.9.b
 		add_treasury = 50
-		add_stability = 1
+		add_mil_power = 25
 		add_prestige = -5
 		ai_chance = {
 			factor = 30
@@ -541,15 +603,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POL
 		is_year = 1700
 		NOT = { is_year = 1790 }
 		owns_core_province = 257
 	}
 	mean_time_to_happen = {
-		months = 96
+		months = 240
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_pol.10.a
 		add_treasury = -50
@@ -584,7 +654,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_pol.10.c
-		add_stability = 1
+		add_army_tradition = 2
 		add_prestige = 5
 		ai_chance = {
 			factor = 25
@@ -601,14 +671,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = POL
 		is_year = 1773
 		owns_core_province = 257
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_pol.11.a
 		add_treasury = -100
@@ -627,7 +705,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_pol.11.b
-		add_stability = 1
+		add_treasury = 25
 		add_adm_power = 25
 		add_estate_loyalty = {
 			estate = estate_church
@@ -644,7 +722,7 @@ country_event = {
 	option = {
 		name = event_rework_pol.11.c
 		add_treasury = 50
-		add_stability = 1
+		add_mil_power = 25
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 5
@@ -680,7 +758,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_pol.12.b
-		add_stability = 1
+		add_manpower = 2
 		add_prestige = -10
 		add_estate_loyalty = {
 			estate = estate_nobles

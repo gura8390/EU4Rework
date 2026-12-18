@@ -13,15 +13,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1444
 		NOT = { is_year = 1520 }
 		owns_core_province = 213
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.1.a
 		add_treasury = -50
@@ -99,7 +107,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_ara.2.c
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_ara_local_courts
 			duration = -1
@@ -119,15 +127,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1470
 		NOT = { is_year = 1530 }
 		owns_core_province = 220
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.3.a
 		add_treasury = 150
@@ -155,7 +171,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_ara.3.c
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_ara_silk_guild
 			duration = -1
@@ -175,18 +191,26 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1530
 		NOT = { is_year = 1610 }
 		owns_core_province = 214
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.4.a
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_ara_fueros
 			duration = -1
@@ -229,15 +253,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1540
 		NOT = { is_year = 1610 }
 		owns_core_province = 213
 	}
 	mean_time_to_happen = {
-		months = 84
+		months = 210
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.5.a
 		add_treasury = -100
@@ -264,7 +296,7 @@ country_event = {
 	option = {
 		name = event_rework_ara.5.c
 		add_treasury = 100
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_ara_arts_patronage
 			duration = -1
@@ -284,15 +316,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1571
 		NOT = { is_year = 1620 }
 		owns_core_province = 213
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.6.a
 		add_treasury = -100
@@ -338,15 +378,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1640
 		NOT = { is_year = 1680 }
 		owns_core_province = 213
 	}
 	mean_time_to_happen = {
-		months = 24
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.7.a
 		add_dip_power = 50
@@ -403,6 +451,9 @@ country_event = {
 
 	option = {
 		name = event_rework_ara.8.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_country_modifier = {
 			name = er_ara_concessions
@@ -446,15 +497,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1680
 		NOT = { is_year = 1750 }
 		owns_core_province = 213
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.9.a
 		add_treasury = 100
@@ -480,7 +539,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_ara.9.c
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_ara_guild_protection
 			duration = -1
@@ -500,14 +559,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1716
 		owns_core_province = 214
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.10.a
 		add_absolutism = 5
@@ -523,7 +590,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_ara.10.b
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_ara_autonomy_pact
 			duration = -1
@@ -554,14 +621,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1770
 		owns_core_province = 213
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.11.a
 		add_treasury = -50
@@ -587,7 +662,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_ara.11.c
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_ara_clergy_education
 			duration = -1
@@ -607,14 +682,22 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = ARA
 		is_year = 1808
 		owns_core_province = 214
 	}
 	mean_time_to_happen = {
-		months = 12
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_ara.12.a
 		add_adm_power = 50
@@ -629,7 +712,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_ara.12.b
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_ara_constitution
 			duration = -1

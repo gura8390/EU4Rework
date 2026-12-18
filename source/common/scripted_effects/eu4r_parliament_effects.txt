@@ -1,0 +1,76 @@
+# EU4 Rework - 支柱四：非欧洲国家启蒙运动发展度占比计算
+# 由 on_yearly_pulse 调用，每年刷新一次：
+#   eu4r_enlightenment_dev_ratio =
+#     (本国 enlightenment = 100 省份 development 总和) / 全国 total_development
+# 若已接纳启蒙运动（has_institution = enlightenment），直接置为 1。
+
+eu4r_calc_enlightenment_dev_ratio = {
+	if = {
+		limit = {
+			NOT = { capital_scope = { continent = europe } }
+			has_parliament = no
+			NOT = { government = republic }
+			is_primitive = no
+			NOT = { government = tribal }
+			NOT = { government = native }
+			is_institution_enabled = enlightenment
+		}
+		set_variable = {
+			which = eu4r_enlightenment_dev_ratio
+			value = 0
+		}
+		if = {
+			limit = { has_institution = enlightenment }
+			set_variable = {
+				which = eu4r_enlightenment_dev_ratio
+				value = 1
+			}
+		}
+		else = {
+			set_variable = {
+				which = eu4r_enlightenment_dev
+				value = 0
+			}
+			every_owned_province = {
+				limit = { enlightenment = 100 }
+				export_to_variable = {
+					variable_name = eu4r_enlightenment_prov_dev
+					value = development
+					who = ROOT
+				}
+				ROOT = {
+					change_variable = {
+						which = eu4r_enlightenment_dev
+						which = eu4r_enlightenment_prov_dev
+					}
+				}
+			}
+			export_to_variable = {
+				which = eu4r_enlightenment_total_dev
+				value = total_development
+			}
+			if = {
+				limit = {
+					check_variable = {
+						which = eu4r_enlightenment_total_dev
+						value = 1
+					}
+				}
+				set_variable = {
+					which = eu4r_enlightenment_dev_ratio
+					which = eu4r_enlightenment_dev
+				}
+				divide_variable = {
+					which = eu4r_enlightenment_dev_ratio
+					which = eu4r_enlightenment_total_dev
+				}
+			}
+		}
+	}
+	else = {
+		set_variable = {
+			which = eu4r_enlightenment_dev_ratio
+			value = 0
+		}
+	}
+}

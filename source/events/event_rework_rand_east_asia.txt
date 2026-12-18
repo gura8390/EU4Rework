@@ -14,6 +14,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -28,9 +32,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 480
+		months = 960
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_1_cd
 		set_country_flag = er_rea_1_cd
 	}
@@ -50,7 +56,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.1.b
-		add_stability = 1
+		add_adm_power = 25
 		add_corruption = 1
 		add_country_modifier = {
 			name = er_rea_exam_compromise
@@ -62,7 +68,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.1.c
-		add_stability = 1
+		add_prestige = 5
 		add_adm_power = 25
 		add_country_modifier = {
 			name = er_rea_exam_review
@@ -83,6 +89,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -97,9 +107,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 492
+		months = 984
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_2_cd
 		set_country_flag = er_rea_2_cd
 	}
@@ -118,6 +130,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.2.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -50
 		add_stability = 1
 		add_country_modifier = {
@@ -152,6 +167,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -166,9 +185,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 504
+		months = 1008
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_3_cd
 		set_country_flag = er_rea_3_cd
 	}
@@ -176,7 +197,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.3.a
 		add_treasury = -25
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_rea_charity_estates
 			duration = 2920
@@ -220,6 +241,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -234,9 +259,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 516
+		months = 1032
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_4_cd
 		set_country_flag = er_rea_4_cd
 	}
@@ -255,6 +282,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.4.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_country_modifier = {
 			name = er_rea_academy_controls
@@ -287,6 +317,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -301,9 +335,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 528
+		months = 1056
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_5_cd
 		set_country_flag = er_rea_5_cd
 	}
@@ -311,7 +347,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.5.a
 		add_treasury = -80
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_rea_dike_overhaul
 			duration = 3285
@@ -336,7 +372,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.5.c
 		add_adm_power = 50
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_rea_dike_inspection
 			duration = 2555
@@ -356,6 +392,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -370,9 +410,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 540
+		months = 1080
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_6_cd
 		set_country_flag = er_rea_6_cd
 	}
@@ -425,6 +467,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -439,9 +485,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 552
+		months = 1104
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_7_cd
 		set_country_flag = er_rea_7_cd
 	}
@@ -449,7 +497,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.7.a
 		add_treasury = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_rea_free_tea_market
 			duration = 2920
@@ -461,7 +509,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.7.b
 		add_treasury = 50
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_rea_tea_guild_rules
 			duration = 2555
@@ -493,6 +541,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -507,9 +559,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 564
+		months = 1128
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_8_cd
 		set_country_flag = er_rea_8_cd
 	}
@@ -517,7 +571,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.8.a
 		add_treasury = -80
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_rea_silk_price_control
 			duration = 2555
@@ -561,6 +615,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -575,15 +633,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 576
+		months = 1152
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_9_cd
 		set_country_flag = er_rea_9_cd
 	}
 
 	option = {
 		name = event_rework_rand_ea.9.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -75
 		add_stability = 1
 		add_country_modifier = {
@@ -629,6 +692,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -643,9 +710,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 588
+		months = 1176
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_10_cd
 		set_country_flag = er_rea_10_cd
 	}
@@ -665,6 +734,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.10.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -25
 		add_stability = 1
 		add_country_modifier = {
@@ -678,7 +750,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.10.c
 		add_treasury = 25
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_rea_light_policing
 			duration = 1825
@@ -698,6 +770,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -712,9 +788,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 600
+		months = 1200
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_11_cd
 		set_country_flag = er_rea_11_cd
 	}
@@ -734,7 +812,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.11.b
 		add_treasury = -75
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_rea_coin_recoinage
 			duration = 3285
@@ -766,6 +844,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -780,9 +862,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 486
+		months = 972
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_12_cd
 		set_country_flag = er_rea_12_cd
 	}
@@ -790,7 +874,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.12.a
 		add_treasury = -50
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_rea_postal_reform
 			duration = 3285
@@ -802,7 +886,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.12.b
 		add_adm_power = 25
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_rea_postal_audit
 			duration = 2555
@@ -834,6 +918,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -848,15 +936,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 498
+		months = 996
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_13_cd
 		set_country_flag = er_rea_13_cd
 	}
 
 	option = {
 		name = event_rework_rand_ea.13.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -75
 		add_stability = 1
 		add_country_modifier = {
@@ -881,7 +974,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.13.c
-		add_stability = 1
+		add_treasury = 25
 		add_country_modifier = {
 			name = er_rea_plague_quarantine
 			duration = 1825
@@ -901,6 +994,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -915,9 +1012,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 510
+		months = 1020
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_14_cd
 		set_country_flag = er_rea_14_cd
 	}
@@ -925,7 +1024,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.14.a
 		add_treasury = 25
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_rea_book_censorship
 			duration = 2555
@@ -936,7 +1035,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.14.b
-		add_stability = 1
+		add_prestige = 5
 		add_adm_power = 25
 		add_country_modifier = {
 			name = er_rea_selective_censorship
@@ -968,6 +1067,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -982,9 +1085,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 522
+		months = 1044
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_15_cd
 		set_country_flag = er_rea_15_cd
 	}
@@ -1017,6 +1122,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.15.c
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = 75
 		add_stability = 1
 		add_country_modifier = {
@@ -1038,6 +1146,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1052,9 +1164,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 534
+		months = 1068
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_16_cd
 		set_country_flag = er_rea_16_cd
 	}
@@ -1074,7 +1188,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.16.b
 		add_treasury = -25
-		add_stability = 1
+		add_prestige = 5
 		add_dip_power = 25
 		add_country_modifier = {
 			name = er_rea_tea_horse_accord
@@ -1107,6 +1221,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1121,15 +1239,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 546
+		months = 1092
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_17_cd
 		set_country_flag = er_rea_17_cd
 	}
 
 	option = {
 		name = event_rework_rand_ea.17.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -50
 		add_stability = 1
 		add_country_modifier = {
@@ -1156,7 +1279,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.17.c
 		add_treasury = 50
-		add_stability = 1
+		add_navy_tradition = 2
 		add_adm_power = 25
 		add_country_modifier = {
 			name = er_rea_provincial_tax_collection
@@ -1177,6 +1300,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1191,15 +1318,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 558
+		months = 1116
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_18_cd
 		set_country_flag = er_rea_18_cd
 	}
 
 	option = {
 		name = event_rework_rand_ea.18.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -25
 		add_adm_power = 25
 		add_stability = 1
@@ -1215,7 +1347,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.18.b
 		add_prestige = 5
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_rea_scholar_honor
 			duration = 1825
@@ -1226,7 +1358,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.18.c
-		add_stability = 1
+		add_navy_tradition = 2
 		add_corruption = 1
 		add_country_modifier = {
 			name = er_rea_suppress_scholars
@@ -1247,6 +1379,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1261,15 +1397,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 570
+		months = 1140
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_19_cd
 		set_country_flag = er_rea_19_cd
 	}
 
 	option = {
 		name = event_rework_rand_ea.19.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -80
 		add_stability = 1
 		add_country_modifier = {
@@ -1295,7 +1436,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.19.c
 		add_treasury = 25
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_rea_prayer_and_austerity
 			duration = 1825
@@ -1315,6 +1456,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1329,9 +1474,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 582
+		months = 1164
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_20_cd
 		set_country_flag = er_rea_20_cd
 	}
@@ -1339,7 +1486,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.20.a
 		add_treasury = 50
-		add_stability = 1
+		add_navy_tradition = 2
 		add_mercantilism = 2
 		add_country_modifier = {
 			name = er_rea_dual_harbor_charter
@@ -1352,7 +1499,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.20.b
 		add_treasury = -25
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_rea_fisher_port_closure
 			duration = 2555
@@ -1383,6 +1530,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1397,9 +1548,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 490
+		months = 980
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_21_cd
 		set_country_flag = er_rea_21_cd
 	}
@@ -1418,6 +1571,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.21.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = 25
 		add_stability = 1
 		add_country_modifier = {
@@ -1431,7 +1587,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.21.c
 		add_adm_power = 25
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_rea_canal_elders
 			duration = 2920
@@ -1451,6 +1607,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1465,9 +1625,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 502
+		months = 1004
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_22_cd
 		set_country_flag = er_rea_22_cd
 	}
@@ -1486,7 +1648,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.22.b
-		add_stability = 1
+		add_army_tradition = 2
 		add_adm_power = 25
 		add_country_modifier = {
 			name = er_rea_merit_only
@@ -1499,7 +1661,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.22.c
 		add_treasury = 50
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_rea_honorary_ranks
 			duration = 1825
@@ -1519,6 +1681,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1533,9 +1699,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 514
+		months = 1028
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_23_cd
 		set_country_flag = er_rea_23_cd
 	}
@@ -1543,7 +1711,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.23.a
 		add_mil_power = 25
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_rea_deserter_crackdown
 			duration = 1825
@@ -1587,6 +1755,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1601,9 +1773,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 526
+		months = 1052
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_24_cd
 		set_country_flag = er_rea_24_cd
 	}
@@ -1611,7 +1785,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.24.a
 		add_treasury = -50
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_rea_sutra_restoration
 			duration = 2920
@@ -1635,7 +1809,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.24.c
 		add_treasury = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_rea_temple_endowment
 			duration = 1825
@@ -1655,6 +1829,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1669,9 +1847,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 538
+		months = 1076
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_25_cd
 		set_country_flag = er_rea_25_cd
 	}
@@ -1722,6 +1902,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1736,15 +1920,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 550
+		months = 1100
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_26_cd
 		set_country_flag = er_rea_26_cd
 	}
 
 	option = {
 		name = event_rework_rand_ea.26.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = 25
 		add_stability = 1
 		add_country_modifier = {
@@ -1757,7 +1946,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.26.b
-		add_stability = 1
+		add_army_tradition = 2
 		add_adm_power = 25
 		add_country_modifier = {
 			name = er_rea_selective_theatre_rules
@@ -1790,6 +1979,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1804,9 +1997,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 562
+		months = 1124
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_27_cd
 		set_country_flag = er_rea_27_cd
 	}
@@ -1838,7 +2033,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.27.c
 		add_treasury = 25
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_rea_forest_protection
 			duration = 2920
@@ -1858,6 +2053,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1872,9 +2071,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 574
+		months = 1148
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_28_cd
 		set_country_flag = er_rea_28_cd
 	}
@@ -1893,6 +2094,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.28.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_country_modifier = {
 			name = er_rea_traditional_farming
@@ -1925,6 +2129,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -1939,9 +2147,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 586
+		months = 1172
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_29_cd
 		set_country_flag = er_rea_29_cd
 	}
@@ -1960,6 +2170,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.29.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_adm_power = 25
 		add_country_modifier = {
@@ -1972,7 +2185,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.29.c
-		add_stability = 1
+		add_prestige = 5
 		add_adm_power = 25
 		add_country_modifier = {
 			name = er_rea_academy_discipline
@@ -1993,6 +2206,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2007,9 +2224,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 598
+		months = 1196
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_30_cd
 		set_country_flag = er_rea_30_cd
 	}
@@ -2028,7 +2247,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.30.b
-		add_stability = 1
+		add_treasury = 25
 		add_country_modifier = {
 			name = er_rea_martial_exam_old
 			duration = 1825
@@ -2060,6 +2279,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2074,9 +2297,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 482
+		months = 964
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_31_cd
 		set_country_flag = er_rea_31_cd
 	}
@@ -2096,7 +2321,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.31.b
 		add_treasury = 25
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_rea_allowed_cargo
 			duration = 2920
@@ -2128,6 +2353,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2142,9 +2371,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 494
+		months = 988
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_32_cd
 		set_country_flag = er_rea_32_cd
 	}
@@ -2163,6 +2394,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.32.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = 25
 		add_stability = 1
 		add_country_modifier = {
@@ -2196,6 +2430,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2210,9 +2448,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 506
+		months = 1012
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_33_cd
 		set_country_flag = er_rea_33_cd
 	}
@@ -2220,7 +2460,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.33.a
 		add_treasury = -60
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_rea_official_bank_relief
 			duration = 2555
@@ -2243,7 +2483,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.33.c
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_rea_silver_only_policy
 			duration = 2555
@@ -2263,6 +2503,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2277,9 +2521,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 518
+		months = 1036
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_34_cd
 		set_country_flag = er_rea_34_cd
 	}
@@ -2287,7 +2533,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.34.a
 		add_treasury = -30
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_rea_tribute_tea_reform
 			duration = 2920
@@ -2299,7 +2545,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.34.b
 		add_adm_power = 25
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_rea_tribute_tea_audit
 			duration = 2555
@@ -2331,6 +2577,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2345,9 +2595,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 530
+		months = 1060
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_35_cd
 		set_country_flag = er_rea_35_cd
 	}
@@ -2366,6 +2618,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.35.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -50
 		add_stability = 1
 		add_country_modifier = {
@@ -2379,7 +2634,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.35.c
 		add_treasury = -25
-		add_stability = 1
+		add_prestige = 5
 		add_corruption = 1
 		add_country_modifier = {
 			name = er_rea_powder_coverup
@@ -2400,6 +2655,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2414,15 +2673,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 542
+		months = 1084
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_36_cd
 		set_country_flag = er_rea_36_cd
 	}
 
 	option = {
 		name = event_rework_rand_ea.36.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_country_modifier = {
 			name = er_rea_forest_guard
@@ -2435,7 +2699,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.36.b
 		add_treasury = 25
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_rea_charcoal_licenses
 			duration = 2920
@@ -2467,6 +2731,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2481,9 +2749,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 554
+		months = 1108
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_37_cd
 		set_country_flag = er_rea_37_cd
 	}
@@ -2502,6 +2772,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.37.b
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -40
 		add_stability = 1
 		add_country_modifier = {
@@ -2515,7 +2788,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.37.c
 		add_treasury = 25
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_rea_noble_estates_compromise
 			duration = 1825
@@ -2535,6 +2808,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2549,15 +2826,20 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 566
+		months = 1132
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_38_cd
 		set_country_flag = er_rea_38_cd
 	}
 
 	option = {
 		name = event_rework_rand_ea.38.a
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_treasury = -25
 		add_stability = 1
 		add_country_modifier = {
@@ -2582,7 +2864,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.38.c
-		add_stability = 1
+		add_treasury = 25
 		add_prestige = 5
 		add_country_modifier = {
 			name = er_rea_charitable_works_honor
@@ -2603,6 +2885,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2617,9 +2903,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 578
+		months = 1156
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_39_cd
 		set_country_flag = er_rea_39_cd
 	}
@@ -2638,7 +2926,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_rand_ea.39.b
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_rea_old_calendar_repair
 			duration = 1825
@@ -2651,7 +2939,7 @@ country_event = {
 		name = event_rework_rand_ea.39.c
 		add_treasury = -25
 		add_adm_power = 25
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_rea_calendar_trials
 			duration = 2555
@@ -2671,6 +2959,10 @@ country_event = {
 
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			technology_group = chinese
 			religion = confucianism
 			religion = shinto
@@ -2685,9 +2977,11 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 590
+		months = 1180
 	}
 	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
 		clr_country_flag = er_rea_40_cd
 		set_country_flag = er_rea_40_cd
 	}
@@ -2707,7 +3001,7 @@ country_event = {
 	option = {
 		name = event_rework_rand_ea.40.b
 		add_treasury = 25
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_rea_gazetteer_prudence
 			duration = 1825

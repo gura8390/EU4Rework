@@ -13,15 +13,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1453
 		NOT = { is_year = 1490 }
 		owns_core_province = 151
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.1.a
 		add_treasury = -100
@@ -58,7 +66,7 @@ country_event = {
 	option = {
 		name = event_rework_tur.1.c
 		add_treasury = 100
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_tur_edirne_capital
 			duration = -1
@@ -122,15 +130,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1460
 		NOT = { is_year = 1520 }
 		owns_core_province = 149
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.3.a
 		add_treasury = 100
@@ -177,15 +193,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1530
 		NOT = { is_year = 1566 }
 		owns_core_province = 151
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.4.a
 		add_adm_power = 50
@@ -199,7 +223,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tur.4.b
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_tur_ulema_alliance
 			duration = -1
@@ -230,15 +254,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1550
 		NOT = { is_year = 1588 }
 		owns_core_province = 151
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.5.a
 		add_treasury = -150
@@ -266,7 +298,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tur.5.c
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_tur_waqf
 			duration = -1
@@ -286,15 +318,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1560
 		NOT = { is_year = 1610 }
 		owns_core_province = 149
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.6.a
 		add_manpower = 4
@@ -319,7 +359,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tur.6.c
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_tur_janissary_privilege
 			duration = -1
@@ -339,15 +379,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1610
 		NOT = { is_year = 1655 }
 		owns_core_province = 151
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.7.a
 		add_mil_power = 50
@@ -393,15 +441,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1656
 		NOT = { is_year = 1676 }
 		owns_core_province = 151
 	}
 	mean_time_to_happen = {
-		months = 24
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.8.a
 		add_treasury = 100
@@ -434,7 +490,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tur.8.c
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_tur_provincial_pact
 			duration = -1
@@ -467,7 +523,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tur.9.b
-		add_stability = 1
+		add_manpower = 2
 		add_country_modifier = {
 			name = er_tur_conciliation
 			duration = -1
@@ -499,15 +555,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1718
 		NOT = { is_year = 1730 }
 		owns_core_province = 151
 	}
 	mean_time_to_happen = {
-		months = 24
+		months = 60
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.10.a
 		add_treasury = -100
@@ -533,7 +597,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tur.10.c
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_tur_clergy_censure
 			duration = -1
@@ -553,15 +617,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1789
 		NOT = { is_year = 1807 }
 		owns_core_province = 151
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.11.a
 		add_treasury = -150
@@ -596,7 +668,7 @@ country_event = {
 	option = {
 		name = event_rework_tur.11.c
 		add_treasury = 100
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_tur_keep_janissaries
 			duration = -1
@@ -641,6 +713,9 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tur.12.c
+		trigger = {
+			NOT = { stability = 3 }
+		}
 		add_stability = 1
 		add_treasury = -50
 		add_country_modifier = {
@@ -662,15 +737,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1530
 		NOT = { is_year = 1615 }
 		owns_core_province = 151
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.13.a
 		add_treasury = -50
@@ -867,15 +950,23 @@ country_event = {
 
 	fire_only_once = yes
 	trigger = {
+		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
 		tag = TUR
 		is_year = 1680
 		NOT = { is_year = 1805 }
 		owns_core_province = 151
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_tur.16.a
 		add_treasury = -100
@@ -913,7 +1004,7 @@ country_event = {
 	option = {
 		name = event_rework_tur.16.c
 		add_mil_power = 25
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_tur_provincial_army
 			duration = -1
@@ -963,7 +1054,7 @@ country_event = {
 	option = {
 		name = event_rework_tur.17.b
 		add_treasury = 50
-		add_stability = 1
+		add_prestige = 5
 		add_country_modifier = {
 			name = er_tur_janissary_compromise
 			duration = -1
@@ -1036,7 +1127,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_tur.18.b
-		add_stability = 1
+		add_adm_power = 25
 		add_treasury = 50
 		add_country_modifier = {
 			name = er_tur_dual_army_settlement
@@ -1044,7 +1135,7 @@ country_event = {
 		}
 		if = {
 			limit = { has_country_flag = tur_dual_army }
-			add_stability = 1
+			add_adm_power = 25
 		}
 		ai_chance = {
 			factor = 35
@@ -1053,7 +1144,7 @@ country_event = {
 	option = {
 		name = event_rework_tur.18.c
 		add_treasury = 75
-		add_stability = 1
+		add_navy_tradition = 2
 		add_mil_power = 25
 		add_country_modifier = {
 			name = er_tur_old_army_restored
@@ -1061,7 +1152,7 @@ country_event = {
 		}
 		if = {
 			limit = { has_country_flag = tur_janissary_compromise }
-			add_stability = 1
+			add_prestige = 5
 		}
 		ai_chance = {
 			factor = 30

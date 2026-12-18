@@ -15,6 +15,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = DLH
 			tag = HIN
 		}
@@ -23,9 +27,13 @@ country_event = {
 		owns_core_province = 522
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_dlh.1.a
 		add_adm_power = 50
@@ -58,7 +66,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_dlh.1.c
-		add_stability = 1
+		add_treasury = 25
 		add_country_modifier = {
 			name = er_dlh_old_iqta
 			duration = -1
@@ -92,7 +100,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_dlh.2.b
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_dlh_hereditary_jagir
 			duration = -1
@@ -124,6 +132,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = DLH
 			tag = HIN
 		}
@@ -132,9 +144,13 @@ country_event = {
 		owns_core_province = 522
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_dlh.3.a
 		add_treasury = -100
@@ -181,6 +197,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = DLH
 			tag = HIN
 		}
@@ -189,9 +209,13 @@ country_event = {
 		owns_core_province = 507
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_dlh.4.a
 		add_treasury = -50
@@ -218,7 +242,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_dlh.4.c
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_dlh_weaver_guild
 			duration = -1
@@ -239,6 +263,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = DLH
 			tag = HIN
 		}
@@ -247,12 +275,16 @@ country_event = {
 		owns_core_province = 507
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_dlh.5.a
-		add_stability = 1
+		add_dip_power = 25
 		add_country_modifier = {
 			name = er_dlh_tolerant_sikh
 			duration = -1
@@ -295,6 +327,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = DLH
 			tag = HIN
 		}
@@ -303,9 +339,13 @@ country_event = {
 		owns_core_province = 524
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_dlh.6.a
 		add_manpower = 3
@@ -354,6 +394,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = DLH
 			tag = HIN
 		}
@@ -362,9 +406,13 @@ country_event = {
 		owns_core_province = 522
 	}
 	mean_time_to_happen = {
-		months = 72
+		months = 180
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_dlh.7.a
 		add_adm_power = 50
@@ -389,7 +437,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_dlh.7.c
-		add_stability = 1
+		add_army_tradition = 2
 		add_country_modifier = {
 			name = er_dlh_vernacular
 			duration = -1
@@ -410,6 +458,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = DLH
 			tag = HIN
 		}
@@ -418,9 +470,13 @@ country_event = {
 		owns_core_province = 507
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_dlh.8.a
 		add_treasury = -50
@@ -499,7 +555,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_dlh.9.c
-		add_stability = 1
+		add_adm_power = 25
 		add_country_modifier = {
 			name = er_dlh_anti_smuggling
 			duration = -1
@@ -520,6 +576,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = DLH
 			tag = HIN
 		}
@@ -528,9 +588,13 @@ country_event = {
 		owns_core_province = 522
 	}
 	mean_time_to_happen = {
-		months = 60
+		months = 150
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_dlh.10.a
 		add_mil_power = 50
@@ -564,7 +628,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_dlh.10.c
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_dlh_provincial_autonomy
 			duration = -1
@@ -629,6 +693,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = DLH
 			tag = HIN
 		}
@@ -637,9 +705,13 @@ country_event = {
 		owns_core_province = 522
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_dlh.12.a
 		add_treasury = -100
@@ -666,7 +738,7 @@ country_event = {
 	option = {
 		name = event_rework_dlh.12.c
 		add_manpower = 4
-		add_stability = 1
+		add_navy_tradition = 2
 		add_country_modifier = {
 			name = er_dlh_cavalry_elephants
 			duration = -1

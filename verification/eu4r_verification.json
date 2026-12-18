@@ -1,17 +1,22 @@
 {
   "passed": true,
   "error_count": 0,
-  "check_count": 1008,
+  "check_count": 1084,
   "failed_checks": [],
   "errors": [],
-  "localisation_keys": 6759,
+  "localisation_keys": 7137,
   "papacy_events": [
     "eu4r_papacy.1",
     "eu4r_papacy.10",
     "eu4r_papacy.11",
     "eu4r_papacy.2",
     "eu4r_papacy.20",
-    "eu4r_papacy.21"
+    "eu4r_papacy.21",
+    "eu4r_papacy.30",
+    "eu4r_papacy.31",
+    "eu4r_papacy.32",
+    "eu4r_papacy.33",
+    "eu4r_papacy.90"
   ],
   "new_monuments": 28,
   "buffed_vanilla_monuments": 39

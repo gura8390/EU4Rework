@@ -2209,7 +2209,10 @@ country_event = {
 	picture = RELIGIOUS_WARS_eventPicture
 	is_triggered_only = yes	#Pulse event
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_flavor_gbr_103 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_flavor_gbr_103 }
+			had_country_flag = { flag = er_cd_flavor_gbr_103 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = eng_reformer_ruler
 			has_country_modifier = eng_reformer_ruler_for_catholic_gb
@@ -2288,6 +2291,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_103
 		set_country_flag = er_cd_flavor_gbr_103
 	}
 }
@@ -2300,7 +2304,10 @@ country_event = {
 	picture = CHURCH_ESTATE_UPSET_eventPicture
 	is_triggered_only = yes	#Pulse event
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_flavor_gbr_104 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_flavor_gbr_104 }
+			had_country_flag = { flag = er_cd_flavor_gbr_104 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = eng_reformer_ruler
 			has_country_modifier = eng_reformer_ruler_for_catholic_gb
@@ -2350,6 +2357,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_104
 		set_country_flag = er_cd_flavor_gbr_104
 	}
 	option = {
@@ -2382,6 +2390,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_104
 		set_country_flag = er_cd_flavor_gbr_104
 	}
 }
@@ -2394,7 +2403,10 @@ country_event = {
 	picture = ECONOMY_eventPicture
 	is_triggered_only = yes	#Pulse event
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_flavor_gbr_105 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_flavor_gbr_105 }
+			had_country_flag = { flag = er_cd_flavor_gbr_105 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = eng_reformer_ruler
 			has_country_modifier = eng_reformer_ruler_for_catholic_gb
@@ -2444,6 +2456,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_105
 		set_country_flag = er_cd_flavor_gbr_105
 	}
 	
@@ -2475,6 +2488,7 @@ country_event = {
 		ai_chance = {
 			factor = 0
 		}
+		clr_country_flag = er_cd_flavor_gbr_105
 		set_country_flag = er_cd_flavor_gbr_105
 	}
 }
@@ -2487,7 +2501,10 @@ country_event = {
 	picture = PRAYING_eventPicture
 	is_triggered_only = yes	#Pulse event
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_flavor_gbr_106 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_flavor_gbr_106 }
+			had_country_flag = { flag = er_cd_flavor_gbr_106 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = eng_catholic_ruler
 			has_country_modifier = eng_catholic_ruler_for_reformed_gb
@@ -2570,6 +2587,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_106
 		set_country_flag = er_cd_flavor_gbr_106
 	}
 }
@@ -2582,7 +2600,10 @@ country_event = {
 	picture = POPE_PREACHING_eventPicture
 	is_triggered_only = yes	#Pulse event
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_flavor_gbr_107 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_flavor_gbr_107 }
+			had_country_flag = { flag = er_cd_flavor_gbr_107 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = eng_catholic_ruler
 			has_country_modifier = eng_catholic_ruler_for_reformed_gb
@@ -2620,6 +2641,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_107
 		set_country_flag = er_cd_flavor_gbr_107
 	}
 }
@@ -2632,7 +2654,10 @@ country_event = {
 	picture = PROTESTANT_PRINTED_eventPicture
 	is_triggered_only = yes	#Pulse event
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_flavor_gbr_108 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_flavor_gbr_108 }
+			had_country_flag = { flag = er_cd_flavor_gbr_108 days = 2920 }
+		}
 		OR = {
 			has_country_modifier = eng_catholic_ruler
 			has_country_modifier = eng_catholic_ruler_for_reformed_gb
@@ -2699,6 +2724,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_108
 		set_country_flag = er_cd_flavor_gbr_108
 	}
 }
@@ -2711,7 +2737,10 @@ country_event = {
 	picture = ADVISOR_eventPicture
 	is_triggered_only = yes	#Pulse event
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_flavor_gbr_109 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_flavor_gbr_109 }
+			had_country_flag = { flag = er_cd_flavor_gbr_109 days = 2920 }
+		}
 		has_country_modifier = eng_tolerant_ruler
 		NOT = { has_country_modifier = eng_foreign_religious_control }
 	}
@@ -2738,6 +2767,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_109
 		set_country_flag = er_cd_flavor_gbr_109
 	}
 }
@@ -2750,7 +2780,10 @@ country_event = {
 	picture = RELIGIOUS_TURMOIL_eventPicture
 	is_triggered_only = yes	#Pulse event
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_flavor_gbr_110 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_flavor_gbr_110 }
+			had_country_flag = { flag = er_cd_flavor_gbr_110 days = 2920 }
+		}
 		has_country_modifier = eng_tolerant_ruler
 	}
 	goto = revolt_province
@@ -2821,6 +2854,7 @@ country_event = {
 		ai_chance = {
 			factor = 0
 		}
+		clr_country_flag = er_cd_flavor_gbr_110
 		set_country_flag = er_cd_flavor_gbr_110
 	}
 	option = {
@@ -2881,6 +2915,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_110
 		set_country_flag = er_cd_flavor_gbr_110
 	}
 }
@@ -2893,7 +2928,10 @@ country_event = {
 	picture = PROTESTANT_CATHOLIC_DEBATE_eventPicture
 	is_triggered_only = yes	#Pulse event
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_flavor_gbr_111 days = 2920 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_flavor_gbr_111 }
+			had_country_flag = { flag = er_cd_flavor_gbr_111 days = 2920 }
+		}
 		has_country_modifier = eng_tolerant_ruler
 		check_variable = {
 			which = eng_reformation_event_counter
@@ -2917,6 +2955,7 @@ country_event = {
 		ai_chance = {
 			factor = 1
 		}
+		clr_country_flag = er_cd_flavor_gbr_111
 		set_country_flag = er_cd_flavor_gbr_111
 	}
 }

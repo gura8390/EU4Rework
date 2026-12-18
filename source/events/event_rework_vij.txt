@@ -14,6 +14,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = VIJ
 			tag = BHA
 		}
@@ -22,9 +26,13 @@ country_event = {
 		owns_core_province = 541
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_vij.1.a
 		add_treasury = -75
@@ -95,7 +103,7 @@ country_event = {
 	option = {
 		name = event_rework_vij.2.a
 		add_treasury = -75
-		add_stability = 1
+		add_navy_tradition = 2
 		541 = {
 			add_province_modifier = {
 				name = er_vij_hampi_metropolis
@@ -146,6 +154,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = VIJ
 			tag = BHA
 		}
@@ -154,9 +166,13 @@ country_event = {
 		owns_core_province = 541
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_vij.3.a
 		add_treasury = -50
@@ -172,7 +188,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_vij.3.b
-		add_stability = 1
+		add_manpower = 2
 		add_estate_loyalty = {
 			estate = estate_brahmins
 			loyalty = 15
@@ -209,6 +225,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = VIJ
 			tag = BHA
 		}
@@ -217,9 +237,13 @@ country_event = {
 		owns_core_province = 541
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_vij.4.a
 		add_treasury = -100
@@ -293,7 +317,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_vij.5.b
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_vij_fortress_retreat
 			duration = -1
@@ -326,6 +350,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = VIJ
 			tag = BHA
 		}
@@ -337,9 +365,13 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_vij.6.a
 		add_treasury = -100
@@ -391,6 +423,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = VIJ
 			tag = BHA
 		}
@@ -398,9 +434,13 @@ country_event = {
 		NOT = { is_year = 1695 }
 	}
 	mean_time_to_happen = {
-		months = 54
+		months = 135
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_vij.7.a
 		add_treasury = 75
@@ -419,7 +459,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_vij.7.b
-		add_stability = 1
+		add_prestige = 5
 		add_estate_loyalty = {
 			estate = estate_nobles
 			loyalty = 15
@@ -461,6 +501,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = VIJ
 			tag = BHA
 		}
@@ -472,9 +516,13 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_vij.8.a
 		add_treasury = 100
@@ -493,7 +541,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_vij.8.b
-		add_stability = 1
+		add_treasury = 25
 		add_country_modifier = {
 			name = er_vij_limited_ports
 			duration = -1
@@ -527,6 +575,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = VIJ
 			tag = BHA
 		}
@@ -535,12 +587,16 @@ country_event = {
 		owns_core_province = 541
 	}
 	mean_time_to_happen = {
-		months = 54
+		months = 135
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_vij.9.a
-		add_stability = 1
+		add_dip_power = 25
 		add_estate_loyalty = {
 			estate = estate_brahmins
 			loyalty = 15
@@ -597,6 +653,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = VIJ
 			tag = BHA
 		}
@@ -608,9 +668,13 @@ country_event = {
 		}
 	}
 	mean_time_to_happen = {
-		months = 48
+		months = 120
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_vij.10.a
 		add_treasury = -100
@@ -727,6 +791,10 @@ country_event = {
 	fire_only_once = yes
 	trigger = {
 		OR = {
+			NOT = { has_country_flag = er_custom_mtth_cd }
+			had_country_flag = { flag = er_custom_mtth_cd days = 365 }
+		}
+		OR = {
 			tag = VIJ
 			tag = BHA
 		}
@@ -734,9 +802,13 @@ country_event = {
 		NOT = { is_year = 1821 }
 	}
 	mean_time_to_happen = {
-		months = 36
+		months = 90
 	}
 
+	immediate = {
+		clr_country_flag = er_custom_mtth_cd
+		set_country_flag = er_custom_mtth_cd
+	}
 	option = {
 		name = event_rework_vij.12.a
 		add_dip_power = 50
@@ -751,7 +823,7 @@ country_event = {
 	}
 	option = {
 		name = event_rework_vij.12.b
-		add_stability = 1
+		add_mil_power = 25
 		add_country_modifier = {
 			name = er_vij_deccan_fortress_state
 			duration = -1

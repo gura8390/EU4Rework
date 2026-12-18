@@ -165,8 +165,9 @@ def main() -> int:
             continue
         block = "\n".join(lines[start:end])
         flag = "er_cd_" + ev_id.replace(".", "_")
-        cond = f"NOT = {{ had_country_flag = {{ flag = {flag} days = {days} }} }}"
-        if cond not in block:
+        cond_not = f"NOT = {{ has_country_flag = {flag} }}"
+        cond_had = f"had_country_flag = {{ flag = {flag} days = {days} }}"
+        if cond_not not in block or cond_had not in block:
             errors.append(f"missing cooldown trigger {name}:{ev_id}")
             continue
         opts = anr.option_spans(lines, start, end)
@@ -215,4 +216,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     sys.exit(main())
-

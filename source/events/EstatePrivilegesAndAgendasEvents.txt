@@ -960,7 +960,10 @@ country_event = {
 	hidden = yes
 
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_estate_privileges_and_agendas_events_4 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_estate_privileges_and_agendas_events_4 }
+			had_country_flag = { flag = er_cd_estate_privileges_and_agendas_events_4 days = 3650 }
+		}
 		OR = {
 			has_estate_privilege = estate_nobles_supremacy_over_crown
 			has_estate_privilege = estate_brahmins_supremacy_over_crown
@@ -975,6 +978,7 @@ country_event = {
 
 	option = {
 		ai_chance = { factor = 1 }
+		clr_country_flag = er_cd_estate_privileges_and_agendas_events_4
 		set_country_flag = er_cd_estate_privileges_and_agendas_events_4
 	}
 }
@@ -989,7 +993,10 @@ country_event = {
 	hidden = yes
 
 	trigger = {
-		NOT = { had_country_flag = { flag = er_cd_estate_privileges_and_agendas_events_5 days = 3650 } }
+		OR = {
+			NOT = { has_country_flag = er_cd_estate_privileges_and_agendas_events_5 }
+			had_country_flag = { flag = er_cd_estate_privileges_and_agendas_events_5 days = 3650 }
+		}
 		has_estate_privilege = estate_burghers_tropical_nation
 	}
 
@@ -1010,6 +1017,7 @@ country_event = {
 
 	option = {
 		ai_chance = { factor = 1 }
+		clr_country_flag = er_cd_estate_privileges_and_agendas_events_5
 		set_country_flag = er_cd_estate_privileges_and_agendas_events_5
 	}
 }

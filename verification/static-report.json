@@ -1,13 +1,13 @@
 {
   "passed": true,
   "stats": {
-    "txt_files": 264,
+    "txt_files": 305,
     "gfx_files": 1,
-    "event_files": 217,
-    "decision_files": 2,
+    "event_files": 222,
+    "decision_files": 3,
     "great_project_files": 2,
-    "modifier_files": 40,
-    "localisation_keys": 6759
+    "modifier_files": 42,
+    "localisation_keys": 7122
   },
   "error_count": 0,
   "errors": []
