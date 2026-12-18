@@ -17,10 +17,12 @@ import re
 import sys
 from pathlib import Path
 
+from eu4_paths import eu4_game_dir
+
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
 SRC = ROOT / "source"
-GAME = Path(r"<local-path> Universalis IV")
+GAME = eu4_game_dir()
 sys.path.insert(0, str(TOOLS))
 import apply_negative_rework as anr  # noqa: E402
 import apply_cooldowns_batch2 as b2  # noqa: E402

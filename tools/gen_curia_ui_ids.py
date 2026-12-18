@@ -14,8 +14,9 @@ import re
 import sys
 from pathlib import Path
 
+from eu4_paths import eu4_game_dir
+
 ROOT = Path(__file__).resolve().parent.parent
-DEFAULT_GAME = Path(r"<local-path> Universalis IV")
 
 
 def read_tags(game_dir: Path) -> list[str]:
@@ -62,7 +63,7 @@ def script_effect(tags: list[str]) -> str:
 
 
 def main() -> int:
-    game = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_GAME
+    game = Path(sys.argv[1]) if len(sys.argv) > 1 else eu4_game_dir()
     tags = read_tags(game)
     if not tags:
         raise SystemExit(f"no country tags found under {game}")

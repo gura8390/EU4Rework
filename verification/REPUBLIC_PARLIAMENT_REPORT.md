@@ -1,6 +1,6 @@
 # EU4 Rework：共和制与议会系统重构（四大支柱 + 40 事件扩充）实施与验收报告
 
-> 工程目录：`<local-path>`  
+> 工程目录：`<仓库根目录>`  
 > 目标版本：Europa Universalis IV v1.37.5 + 52 汉化单主线  
 > 规格依据：`REPUBLIC_PARLIAMENT_SPEC.md`、`STYLE_GUIDE.md`、`LOCALISATION_GLOSSARY.md`  
 > 报告日期：2026-12-17
@@ -243,9 +243,9 @@ PASSED: all Republic & Parliament acceptance checks satisfied.
 
 ```text
 python tools/build.py --deploy
-Built runtime mod at <local-path>
-Deployed to <local-path> Interactive\Europa Universalis IV\mod\EU4Rework and
-<local-path> Interactive\Europa Universalis IV\mod\EU4Rework.mod
+Built runtime mod at runtime/
+Deployed to <EU4 用户目录>/mod/EU4Rework and
+<EU4 用户目录>/mod/EU4Rework.mod
 ```
 
 部署后复核：上述新增文件均存在于游戏模组目录；`check_localisation_qa.py` 对构建产物复查为 **0 errors / 0 warnings**，52 汉化编码值行无原始 CJK 残留。

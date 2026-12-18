@@ -1,4 +1,4 @@
-"""Generate <local-path> from actual source/verification data."""
+"""Generate DELIVERY_REPORT.md from actual source/verification data."""
 
 from __future__ import annotations
 
@@ -39,7 +39,7 @@ def main() -> int:
     L: list[str] = []
     L.append("# EU4 Rework 彻夜大工程总交付报告")
     L.append("")
-    L.append("> 工程目录：`<local-path>`  ")
+    L.append("> 工程目录：仓库根目录  ")
     L.append("> 目标游戏：Europa Universalis IV v1.37.5（兼容 52 汉化）  ")
     L.append(f"> 交付结论：三个里程碑全部落盘；静态校验 `PASSED: 0 errors.`；专项校验 {verify.get('check_count')} 项全部通过；已编译 52 汉化并部署到游戏模组目录。")
     L.append("")
@@ -53,7 +53,7 @@ def main() -> int:
             ["2. 奇观系统重构", "原版 138 座奇观审计；6 座超模收敛 + 39 座弱势加强 + 3 项文化硬锁放宽；新增 28 座高历史考据奇观 + 28 个可用的复用 DDS 贴图精灵 + 56 个本地化键",
              "`verification/great_projects_audit.md/json`、`source/common/great_projects/01_monuments.txt`、`eu4r_new_monuments.txt`、`source/interface/eu4r_monuments.gfx`、`eu4r_monuments_l_english.yml`", "完成"],
             ["3. 验证与部署", f"`validate.py` 通过；`verify_eu4rework.py` {verify.get('check_count')} 项专项校验 100% 通过；`build.py --deploy` 部署到 F 盘游戏模组目录",
-             "`verification/static-report.json`、`verification/eu4r_verification.json`、`runtime/`、`<local-path> Interactive\\Europa Universalis IV\\mod\\EU4Rework`", "完成"],
+             "`verification/static-report.json`、`verification/eu4r_verification.json`、`runtime/`、`<EU4 用户目录>/mod/EU4Rework`", "完成"],
         ],
     ))
     L.append("")
@@ -245,9 +245,9 @@ def main() -> int:
     L.append("")
     L.append("### 3.3 编译与部署 `tools/build.py --deploy`")
     L.append("")
-    L.append("- 运行结果：`Built runtime mod at <local-path>`；`Deployed to <local-path> Interactive\\Europa Universalis IV\\mod\\EU4Rework and <local-path> Interactive\\Europa Universalis IV\\mod\\EU4Rework.mod`。")
+    L.append("- 运行结果：`Built runtime mod at runtime`；`Deployed to <EU4 用户目录>/mod/EU4Rework and <EU4 用户目录>/mod/EU4Rework.mod`。")
     L.append("- 部署内容：`runtime` 下所有事件、决议、common（含 on_actions/scripted_effects/event_modifiers/opinion_modifiers/great_projects）、interface、本地化（已按 52 汉化双字节转码，CRLF + UTF-8 BOM）、`descriptor.mod`。")
-    L.append("- 启动器描述文件：`<local-path> Interactive\\Europa Universalis IV\\mod\\EU4Rework.mod` 已生成并指向部署目录。")
+    L.append("- 启动器描述文件：`<EU4 用户目录>/mod/EU4Rework.mod` 已生成并指向部署目录。")
     L.append("")
     L.append("### 3.4 产物清单")
     L.append("")

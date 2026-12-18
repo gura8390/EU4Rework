@@ -26,10 +26,12 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from eu4_paths import eu4_game_dir
+
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
 SRC = ROOT / "source"
-GAME = Path(r"<local-path> Universalis IV")
+GAME = eu4_game_dir()
 sys.path.insert(0, str(TOOLS))
 import apply_negative_rework as anr  # noqa: E402
 
@@ -261,7 +263,7 @@ def main() -> int:
         "# EU4 Rework：EventRework 合并冲突核验报告",
         "",
         "> 生成工具：`tools/verify_merged_content.py`  ",
-        "> 合并来源：`<local-path>`（38 个自定义事件文件、38 个自定义修正文件、38 个自定义本地化文件）",
+        "> 合并来源：已归档的 `EventRework` 工程（38 个自定义事件文件、38 个自定义修正文件、38 个自定义本地化文件）",
         "",
         "## 1. 合并后规模",
         "",

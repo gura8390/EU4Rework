@@ -339,7 +339,7 @@ def main() -> int:
     L: list[str] = []
     L.append("# EU4 v1.37.5 原版奇观（Great Projects）全量审计报告")
     L.append("")
-    L.append(f"> 审计脚本：`tools/audit_great_projects.py`（只读原版 `{GP_DIR}`）  ")
+    L.append("> 审计脚本：`tools/audit_great_projects.py`（只读原版游戏目录 `common/great_projects`）  ")
     L.append(f"> 机器可读明细：`verification/great_projects_audit.json`")
     L.append("")
     L.append("## 1. 总览")

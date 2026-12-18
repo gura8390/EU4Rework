@@ -1,6 +1,6 @@
 {
-  "source": "<local-path> Universalis IV\\common\\great_projects\\01_monuments.txt",
-  "target": "<local-path>",
+  "source": "game/common/great_projects/01_monuments.txt",
+  "target": "source/common/great_projects/01_monuments.txt",
   "vanilla_monuments": 138,
   "nerfed_monuments": [
     "alhambra",

@@ -8,10 +8,11 @@ import sys
 from pathlib import Path
 
 from localisation_codec import encode
+from eu4_paths import eu4_game_dir
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "source"
-GAME_DIR = Path(r"<local-path> Universalis IV")
+GAME_DIR = eu4_game_dir()
 
 LOC_LINE_RE = re.compile(r'^\s+([A-Za-z0-9_.\-]+):(\d*)\s+"((?:\\.|[^"\\])*)"\s*(?:#.*)?$')
 PICTURE_RE = re.compile(r'name\s*=\s*"([^"]+)"')

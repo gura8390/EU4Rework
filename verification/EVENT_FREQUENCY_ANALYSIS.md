@@ -1,7 +1,7 @@
 # EU4 Rework：事件触发过频与稳定度溢出原因分析
 
 > 分析时间：2026-12-17  
-> 工程目录：`<local-path>`  
+> 工程目录：`<仓库根目录>`  
 > 统计工具：`tools/audit_custom_event_balance.py`  
 > 机器可读数据：`verification/custom_event_balance_audit.json`  
 > 明细报告：`verification/custom_event_balance_audit.md`

@@ -1,7 +1,7 @@
 # EU4 Rework：EventRework 合并冲突核验报告
 
 > 生成工具：`tools/verify_merged_content.py`  
-> 合并来源：`<local-path>`（38 个自定义事件文件、38 个自定义修正文件、38 个自定义本地化文件）
+> 合并来源：已归档的 `EventRework` 工程（38 个自定义事件文件、38 个自定义修正文件、38 个自定义本地化文件）
 
 ## 1. 合并后规模
 

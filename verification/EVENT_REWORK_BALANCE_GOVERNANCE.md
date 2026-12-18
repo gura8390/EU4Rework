@@ -5,7 +5,7 @@
 > 治理脚本：`tools/apply_event_rework_balance.py`（幂等）  
 > 验收脚本：`tools/verify_event_rework_balance.py`  
 > 审计脚本：`tools/audit_custom_event_balance.py`  
-> 备份：`<local-path>`
+> 备份：`<本地任务临时目录>/EventRework/balance-governance-20261217/backup-events`
 
 ## 一、治理前问题
 
@@ -108,7 +108,7 @@ check_ai_weights.py          PASSED (0 errors / 0 warnings; 1979 options)
 verify_merged_content.py     PASSED
 audit_event_pool_budget.py   report regenerated
 audit_custom_event_balance.py report regenerated
-build.py --deploy            built and deployed to <local-path> Interactive\Europa Universalis IV\mod\EU4Rework
+build.py --deploy            built and deployed to <EU4 用户目录>/mod/EU4Rework
 ```
 
 相关报告：
@@ -122,4 +122,4 @@ build.py --deploy            built and deployed to <local-path> Interactive\Euro
 - 本次仅治理 EventRework 的 604 个自定义事件（`event_rework_*.txt`）；
 - 未改动原版覆盖事件层的奖励结构（45 个重制事件中仍有 25 个带 +1 稳定选项）与 `eu4r_*` 原生内容（教廷、现代化、共和/议会）；后续审计修复了原版重制层 46 处冷却触发器语义反转，见 `REPUBLIC_PARLIAMENT_CODE_AUDIT.md`；
 - 并行加入的共和/议会 40 个风味事件与 `eu4r_rep.2`–`.5` 不在本次 EventRework 范围内；后续已按同一稳定度预算规则完成治理（正稳定事件由 38 降至 11），见 `REPUBLIC_PARLIAMENT_CODE_AUDIT.md`；
-- 备份事件文件位于 `<local-path>`，可随时对照或回滚。
+- 备份事件文件位于 `<本地任务临时目录>/EventRework/balance-governance-20261217/backup-events`，可随时对照或回滚。

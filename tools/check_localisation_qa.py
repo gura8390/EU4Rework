@@ -23,14 +23,27 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from eu4_paths import eu4_game_dir, eu4_loc_52_dirs, eu4_workshop_dir
+
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
 SRC = ROOT / "source"
-GAME = Path(r"<local-path> Universalis IV")
-LOC_52_DIRS = [
-    Path(r"<local-path>"),
-    Path(r"<local-path>"),
-]
+GAME = eu4_game_dir()
+try:
+    _WORKSHOP_DIR = eu4_workshop_dir()
+except FileNotFoundError:
+    _WORKSHOP_DIR = None
+LOC_52_DIRS = eu4_loc_52_dirs()
+
+
+def loc_source_label(path: Path) -> str:
+    """Report paths relative to the Workshop library, never a local drive."""
+    if _WORKSHOP_DIR is not None:
+        try:
+            return "workshop/" + path.resolve().relative_to(_WORKSHOP_DIR.resolve()).as_posix()
+        except ValueError:
+            pass
+    return "external/" + (path.parent.name or path.name)
 LOC_RE = re.compile(r'^\s+([A-Za-z0-9_.\-]+):(\d*)\s+"((?:\\.|[^"\\])*)"\s*(?:#.*)?$')
 KEY_RE = re.compile(r'^\s*([A-Za-z0-9_.\-]+):\d*\s+"')
 
@@ -89,7 +102,7 @@ def main() -> int:
     for d in LOC_52_DIRS:
         k = scan_loc_dir(d)
         if k:
-            found_52.append((str(d), len(k)))
+            found_52.append((loc_source_label(d), len(k)))
         keys_52 |= k
 
     whitelist_file = SRC / "localisation" / "eu4r_vanilla_loc_fix_l_english.yml"

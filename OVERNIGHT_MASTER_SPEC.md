@@ -1,6 +1,6 @@
 # EU4 Rework 彻夜大工程总任务书（v0.1.0）
 
-> 工程目录：`<local-path>`
+> 工程目录：`<仓库根目录>`
 > 目标游戏：Europa Universalis IV v1.37.5（兼容 52 汉化，源码 `source/localisation/*_l_english.yml` 写明文 UTF-8 简体中文，由 `tools/build.py` 自动转码为 52 汉化双字节编码）
 > 兼容要求：本模组与 `EventRework` 独立共存（本模组自定义文件统一使用 `eu4r_` 前缀，避免命名冲突）。
 
@@ -48,7 +48,7 @@
 ## 里程碑 2：奇观系统（Great Projects）大刀阔斧重构
 
 ### 2.1 全量审计原版奇观（先审计再改）
-- 编写 `tools/audit_great_projects.py`，解析 `<local-path> Universalis IV\common\great_projects\*.txt`，输出全量统计到 `verification/great_projects_audit.md`（按大洲/大区统计数量、识别 T0 超模奇观、识别 T3 鸡肋弱奇观、标出“奇观荒漠”地区）。
+- 编写 `tools/audit_great_projects.py`，解析 `<EU4 游戏目录>\common\great_projects\*.txt`，输出全量统计到 `verification/great_projects_audit.md`（按大洲/大区统计数量、识别 T0 超模奇观、识别 T3 鸡肋弱奇观、标出“奇观荒漠”地区）。
 
 ### 2.2 原版奇观全面再平衡（`source/common/great_projects/01_monuments.txt`）
 - 复制原版 `01_monuments.txt` 到 `source/common/great_projects/01_monuments.txt`，通过可复现脚本 `tools/rebalance_monuments.py` 实施精准再平衡（保留完整原版结构与图片，严禁破坏任何语法）：
@@ -73,11 +73,11 @@
 
 ## 里程碑 3：全量静态校验、编译 52 汉化、部署与彻夜交付报告
 
-1. 运行 `python <local-path>` 确保输出 **`PASSED: 0 errors.`**；
+1. 运行 `python tools\validate.py` 确保输出 **`PASSED: 0 errors.`**；
 2. 编写并运行专项校验脚本 `tools/verify_eu4rework.py`，核验：
    - 教廷系统全部 scripted_effects / decisions / events / modifiers / localisation 键值 100% 闭合无缺失；
    - 全部 28 座新奇观省份无重复冲突、`.dds` 贴图路径 100% 存在于原版游戏目录、T1–T3 数值递增合理；
    - 原版奇观再平衡文件括号平衡、无丢失原版奇观条目；
    - 全部本地化经 52 汉化编码回环 100% 一致。
-3. 运行 `python <local-path> --deploy` 编译并部署至 `<local-path> Interactive\Europa Universalis IV\mod\EU4Rework`；
-4. 生成详尽的中文总交付报告 `<local-path>`（含教廷系统机制说明、原版奇观再平衡对照表、28 座新奇观完整名录与坐标/数值一览）。
+3. 运行 `python tools\build.py --deploy` 编译并部署至 `<EU4 用户目录>/mod/EU4Rework`；
+4. 生成详尽的中文总交付报告 `DELIVERY_REPORT.md`（含教廷系统机制说明、原版奇观再平衡对照表、28 座新奇观完整名录与坐标/数值一览）。

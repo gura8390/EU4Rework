@@ -1,6 +1,6 @@
 # EU4 Rework：共和制与议会系统重构规格书（三大支柱）
 
-> 工程目录：`<local-path>`
+> 工程目录：`<仓库根目录>`
 > 目标游戏：Europa Universalis IV **v1.37.5**（固定 52 汉化单主线，源码明文 UTF-8 简体中文，由 `tools/build.py` 自动转码）
 > 命名规范：所有新增自定义文件/ID/修正/本地化统一使用 `eu4r_rep_` / `eu4r_parl_` 前缀，遵守 `STYLE_GUIDE.md` 与 `LOCALISATION_GLOSSARY.md`。
 
@@ -9,7 +9,7 @@
 ## 支柱一：共和制选举与执政官养成重构
 
 ### 1.1 改写原版共和制选举（`source/events/Elections.txt`）
-- 以原版 `<local-path> Universalis IV\events\Elections.txt` 为基线，保留原版事件 ID、特殊政体（威尼斯、荷兰、美国、海盗、神权共和等）兼容逻辑，对核心常规共和选举事件（如 `700` 等主选举事件）进行重构：
+- 以原版 `<EU4 游戏目录>\events\Elections.txt` 为基线，保留原版事件 ID、特殊政体（威尼斯、荷兰、美国、海盗、神权共和等）兼容逻辑，对核心常规共和选举事件（如 `700` 等主选举事件）进行重构：
   1. **基础候选人能力大幅抬升**：
      - 常规行政/外交/军事三类候选人基础属性从 `4/1/1`（总和 6）提升为 **`5/2/2`（总和 9）**；
      - 当 `republican_tradition = 80` 时（良政推举），候选人基础属性提升为 **`5/3/2`（总和 10）**（可用 `if / else` 清晰分支并配 `custom_tooltip` 说明）；
@@ -77,7 +77,7 @@
 
 ## 支柱三：共和制政府改革与后期专制主义破局
 
-- 以原版 `<local-path> Universalis IV\common\government_reforms\02_government_reforms_republics.txt` 为基线复制到 `source/common/government_reforms/02_government_reforms_republics.txt`（通过可复现脚本修改，绝不破坏原版任何改革结构与触发条件）：
+- 以原版 `<EU4 游戏目录>\common\government_reforms\02_government_reforms_republics.txt` 为基线复制到 `source/common/government_reforms/02_government_reforms_republics.txt`（通过可复现脚本修改，绝不破坏原版任何改革结构与触发条件）：
   1. **收敛共和制基础专制主义死穴**：将基础共和制改革（`republic_mechanic` / 常规共和基座中 `-40` 的 `max_absolutism` 惩罚）统一收敛为 **`-15`**（同时检查 `strengthen_executive_powers_reform`、`political_dynasties_reform`、`frequent_elections_reform` 等中后期改革，确保共和制通过正常点改革 + 议会法案可以顺畅达到 90–100 专制主义！）；
   2. **强化中后期「宪政效率」替代路线**：在 Tier 6–10 的关键宪政/议会/官僚改革中（如 `parliamentary_reform`、`administrative_divisions_reform`、`separation_of_power_reform` 等）增补真正的现代宪政竞争力（如 `administrative_efficiency = 0.05`、`governing_capacity_modifier = 0.10`、`advisor_cost = -0.10`、`development_cost = -0.05` 等），让共和制在专制主义与大革命时代真正具备与君主制分庭抗礼的统治效率！
 
@@ -92,5 +92,5 @@
    - 共和制政府改革文件括号平衡、`-40` 死穴已收敛；
    - 决议、事件、修正、Tooltip 与 52 汉化编码回环 100% 一致。
 2. **全量回归全部现有 9 套校验脚本**（`validate.py`、`verify_merged_content.py`、`verify_eu4rework.py`、`verify_vanilla_rework.py`、`verify_income_cap.py`、`verify_modernization.py`、`lint_event_style.py`、`check_localisation_qa.py`、`check_ai_weights.py`）全部 **0 错误 / 0 警告**；
-3. 运行 `python tools/build.py --deploy` 编译 52 汉化并部署至 `<local-path> Interactive\Europa Universalis IV\mod\EU4Rework`；
+3. 运行 `python tools/build.py --deploy` 编译 52 汉化并部署至 `<EU4 用户目录>/mod/EU4Rework`；
 4. 更新 `README.md` 并输出中文实施汇总报告 `verification/REPUBLIC_PARLIAMENT_REPORT.md`。

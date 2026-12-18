@@ -1,8 +1,8 @@
 # EU4 Rework：EventRework 合并与冲突核验报告
 
 > 生成时间：2026-12-17  
-> 合并目标工程：`<local-path>`（模组名 `EU4 Rework`）  
-> 合并来源工程：`<local-path>`（保留为备份，不再作为独立模组维护）  
+> 合并目标工程：`<仓库根目录>`（模组名 `EU4 Rework`）  
+> 合并来源工程：`<EventRework 归档目录>`（保留为备份，不再作为独立模组维护）  
 > 目标版本：Europa Universalis IV v1.37.5（固定 `52 汉化` 单主线）
 
 ## 1. 合并结论
@@ -16,7 +16,7 @@ EventRework 的自定义事件内容已完整并入 EU4 Rework，原版覆盖层
 | 自定义本地化 | `EventRework/source/localisation/event_rework_*_l_english.yml`（38 个） | 已复制到 `EU4Rework/source/localisation/` |
 | 原版事件覆盖文件 | EventRework 的 177 个原版覆盖文件 | **未重复复制**；EU4 Rework 已持有含 826 处封顶、19 个门控、45 个重制、Top 30 + 16 个冷却的更完整版本 |
 | 原版缺失键本地化 | `event_rework_vanilla_loc_fix_l_english.yml`（140 键） | **未重复复制**；EU4 Rework 已有超集 `eu4r_vanilla_loc_fix_l_english.yml`（150 键，含额外 5 个微数值事件选项） |
-| 旧模组部署 | `<local-path>` 与 `EventRework.mod` | 已从游戏 `mod` 目录移出并归档到 `<local-path>`，避免同一批原版覆盖文件被两个模组同时加载 |
+| 旧模组部署 | `<EU4 用户目录>/mod/EventRework` 与 `EventRework.mod` | 已从游戏 `mod` 目录移出并归档到 `<本地任务临时目录>/EventRework/retired-deployment-20261217\`，避免同一批原版覆盖文件被两个模组同时加载 |
 
 ## 2. 合并后工程规模
 
@@ -72,7 +72,7 @@ EventRework 的自定义事件内容已完整并入 EU4 Rework，原版覆盖层
 | `python tools/check_localisation_qa.py` | `PASSED`（0 错误 / 0 警告） |
 | `python tools/check_ai_weights.py` | `PASSED`（0 错误 / 0 警告） |
 | `python tools/verify_merged_content.py` | `PASSED: merged content conflict checks passed.` |
-| `python tools/build.py --deploy` | 已构建并部署至 `<local-path> Interactive\Europa Universalis IV\mod\EU4Rework` 及 `EU4Rework.mod` |
+| `python tools/build.py --deploy` | 已构建并部署至 `<EU4 用户目录>/mod/EU4Rework` 及 `EU4Rework.mod` |
 
 部署核对：
 
@@ -85,6 +85,6 @@ EventRework 的自定义事件内容已完整并入 EU4 Rework，原版覆盖层
 
 ## 5. 维护说明
 
-- 今后只维护 `<local-path>`；`<local-path>` 仅作为历史备份保留，其原版覆盖层与 `eu4r_vanilla_loc_fix_l_english.yml` 已由 EU4 Rework 的超集替代，无需再单独构建或维护。
+- 今后只维护 `<仓库根目录>`；`<EventRework 归档目录>` 仅作为历史备份保留，其原版覆盖层与 `eu4r_vanilla_loc_fix_l_english.yml` 已由 EU4 Rework 的超集替代，无需再单独构建或维护。
 - 合并后新增校验工具 `tools/verify_merged_content.py` 已纳入 `STYLE_GUIDE.md` 的提交前检查清单。
 - 当前交付状态：**尚欠实测环节，但工程完成**——尚未在 EU4 客户端内实际开局运行验证。

@@ -9,11 +9,12 @@ import sys
 from pathlib import Path
 
 from localisation_codec import encode
+from eu4_paths import eu4_mod_dir
 
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "source"
 RUNTIME = ROOT / "runtime"
-MOD_DIR = Path(r"<local-path> Interactive\Europa Universalis IV\mod")
+MOD_DIR = eu4_mod_dir()
 TARGET_DIR = MOD_DIR / "EU4Rework"
 LAUNCHER_MOD = MOD_DIR / "EU4Rework.mod"
 

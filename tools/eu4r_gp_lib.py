@@ -6,7 +6,9 @@ import re
 from pathlib import Path
 from typing import Any, Iterator
 
-GAME_DIR = Path(r"<local-path> Universalis IV")
+from eu4_paths import eu4_game_dir
+
+GAME_DIR = eu4_game_dir()
 
 
 def read_text(path: Path) -> str:

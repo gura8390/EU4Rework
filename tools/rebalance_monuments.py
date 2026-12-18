@@ -1,7 +1,7 @@
 """Reproducibly rebalance vanilla 01_monuments.txt for EU4Rework.
 
 Reads the pristine game file:
-  <local-path> Universalis IV\\common\\great_projects\\01_monuments.txt
+  <EU4 game>/common/great_projects/01_monuments.txt
 and writes the mod override:
   source/common/great_projects/01_monuments.txt
 
@@ -454,8 +454,8 @@ def main() -> int:
         raise SystemExit("top-level block count changed after patch")
 
     summary = {
-        "source": str(VANILLA),
-        "target": str(TARGET),
+        "source": "game/common/great_projects/01_monuments.txt",
+        "target": "source/common/great_projects/01_monuments.txt",
         "vanilla_monuments": len(monuments),
         "nerfed_monuments": sorted(NERFS),
         "buffed_monuments": sorted(BUFFS),

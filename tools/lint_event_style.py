@@ -24,11 +24,13 @@ import re
 import sys
 from pathlib import Path
 
+from eu4_paths import eu4_game_dir
+
 TOOLS = Path(__file__).resolve().parent
 ROOT = TOOLS.parent
 SRC = ROOT / "source"
 EVENTS = SRC / "events"
-GAME = Path(r"<local-path> Universalis IV")
+GAME = eu4_game_dir()
 sys.path.insert(0, str(TOOLS))
 import apply_negative_rework as anr  # noqa: E402
 

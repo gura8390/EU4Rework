@@ -20,7 +20,9 @@ import argparse
 import shutil
 from pathlib import Path
 
-GAME_EVENTS = Path(r"<local-path> Universalis IV\events")
+from eu4_paths import eu4_game_dir
+
+GAME_EVENTS = eu4_game_dir() / "events"
 DEST = Path(__file__).resolve().parent.parent / "source" / "events"
 
 FILES = [

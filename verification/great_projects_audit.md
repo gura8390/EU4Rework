@@ -1,6 +1,6 @@
 # EU4 v1.37.5 原版奇观（Great Projects）全量审计报告
 
-> 审计脚本：`tools/audit_great_projects.py`（只读原版 `<local-path> Universalis IV\common\great_projects`）  
+> 审计脚本：`tools/audit_great_projects.py`（只读原版 `<EU4 游戏目录>\common\great_projects`）  
 > 机器可读明细：`verification/great_projects_audit.json`
 
 ## 1. 总览

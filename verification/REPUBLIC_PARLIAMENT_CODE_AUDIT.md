@@ -129,7 +129,7 @@ NOT = { had_country_flag = { flag = X days = N } }
 2. `eu4r_rep_wartime_powers_tt` 已改为“打开事件；批准则花费……；也可拒绝授予”，并澄清 `eu4r_rep_technocrat_tt` 的“固定扣 5 点共和传统、国库不少于 50 再扣 50 金币”。
 3. 报告/规格文档已更正：贿赂“111 条去恶心化”改为“111 条全部保留，其中 36 条数值/代价重构”；检查数 1,699 → 1,792 → **1,860**；风味事件冷却说明改为 OR 触发器 + `immediate` 清除/重设。`verification/republic_parliament_report.json` 的 `new_loc_keys=101` 仅统计 `eu4r_republic_l_english.yml`，未含风味本地化 262 键，属统计口径问题。
 4. 议会贿赂采用“合并 00 文件 + 27 个空同名覆盖文件”的方案；当前功能正确，但对其他模组兼容性和后续维护不如逐文件覆盖直观。
-5. `apply_republic_parliament_rework.py`、`verify_republic_parliament.py` 与项目既有工具一样硬编码 `<local-path>` 路径；在当前环境正常，换机时需同步修改。
+5. 相关工具已统一通过 `tools/eu4_paths.py` 自动探测 Steam 游戏目录与 EU4 用户目录；如自动探测失败，可设置 `EU4_GAME_DIR`、`EU4_USER_DIR`、`EU4_MOD_DIR` 等环境变量覆盖，无需修改源码。
 
 ## 五、修复后校验结果
 
@@ -146,7 +146,7 @@ lint_event_style.py             PASSED (0 errors / 0 warnings)
 check_localisation_qa.py        PASSED (0 errors / 0 warnings; 44 files / 7122 keys)
 check_ai_weights.py             PASSED (0 errors / 0 warnings)
 verify_merged_content.py        PASSED
-build.py --deploy               built and deployed to <local-path>
+build.py --deploy               built and deployed to <EU4 用户目录>/mod/EU4Rework
 ```
 
 相关文件：

@@ -1,6 +1,6 @@
 # EU4 Rework 彻夜大工程总交付报告
 
-> 工程目录：`<local-path>`  
+> 工程目录：`<仓库根目录>`  
 > 目标游戏：Europa Universalis IV v1.37.5（兼容 52 汉化）  
 > 交付结论：三个里程碑全部落盘；静态校验 `PASSED: 0 errors.`；专项校验 1008 项全部通过；已编译 52 汉化并部署到游戏模组目录。
 
@@ -10,7 +10,7 @@
 |---|---|---|---|
 | 1. 教廷系统重构 | on_monarch_death 结算、地缘/实力精确计分选举（零 RNG）、武力摄政决议、常驻支持度评估面板、3 年教廷金库调度与六事件/四选项 + 保底 | `eu4r_on_actions.txt`、`eu4r_papacy_effects.txt`、`eu4r_papacy_decisions.txt`、`eu4r_papacy_events.txt`、`eu4r_papacy_modifiers.txt`、`eu4r_opinion_modifiers.txt`、`eu4r_papacy_l_english.yml` | 完成 |
 | 2. 奇观系统重构 | 原版 138 座奇观审计；6 座超模收敛 + 39 座弱势加强 + 3 项文化硬锁放宽；新增 28 座高历史考据奇观 + 28 个可用的复用 DDS 贴图精灵 + 56 个本地化键 | `verification/great_projects_audit.md/json`、`source/common/great_projects/01_monuments.txt`、`eu4r_new_monuments.txt`、`source/interface/eu4r_monuments.gfx`、`eu4r_monuments_l_english.yml` | 完成 |
-| 3. 验证与部署 | `validate.py` 通过；`verify_eu4rework.py` 1008 项专项校验 100% 通过；`build.py --deploy` 部署到 F 盘游戏模组目录 | `verification/static-report.json`、`verification/eu4r_verification.json`、`runtime/`、`<local-path> Interactive\Europa Universalis IV\mod\EU4Rework` | 完成 |
+| 3. 验证与部署 | `validate.py` 通过；`verify_eu4rework.py` 1008 项专项校验 100% 通过；`build.py --deploy` 部署到 F 盘游戏模组目录 | `verification/static-report.json`、`verification/eu4r_verification.json`、`runtime/`、`<EU4 用户目录>/mod/EU4Rework` | 完成 |
 
 ## 1. 里程碑 1：天主教教廷系统彻底重构
 
@@ -273,9 +273,9 @@
 
 ### 3.3 编译与部署 `tools/build.py --deploy`
 
-- 运行结果：`Built runtime mod at <local-path>`；`Deployed to <local-path> Interactive\Europa Universalis IV\mod\EU4Rework and <local-path> Interactive\Europa Universalis IV\mod\EU4Rework.mod`。
+- 运行结果：`Built runtime mod at runtime/`；`Deployed to <EU4 用户目录>/mod/EU4Rework and <EU4 用户目录>/mod/EU4Rework.mod`。
 - 部署内容：`runtime` 下所有事件、决议、common（含 on_actions/scripted_effects/event_modifiers/opinion_modifiers/great_projects）、interface、本地化（已按 52 汉化双字节转码，CRLF + UTF-8 BOM）、`descriptor.mod`。
-- 启动器描述文件：`<local-path> Interactive\Europa Universalis IV\mod\EU4Rework.mod` 已生成并指向部署目录。
+- 启动器描述文件：`<EU4 用户目录>/mod/EU4Rework.mod` 已生成并指向部署目录。
 
 ### 3.4 产物清单
 

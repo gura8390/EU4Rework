@@ -25,9 +25,11 @@ import re
 import sys
 from pathlib import Path
 
+from eu4_paths import eu4_game_dir
+
 ROOT = Path(__file__).resolve().parent.parent
 SOURCE = ROOT / "source"
-GAME = Path(r"<local-path> Universalis IV")
+GAME = eu4_game_dir()
 
 
 def read_vanilla(path: Path) -> str:

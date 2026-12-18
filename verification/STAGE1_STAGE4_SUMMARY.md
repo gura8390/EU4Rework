@@ -1,10 +1,10 @@
 # EU4 Rework：阶段一与阶段四实施中文汇总报告
 
 > 生成时间：2026-12-17  
-> 工程目录：`<local-path>`  
+> 工程目录：`<仓库根目录>`  
 > 模组名称：`EU4 Rework`  
 > 目标版本：Europa Universalis IV v1.37.5（固定 `52 汉化` 单主线，不额外维护英文/无汉化变体）  
-> 部署目录：`<local-path> Interactive\Europa Universalis IV\mod\EU4Rework` 及 `EU4Rework.mod`
+> 部署目录：`<EU4 用户目录>/mod/EU4Rework` 及 `EU4Rework.mod`
 
 > 合并说明（2026-12-17 后续更新）：本报告记录阶段一/阶段四实施时的工程状态；随后 EventRework 的 38 个自定义事件内容已并入本工程，合并后共 217 个事件文件、42 个本地化文件、5,470 个事件。最新合并后统计与冲突核验见 `verification/EVENT_REWORK_MERGE_REPORT.md`。
 
@@ -33,7 +33,7 @@ lint_event_style.py     PASSED: event style lint passed. (errors=0 warnings=0)
 check_localisation_qa.py PASSED: localisation QA checks passed. (errors=0 warnings=0)
 check_ai_weights.py     PASSED: AI weight audit passed. (errors=0 warnings=0)
 verify_modernization.py PASSED: all stage 1 + stage 4 acceptance checks satisfied.
-build.py --deploy       Built and deployed to <local-path>
+build.py --deploy       Built and deployed to <EU4 用户目录>/mod/EU4Rework
 ```
 
 ## 1. 阶段一：通用池体验治理
@@ -188,7 +188,7 @@ build.py --deploy       Built and deployed to <local-path>
 
 ## 3. 工程文件与关系说明
 
-- 本轮新增/扩展的工具（均在 `<local-path>`）：
+- 本轮新增/扩展的工具（均在 `tools\`）：
   - `apply_negative_rework.py`（扩展至 45 个重制事件）
   - `apply_cooldowns_batch2.py`（第二批 16 个冷却）
   - `audit_event_pool_budget.py`（池预算报告）
@@ -199,8 +199,8 @@ build.py --deploy       Built and deployed to <local-path>
   - 既有工具导入：`copy_vanilla_events.py`、`apply_income_cap.py`、`verify_income_cap.py`、`apply_culture_filters.py`、`apply_cooldowns.py`、`verify_vanilla_rework.py`。
 - 新增文档：`STYLE_GUIDE.md`、`LOCALISATION_GLOSSARY.md`、`verification/STAGE1_STAGE4_SUMMARY.md`。
 - 新增机器可读报告：`verification/event_pool_budget.json`、`event_style_report.json`、`localisation_qa_report.json`、`ai_weight_audit.json`、`localisation_qa_report.md`、`ai_weight_audit.md`、`event_style_report.md`、`event_pool_budget.md`。
-- 与 EventRework 的关系：本工程现在已包含 177 个原版事件覆盖文件（含收入封顶、文化门控、重制、冷却等完整治理层），与独立工程 `<local-path>` 的原版覆盖层存在同名文件；若同时启用两个模组，请只启用其中一个，或以 EU4 Rework 为主模组。EU4 Rework 自身新增内容仍全部使用 `eu4r_` 前缀，不影响与其它 `eu4r_` 系列模块的合并。
-- 之前把 EventRework 工程目录短暂改名为 `EU4ReworkEvents` 的操作已完整回滚；`<local-path>` 的 `descriptor.mod` 与 `tools/build.py` 已恢复原名 `EventRework` / `EventRework` 部署目标，未留下改名残留。
+- 与 EventRework 的关系：本工程现在已包含 177 个原版事件覆盖文件（含收入封顶、文化门控、重制、冷却等完整治理层），与独立工程 `<EventRework 归档目录>` 的原版覆盖层存在同名文件；若同时启用两个模组，请只启用其中一个，或以 EU4 Rework 为主模组。EU4 Rework 自身新增内容仍全部使用 `eu4r_` 前缀，不影响与其它 `eu4r_` 系列模块的合并。
+- 之前把 EventRework 工程目录短暂改名为 `EU4ReworkEvents` 的操作已完整回滚；`<EventRework 归档目录>` 的 `descriptor.mod` 与 `tools/build.py` 已恢复原名 `EventRework` / `EventRework` 部署目标，未留下改名残留。
 
 ## 4. 最终构建与部署核对
 
@@ -214,7 +214,7 @@ build.py --deploy       Built and deployed to <local-path>
 - `python tools/check_localisation_qa.py`：`PASSED`（0 错误 0 警告）
 - `python tools/check_ai_weights.py`：`PASSED`（0 错误 0 警告）
 - `python tools/verify_modernization.py`：`PASSED`（批次 16/16、决议 5/5、事件 10/10、修正 15/15、tooltip 3/3、报告 3/3）
-- `python tools/build.py --deploy`：已构建并部署至 `<local-path> Interactive\Europa Universalis IV\mod\EU4Rework` 及 `EU4Rework.mod`；部署后 179 个事件文件、4 个本地化文件、2 个决议文件；本地化值行已转为 52 汉化双字节编码（值行原始 CJK 残留 0）。
+- `python tools/build.py --deploy`：已构建并部署至 `<EU4 用户目录>/mod/EU4Rework` 及 `EU4Rework.mod`；部署后 179 个事件文件、4 个本地化文件、2 个决议文件；本地化值行已转为 52 汉化双字节编码（值行原始 CJK 残留 0）。
 
 ## 5. 交付状态
 

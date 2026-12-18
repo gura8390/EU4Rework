@@ -3,7 +3,7 @@
 > 目标游戏：Europa Universalis IV **v1.37.5**  
 > 本地化基线：**52 汉化**（源码为可读 UTF-8 简体中文，构建时自动转换为 52 汉化双字节编码）  
 > 模组显示名：`EU4 Rework`  
-> 工程目录：`<local-path>`  
+> 工程目录：`<仓库根目录>`  
 > 仓库：<https://github.com/gura8390/EU4Rework>
 
 EU4 Rework 是一个面向 EU4 v1.37.5 的大型综合改造模组，当前包含 **共和制与议会系统重构、教廷系统重构、奇观系统重构、国家现代化改革面板、原版事件治理层、EventRework 自定义事件内容、52 汉化本地化与自动化校验工具链**。
@@ -103,7 +103,7 @@ EU4 Rework 是一个面向 EU4 v1.37.5 的大型综合改造模组，当前包�
   - 实际教监初始化原先依赖 `any_country = { has_country_flag = ... }` 判断，实测在 1.37.5 中会误判为「没有教监」并清掉标记却不重新任命；现改用全局标记 `eu4r_has_actual_controller` 与 `every_country` 循环，刷新时能正确初始化/保持实际教监。
   - 事件 `eu4r_papacy.10` 原先用 `set_variable = { which = ... which = PAP }` 复制 `PAP` 的变量（标签作用域在该变量效果中无效），导致领跑者得分显示为 0；现改由领跑者本国保存一份 `eu4r_papal_leader_score`，事件 `.10` 通过 `PREV` 复制。
 - 未安装 Harmony 时：`eu4-harmony/` 目录不会被读取，新增的隐藏事件不会被触发，决议与事件路径完全照旧，不影响原有玩法。安装 Harmony 后如出现异常，可在游戏内 **Harmony 设置 → 高级** 或日志目录查看 `extension-eu4r-curia-ui` 的日志。
-- 开发者校验（在 `<local-path>` 下）：
+- 开发者校验（在 `<仓库根目录>` 下）：
 
 ```powershell
 cd source
@@ -376,8 +376,10 @@ python tools\verify_eu4rework.py
 
 ### 4. 一键校验与构建
 
+> 工具通过 `tools/eu4_paths.py` 自动探测 Steam 游戏目录与系统“文档”下的 EU4 用户目录，不包含本机磁盘路径；可用环境变量 `EU4_GAME_DIR`、`EU4_USER_DIR`、`EU4_MOD_DIR`、`EU4_WORKSHOP_DIR`、`EU4_LOC_52_DIRS` 覆盖自动探测结果。
+
 ```powershell
-cd <local-path>
+cd <仓库根目录>
 python tools\validate.py
 python tools\verify_eu4rework.py
 python tools\verify_vanilla_rework.py
@@ -409,7 +411,7 @@ lint_event_style.py       PASSED（0 errors / 0 warnings；扫描 5,524 个事�
 check_localisation_qa.py  PASSED（0 errors / 0 warnings；44 文件 / 7,122 键）
 check_ai_weights.py       PASSED（0 errors / 0 warnings；1,979/1,979 自定义选项带 ai_chance）
 verify_merged_content.py  PASSED: merged content conflict checks passed.
-build.py --deploy         已部署至 <local-path> Interactive\Europa Universalis IV\mod\EU4Rework
+build.py --deploy         已部署至 <EU4 用户目录>/mod/EU4Rework
 ```
 
 ---
@@ -456,7 +458,7 @@ build.py --deploy         已部署至 <local-path> Interactive\Europa Universal
 ## 十一、工程结构与报告索引
 
 ```text
-<local-path>
+<仓库根目录>
 ├─ source/
 │  ├─ events/                 # 原版覆盖事件 + eu4r_* + event_rework_*
 │  ├─ decisions/              # 教廷决议、现代化改革决议、共和制/议会决议
