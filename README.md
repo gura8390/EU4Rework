@@ -506,3 +506,9 @@ build.py --deploy         已部署至 <local-path> Interactive\Europa Universal
 - [EventRework 事件奖励与频率审计](verification/custom_event_balance_audit.md)
 - [共和制与议会重构代码质量审计](verification/REPUBLIC_PARLIAMENT_CODE_AUDIT.md)
 - [冷却触发器语义审计](verification/cooldown_semantics_report.md)
+
+---
+
+## 许可
+
+本项目采用 [MIT License](LICENSE) 开源。
